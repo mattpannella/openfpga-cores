@@ -1,0 +1,15 @@
+name = "openfpga-cores"
+main = "vote.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+preview_urls = false
+
+# Remove once Pages is live.
+[vars]
+EXTRA_ORIGINS = "http://localhost:8000,http://127.0.0.1:8000"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "openfpga-cores"
+database_id = "3b6301ec-205b-42cb-8910-3fb03092e35b"
+migrations_dir = "migrations"

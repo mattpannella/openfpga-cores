@@ -1,0 +1,8 @@
+.card-img-top { aspect-ratio: 16 / 9; object-fit: cover; background: var(--bs-secondary-bg); }
+.author-icon { width: 24px; height: 24px; object-fit: cover; }
+.score-badge { font-variant-numeric: tabular-nums; min-width: 3em; }
+.vote-row .btn { --bs-btn-padding-y: .15rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .8rem; }
+.vote-row .count { opacity: .7; margin-left: .25em; }
+.facts { font-size: .8rem; }
+.facts .bi { margin-right: .2em; }
+.navbar .dropdown-toggle::after { margin-left: .35em; }

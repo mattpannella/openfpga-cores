@@ -1,0 +1,13 @@
+{
+  "name": "openfpga-cores",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Community ratings for Analogue Pocket openFPGA cores",
+  "type": "module",
+  "scripts": {
+    "test": "node --test 'tests/*.test.js'",
+    "build:cores": "node scripts/build-cores.js",
+    "serve": "npx -y serve docs -l 8000"
+  },
+  "license": "MIT"
+}

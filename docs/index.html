@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core Ratings | openFPGA</title>
+  <meta name="description" content="Community ratings for Analogue Pocket openFPGA cores: which are maintained, which are recommended, which look AI-generated.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="site.css">
+  <script>
+    (() => { const t = localStorage.getItem('theme'); const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.bsTheme = t === 'auto' || !t ? (dark ? 'dark' : 'light') : t; })();
+  </script>
+</head>
+<body>
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <nav class="container-xxl flex-wrap flex-lg-nowrap" aria-label="Main navigation">
+      <a class="navbar-brand" href="./">openFPGA Core Ratings</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav flex-row flex-wrap">
+          <li class="nav-item col-6 col-lg-auto"><a class="nav-link py-2 px-0 px-lg-2" href="https://openfpga-library.github.io/analogue-pocket/" target="_blank" rel="noopener">Inventory</a></li>
+          <li class="nav-item col-6 col-lg-auto"><a class="nav-link py-2 px-0 px-lg-2" href="#api">API</a></li>
+        </ul>
+        <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
+          <li class="nav-item col-6 col-lg-auto"><a class="nav-link py-2 px-0 px-lg-2" href="https://github.com/mattpannella/openfpga-cores" target="_blank" rel="noopener"><i class="bi bi-github"></i><span class="d-lg-none ms-2">GitHub</span></a></li>
+          <li class="nav-item dropdown">
+            <button class="btn btn-link nav-link py-2 px-0 px-lg-2 dropdown-toggle d-flex align-items-center" id="theme-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Toggle theme">
+              <i class="bi bi-circle-half theme-icon-active"></i><span class="d-lg-none ms-2">Toggle theme</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="theme-toggle">
+              <li><button type="button" class="dropdown-item d-flex align-items-center" data-theme="light"><i class="bi bi-sun-fill me-2"></i>Light</button></li>
+              <li><button type="button" class="dropdown-item d-flex align-items-center" data-theme="dark"><i class="bi bi-moon-stars-fill me-2"></i>Dark</button></li>
+              <li><button type="button" class="dropdown-item d-flex align-items-center" data-theme="auto"><i class="bi bi-circle-half me-2"></i>Auto</button></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container-xxl mt-3 my-md-4">
+    <h1 class="mb-1">Analogue Pocket cores, rated by players</h1>
+    <p class="text-body-secondary">
+      Every core from the <a href="https://openfpga-library.github.io/analogue-pocket/" target="_blank" rel="noopener">openFPGA inventory</a>.
+      Tap an answer to vote; tap it again to take it back. No account needed. One vote per core and question per network address.
+    </p>
+    <div id="alert" class="alert alert-warning d-none" role="alert"></div>
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <div class="input-group">
+          <input id="search" type="search" class="form-control" placeholder="Search cores, platforms, authors" aria-label="Search">
+          <span class="input-group-text"><i class="bi bi-search" role="img" aria-label="Search"></i></span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <label class="visually-hidden" for="platform">Platform</label>
+        <select id="platform" class="form-select"><option value="">All platforms</option></select>
+      </div>
+      <div class="col-6 col-md-3">
+        <label class="visually-hidden" for="author">Author</label>
+        <select id="author" class="form-select"><option value="">All authors</option></select>
+      </div>
+      <div class="col-md-8">
+        <fieldset class="d-flex flex-wrap gap-2">
+          <legend class="visually-hidden">Filter by category</legend>
+          <div id="categories" class="btn-group btn-group-sm flex-wrap" role="group"></div>
+          <div class="btn-group btn-group-sm flex-wrap" role="group">
+            <input id="flag-voted" type="checkbox" class="btn-check" autocomplete="off"><label class="btn btn-outline-secondary" for="flag-voted">Has votes</label>
+            <input id="flag-archived" type="checkbox" class="btn-check" autocomplete="off"><label class="btn btn-outline-secondary" for="flag-archived">Archived</label>
+            <input id="flag-abandoned" type="checkbox" class="btn-check" autocomplete="off"><label class="btn btn-outline-secondary" for="flag-abandoned">Abandoned</label>
+            <input id="flag-ai" type="checkbox" class="btn-check" autocomplete="off"><label class="btn btn-outline-secondary" for="flag-ai">AI-flagged</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex gap-2 justify-content-md-end">
+          <div class="input-group input-group-sm w-auto">
+            <label class="visually-hidden" for="sort">Sort by</label>
+            <select id="sort" class="form-select">
+              <option value="score" selected>Score</option>
+              <option value="votes">Votes</option>
+              <option value="release">Latest release</option>
+              <option value="platform">Platform</option>
+              <option value="author">Author</option>
+            </select>
+            <button id="sort-dir" class="btn btn-outline-secondary" type="button" data-dir="desc" aria-label="Descending"><i class="bi bi-sort-down"></i></button>
+          </div>
+          <div class="btn-group btn-group-sm" role="group" aria-label="Display">
+            <input type="radio" class="btn-check" name="view" id="view-gallery" value="gallery" autocomplete="off" checked><label class="btn btn-outline-secondary" for="view-gallery"><i class="bi bi-grid-fill"></i><span class="visually-hidden">Gallery</span></label>
+            <input type="radio" class="btn-check" name="view" id="view-list" value="list" autocomplete="off"><label class="btn btn-outline-secondary" for="view-list"><i class="bi bi-list"></i><span class="visually-hidden">List</span></label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p id="summary" class="text-body-secondary small">Loading cores…</p>
+    <div id="gallery" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xxl-4 g-3"></div>
+    <div id="list" class="table-responsive d-none">
+      <table class="table table-hover align-middle">
+        <thead><tr><th>Platform</th><th>Core</th><th>Author</th><th class="text-end">Score</th><th class="text-end">Votes</th><th class="text-end">Latest release</th><th>Activity</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <section id="api" class="mt-5">
+      <h2 class="h4">API</h2>
+      <p class="text-body-secondary">Read endpoints are open to any origin, cached for 30 seconds, and JSON.</p>
+      <ul class="small">
+        <li><code id="api-questions">/questions</code> — the questions and choices players answer.</li>
+        <li><code id="api-votes">/votes</code> — raw counts per core, question and choice.</li>
+        <li><code id="api-scores">/scores</code> — the computed score and breakdown per core.</li>
+        <li><code>cores.json</code> — the inventory's core list with GitHub facts, refreshed daily.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="py-4 py-md-5 mt-5 bg-body-tertiary">
+    <div class="container py-4 py-md-5 px-4 px-md-3 text-body-secondary small">
+      <p class="mb-1">Core list and artwork from the <a href="https://github.com/openfpga-library/analogue-pocket" target="_blank" rel="noopener">openFPGA Library</a>. Ratings are community opinion, not a measure of a core's accuracy.</p>
+      <p class="mb-0">Open source under MIT on <a href="https://github.com/mattpannella/openfpga-cores" target="_blank" rel="noopener">GitHub</a>.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
