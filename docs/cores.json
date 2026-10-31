@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-10-30T12:33:48.279Z",
+ "fetched_at": "2026-10-31T11:59:40.064Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -349,7 +349,7 @@
     "stars": 0,
     "archived": false,
     "pushed_at": "2026-10-30T08:41:06Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -389,7 +389,7 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 51,
+    "stars": 53,
     "archived": false,
     "pushed_at": "2026-10-29T18:34:56Z",
     "open_issues": 4,
@@ -440,6 +440,54 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-09-14T20:52:05Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "HarpMudd.BombJack",
+   "repository": {
+    "platform": "github",
+    "owner": "harpmudd",
+    "name": "HarpMudd.bombjack"
+   },
+   "download_url": "https://github.com/harpmudd/HarpMudd.bombjack/releases/download/v1.0.0/HarpMudd.BombJack_1.0.0.zip",
+   "platform_id": "bombjack",
+   "version": "1.0.0",
+   "release_date": "2026-10-30",
+   "platform": {
+    "category": "Arcade",
+    "name": "Bomb Jack",
+    "manufacturer": "Tehkan",
+    "year": 1984
+   },
+   "assets": [
+    {
+     "platform": "bombjack",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "bombjack",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": {
+    "custom": [
+     "https://www.paypal.com/donate/?hosted_button_id=S22WV924XU2ME"
+    ]
+   },
+   "updaters": null,
+   "github": {
+    "description": "Bomb Jack for the Analogue Pocket",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-10-30T21:41:40Z",
     "open_issues": 0,
     "license": null
    }
@@ -3531,7 +3579,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 447,
     "archived": false,
-    "pushed_at": "2026-10-30T04:47:19Z",
+    "pushed_at": "2026-10-31T04:32:00Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -3719,8 +3767,8 @@
     "description": "Pocket PSX Core",
     "stars": 13,
     "archived": false,
-    "pushed_at": "2026-10-25T19:59:15Z",
-    "open_issues": 1,
+    "pushed_at": "2026-10-31T01:52:01Z",
+    "open_issues": 0,
     "license": "GPL-2.0"
    }
   },
@@ -7341,6 +7389,47 @@
     "pushed_at": "2026-04-05T06:33:11Z",
     "open_issues": 0,
     "license": null
+   }
+  },
+  {
+   "identifier": "fbmrqs.PocketDreamConsole",
+   "repository": {
+    "platform": "github",
+    "owner": "fbmrqs",
+    "name": "openFPGA-PocketDreamConsole"
+   },
+   "download_url": "https://github.com/fbmrqs/openFPGA-PocketDreamConsole/releases/download/v1.0.1/fbmrqs.PocketDreamConsole_1.0.1_2026-10-30.zip",
+   "platform_id": "pdc",
+   "version": "1.0.1",
+   "release_date": "2026-10-30",
+   "platform": {
+    "category": "Handheld",
+    "name": "Pocket Dream Console",
+    "manufacturer": "Conny / VideoJet / Anncia",
+    "year": 2008
+   },
+   "assets": [
+    {
+     "platform": "pdc",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": {
+    "previous": [],
+    "declare_ai": []
+   },
+   "github": {
+    "description": "Pocket Dream Console and VideoJet TV Games native FPGA core for Analogue Pocket",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-10-30T18:30:41Z",
+    "open_issues": 0,
+    "license": "ISC"
    }
   },
   {
@@ -16446,10 +16535,10 @@
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v0.6.1/tortuga.Mirlo64_0.6.1.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v0.7/tortuga.Mirlo64_0.7.zip",
    "platform_id": "n64",
-   "version": "0.6.1",
-   "release_date": "2026-10-29",
+   "version": "0.7",
+   "release_date": "2026-10-31",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -16476,8 +16565,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 38,
     "archived": false,
-    "pushed_at": "2026-10-30T10:22:01Z",
-    "open_issues": 15,
+    "pushed_at": "2026-10-31T09:33:00Z",
+    "open_issues": 16,
     "license": "Apache-2.0"
    }
   },
@@ -16555,7 +16644,7 @@
    },
    "github": {
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-29T19:51:21Z",
     "open_issues": 11,
