@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-01T13:00:04.847Z",
+ "fetched_at": "2026-11-02T15:20:59.505Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -191,7 +191,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket port of Mazinger Z.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-10-30T20:29:42Z",
     "open_issues": 0,
@@ -304,6 +304,53 @@
    }
   },
   {
+   "identifier": "Chainy.Screamer",
+   "repository": {
+    "platform": "github",
+    "owner": "dennisbohn",
+    "name": "openfpga-screamer"
+   },
+   "download_url": "https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.0.1/Chainy.Screamer_1.0.1.zip",
+   "platform_id": "screamer",
+   "version": "1.0.1",
+   "release_date": "2026-11-02",
+   "platform": {
+    "category": "Computer",
+    "name": "Screamer",
+    "manufacturer": "Virgin Interactive",
+    "year": 1995
+   },
+   "assets": [
+    {
+     "platform": "screamer",
+     "filename": "firmware.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "screamer",
+     "filename": "program.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "An openFPGA core that runs Screamer (Graffiti / Virgin Interactive, 1995, MS-DOS) on the Analogue Pocket.",
+    "stars": 3,
+    "archived": false,
+    "pushed_at": "2026-11-01T23:36:05Z",
+    "open_issues": 1,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "Essemyth.Nibbler",
    "repository": {
     "platform": "github",
@@ -342,56 +389,6 @@
    }
   },
   {
-   "identifier": "Frazilpop.Cave 68000",
-   "repository": {
-    "platform": "github",
-    "owner": "Frazilpop",
-    "name": "Cave-68000-Pocket"
-   },
-   "download_url": null,
-   "platform_id": null,
-   "version": null,
-   "release_date": null,
-   "platform": null,
-   "assets": [],
-   "requires_license": null,
-   "sponsor": null,
-   "updaters": null,
-   "github": {
-    "description": "Cave's 68000 shoot-'em-ups – DoDonPachi, ESP Ra.De., Guwange and the rest of the board's games – on the Analogue Pocket.",
-    "stars": 7,
-    "archived": false,
-    "pushed_at": "2026-11-01T12:11:37Z",
-    "open_issues": 3,
-    "license": "GPL-3.0"
-   }
-  },
-  {
-   "identifier": "Frazilpop.Toaplan V2",
-   "repository": {
-    "platform": "github",
-    "owner": "Frazilpop",
-    "name": "Toaplan-V2-Pocket"
-   },
-   "download_url": null,
-   "platform_id": null,
-   "version": null,
-   "release_date": null,
-   "platform": null,
-   "assets": [],
-   "requires_license": null,
-   "sponsor": null,
-   "updaters": null,
-   "github": {
-    "description": "Toaplan V2 on the Analogue Pocket.",
-    "stars": 0,
-    "archived": false,
-    "pushed_at": "2026-11-01T12:11:30Z",
-    "open_issues": 1,
-    "license": "GPL-3.0"
-   }
-  },
-  {
    "identifier": "GuardianSoul.PlayStation",
    "repository": {
     "platform": "github",
@@ -427,7 +424,7 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 53,
+    "stars": 54,
     "archived": false,
     "pushed_at": "2026-10-29T18:34:56Z",
     "open_issues": 5,
@@ -1632,6 +1629,44 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-10-29T03:52:24Z",
+    "open_issues": 0,
+    "license": "MIT"
+   }
+  },
+  {
+   "identifier": "RetroDriven.Streetrod2",
+   "repository": {
+    "platform": "github",
+    "owner": "RetroDriven",
+    "name": "StreetRod2-Pocket"
+   },
+   "download_url": "https://github.com/RetroDriven/StreetRod2-Pocket/releases/download/v1.0.0/RetroDriven.Streetrod2-v1.0.0.zip",
+   "platform_id": "streetrod2",
+   "version": "1.0.0",
+   "release_date": "2026-11-01",
+   "platform": {
+    "category": "Computer",
+    "name": "Street Rod 2",
+    "manufacturer": "California Dreams",
+    "year": 1991
+   },
+   "assets": [
+    {
+     "platform": "streetrod2",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-01T18:40:38Z",
     "open_issues": 0,
     "license": "MIT"
    }
@@ -3592,7 +3627,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-01T04:52:49Z",
+    "pushed_at": "2026-11-02T04:54:10Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -3747,10 +3782,10 @@
     "owner": "akoaysigod",
     "name": "pocket_psx_core"
    },
-   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.1.4/pocket_psx_core_0.1.4.zip",
+   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3/akoaysigod.PSX_0.3.zip",
    "platform_id": "psx",
-   "version": "0.1.4",
-   "release_date": "2026-10-15",
+   "version": "0.3",
+   "release_date": "2026-11-01",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -3771,6 +3806,14 @@
      "extensions": [
       "bin"
      ]
+    },
+    {
+     "platform": "psx",
+     "filename": "ss_routine.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
     }
    ],
    "requires_license": false,
@@ -3780,8 +3823,8 @@
     "description": "Pocket PSX Core",
     "stars": 13,
     "archived": false,
-    "pushed_at": "2026-10-31T01:52:01Z",
-    "open_issues": 0,
+    "pushed_at": "2026-11-01T18:08:18Z",
+    "open_issues": 2,
     "license": "GPL-2.0"
    }
   },
@@ -7645,10 +7688,10 @@
     "owner": "Frazilpop",
     "name": "Cave-68000-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/Cave-68000-Pocket/releases/download/v1.0.0/cave68000-1.0.0.zip",
+   "download_url": "https://github.com/Frazilpop/Cave-68000-Pocket/releases/download/v1.1.1/cave68000-1.1.1.zip",
    "platform_id": "cave68000",
-   "version": "1.0.0",
-   "release_date": "2026-10-15",
+   "version": "1.1.1",
+   "release_date": "2026-11-01",
    "platform": {
     "category": "Arcade Multi",
     "name": "Cave 68000",
@@ -7721,7 +7764,51 @@
     "description": "Great 1000 Miles Rally (Mille Miglia) for the Analogue Pocket – Kaneko's gtmr board as an openFPGA core",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-10-15T12:57:51Z",
+    "pushed_at": "2026-11-01T20:44:04Z",
+    "open_issues": 1,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "frazilpop.Toaplan V2",
+   "repository": {
+    "platform": "github",
+    "owner": "Frazilpop",
+    "name": "Toaplan-V2-Pocket"
+   },
+   "download_url": "https://github.com/Frazilpop/Toaplan-V2-Pocket/releases/download/v1.0.1/toaplan2-1.0.1.zip",
+   "platform_id": "toaplan2",
+   "version": "1.0.1",
+   "release_date": "2026-11-01",
+   "platform": {
+    "category": "Arcade Multi",
+    "name": "Toaplan V2",
+    "manufacturer": "Toaplan",
+    "year": 1993
+   },
+   "assets": [
+    {
+     "platform": "toaplan2",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "toaplan2",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Toaplan V2 on the Analogue Pocket.",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-11-01T12:11:30Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -12672,7 +12759,7 @@
    "updaters": null,
    "github": {
     "description": "Cartridge utility for the Analogue Pocket: identifies and dumps Game Boy, Game Boy Color and Game Boy Advance cartridges over the Pocket's own connector",
-    "stars": 58,
+    "stars": 59,
     "archived": false,
     "pushed_at": "2026-09-20T05:19:45Z",
     "open_issues": 1,
@@ -12822,7 +12909,7 @@
    "updaters": null,
    "github": {
     "description": "Virtual Boy Core for Analogue Pocket",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2026-10-06T14:05:19Z",
     "open_issues": 2,
@@ -16597,10 +16684,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 38,
+    "stars": 40,
     "archived": false,
-    "pushed_at": "2026-11-01T09:38:55Z",
-    "open_issues": 13,
+    "pushed_at": "2026-11-02T14:43:55Z",
+    "open_issues": 14,
     "license": "Apache-2.0"
    }
   },
@@ -16754,7 +16841,7 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-10-28T17:13:07Z",
-    "open_issues": 5,
+    "open_issues": 11,
     "license": "MIT"
    }
   },
