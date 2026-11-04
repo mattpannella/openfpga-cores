@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-03T13:57:47.441Z",
+ "fetched_at": "2026-11-04T14:09:02.649Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -310,10 +310,10 @@
     "owner": "dennisbohn",
     "name": "openfpga-screamer"
    },
-   "download_url": "https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.0.1/Chainy.Screamer_1.0.1.zip",
+   "download_url": "https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.0.2/Chainy.Screamer_1.0.2.zip",
    "platform_id": "screamer",
-   "version": "1.0.1",
-   "release_date": "2026-11-02",
+   "version": "1.0.2",
+   "release_date": "2026-11-03",
    "platform": {
     "category": "Computer",
     "name": "Screamer",
@@ -345,7 +345,7 @@
     "description": "An openFPGA core that runs Screamer (Graffiti / Virgin Interactive, 1995, MS-DOS) on the Analogue Pocket.",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-03T01:03:11Z",
+    "pushed_at": "2026-11-03T20:42:59Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -424,7 +424,7 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 54,
+    "stars": 60,
     "archived": false,
     "pushed_at": "2026-10-29T18:34:56Z",
     "open_issues": 5,
@@ -912,7 +912,7 @@
    "updaters": null,
    "github": {
     "description": "K3V GBA core for Analogue Pocket with RTC, save states, and fast-forward",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-08-15T00:03:11Z",
     "open_issues": 2,
@@ -926,10 +926,10 @@
     "owner": "thekoalakoa",
     "name": "paprium-pocket"
    },
-   "download_url": "https://github.com/thekoalakoa/paprium-pocket/releases/download/0.2.6/openfpga-Paprium_0.2.6.zip",
+   "download_url": "https://github.com/thekoalakoa/paprium-pocket/releases/download/v0.3.0/openfpga-Paprium_0.3.0.zip",
    "platform_id": "paprium",
-   "version": "0.2.6",
-   "release_date": "2026-10-12",
+   "version": "0.3.0",
+   "release_date": "2026-11-02",
    "platform": {
     "category": "Others",
     "name": "Paprium",
@@ -944,6 +944,14 @@
       "md",
       "bin"
      ]
+    },
+    {
+     "platform": "paprium",
+     "filename": "little_man_firmware.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
     }
    ],
    "requires_license": false,
@@ -955,7 +963,7 @@
    "updaters": null,
    "github": {
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
-    "stars": 21,
+    "stars": 23,
     "archived": false,
     "pushed_at": "2026-11-02T19:09:01Z",
     "open_issues": 2,
@@ -1572,10 +1580,10 @@
     "owner": "Newsdee",
     "name": "openfpga-apple2e"
    },
-   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.2.5/Apple2e_Pocket_0.2.5.zip",
+   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.3.2/Apple2e_Pocket_0.3.2.zip",
    "platform_id": "apple2e",
-   "version": "0.2.5",
-   "release_date": "2026-10-25",
+   "version": "0.3.2",
+   "release_date": "2026-11-03",
    "platform": {
     "category": "Computer",
     "name": "Apple IIe",
@@ -1590,7 +1598,45 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-03T06:37:40Z",
+    "pushed_at": "2026-11-03T16:39:37Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "RetroDriven.CommanderKeen",
+   "repository": {
+    "platform": "github",
+    "owner": "RetroDriven",
+    "name": "CommanderKeen-Pocket"
+   },
+   "download_url": "https://github.com/RetroDriven/CommanderKeen-Pocket/releases/download/v1.0.0/RetroDriven.CommanderKeen-v1.0.0.zip",
+   "platform_id": "keen",
+   "version": "1.0.0",
+   "release_date": "2026-10-30",
+   "platform": {
+    "category": "Computer",
+    "name": "Commander Keen",
+    "manufacturer": "id Software",
+    "year": 1990
+   },
+   "assets": [
+    {
+     "platform": "keen",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-04T05:22:44Z",
     "open_issues": 0,
     "license": null
    }
@@ -2034,11 +2080,11 @@
    "sponsor": null,
    "updaters": null,
    "github": {
-    "description": "Emulator and Firmware",
-    "stars": 128,
+    "description": "Emulator, Firmware, and Bitstream",
+    "stars": 129,
     "archived": false,
-    "pushed_at": "2026-10-26T17:44:53Z",
-    "open_issues": 12,
+    "pushed_at": "2026-11-04T11:59:22Z",
+    "open_issues": 13,
     "license": "BSD-3-Clause"
    }
   },
@@ -3464,7 +3510,7 @@
    "updaters": null,
    "github": {
     "description": "PC Engine for the Analogue Pocket",
-    "stars": 82,
+    "stars": 83,
     "archived": false,
     "pushed_at": "2024-12-06T20:20:40Z",
     "open_issues": 9,
@@ -3627,7 +3673,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-03T05:43:16Z",
+    "pushed_at": "2026-11-04T00:24:01Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -3857,7 +3903,7 @@
    "updaters": null,
    "github": {
     "description": "Tau — an Analogue Pocket music player core, derived from HarpMudd MP3 Player",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-10-30T10:49:59Z",
     "open_issues": 2,
@@ -4161,7 +4207,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -4205,7 +4251,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -4249,7 +4295,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -4293,7 +4339,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5226,7 +5272,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5270,7 +5316,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5314,7 +5360,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5358,7 +5404,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5415,7 +5461,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5459,7 +5505,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5503,7 +5549,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5547,7 +5593,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5591,7 +5637,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5635,7 +5681,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5679,7 +5725,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5723,7 +5769,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5767,7 +5813,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5811,7 +5857,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5855,7 +5901,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5899,7 +5945,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5943,7 +5989,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -5987,7 +6033,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6031,7 +6077,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6075,7 +6121,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6119,7 +6165,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6163,7 +6209,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6207,7 +6253,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6251,7 +6297,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6295,7 +6341,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6339,7 +6385,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6383,7 +6429,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6427,7 +6473,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6471,7 +6517,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6515,7 +6561,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -6843,8 +6889,8 @@
     "description": "Commodore 64 core for the Analogue Pocket (openFPGA), ported from C64_MiSTer",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-10-26T19:34:55Z",
-    "open_issues": 2,
+    "pushed_at": "2026-11-04T11:47:21Z",
+    "open_issues": 1,
     "license": "GPL-2.0"
    }
   },
@@ -7720,8 +7766,8 @@
     "description": "Cave's 68000 shoot-'em-ups – DoDonPachi, ESP Ra.De., Guwange and the rest of the board's games – on the Analogue Pocket.",
     "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-01T12:11:37Z",
-    "open_issues": 3,
+    "pushed_at": "2026-11-04T10:48:32Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -7764,7 +7810,7 @@
     "description": "Great 1000 Miles Rally (Mille Miglia) for the Analogue Pocket – Kaneko's gtmr board as an openFPGA core",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-01T20:44:04Z",
+    "pushed_at": "2026-11-04T10:48:07Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -7808,8 +7854,8 @@
     "description": "Toaplan V2 on the Analogue Pocket.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-01T12:11:30Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-04T11:23:40Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -8001,7 +8047,7 @@
    "updaters": null,
    "github": {
     "description": "AI-created port of Kitrinx's Neo Geo Pocket / Color core to Analogue Pocket -- code by Claude (Anthropic), direction and hardware testing by janisc. Sleep, flash saves, cart-carrying savestates, real-time clock.",
-    "stars": 17,
+    "stars": 18,
     "archived": false,
     "pushed_at": "2026-10-24T15:38:24Z",
     "open_issues": 0,
@@ -12961,10 +13007,10 @@
     "owner": "mee55237",
     "name": "openfpga-minicube64"
    },
-   "download_url": "https://github.com/mee55237/openfpga-minicube64/releases/download/1.0.0/openfpga-minicube64-1.0.0.zip",
+   "download_url": "https://github.com/mee55237/openfpga-minicube64/releases/download/1.01/openfpga-minicube64-1.0.0.zip",
    "platform_id": "minicube64",
-   "version": "1.0.0",
-   "release_date": "2026-10-17",
+   "version": "1.0.1",
+   "release_date": "2026-11-04",
    "platform": {
     "category": "fantasy console",
     "name": "Minicube64",
@@ -12987,7 +13033,7 @@
     "description": "Minicube64 for the Analogue Pocket",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-10-25T00:12:35Z",
+    "pushed_at": "2026-11-04T04:41:44Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -13140,7 +13186,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket openFPGA arcade core for Moo Mesa and Bucky O Hare (World EAB)",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-10-24T15:49:13Z",
     "open_issues": 0,
@@ -14730,7 +14776,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for Wild West C.O.W.-Boys of Moo Mesa (Konami 1992)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:05Z",
     "open_issues": 1,
@@ -15312,7 +15358,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15356,7 +15402,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15400,7 +15446,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15444,7 +15490,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15501,7 +15547,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15545,7 +15591,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15602,7 +15648,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15659,7 +15705,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15716,7 +15762,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15760,7 +15806,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15804,7 +15850,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15861,7 +15907,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15918,7 +15964,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -15975,7 +16021,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -16019,7 +16065,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -16076,7 +16122,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -16133,7 +16179,7 @@
    },
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -16177,7 +16223,7 @@
    "updaters": null,
    "github": {
     "description": "This repository contains distribution files of FPGA implementations by the Coin-Op Collection release group for the OpenFPGA platform on the Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-10-31T18:12:01Z",
     "open_issues": 0,
@@ -16505,7 +16551,7 @@
    "updaters": null,
    "github": {
     "description": "Diablo for openfpgaOS",
-    "stars": 27,
+    "stars": 28,
     "archived": false,
     "pushed_at": "2026-10-02T14:50:18Z",
     "open_issues": 2,
@@ -16677,9 +16723,9 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 40,
+    "stars": 43,
     "archived": false,
-    "pushed_at": "2026-11-03T13:40:23Z",
+    "pushed_at": "2026-11-03T23:12:09Z",
     "open_issues": 15,
     "license": "Apache-2.0"
    }
@@ -16760,7 +16806,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-10-29T19:51:21Z",
+    "pushed_at": "2026-11-04T02:09:02Z",
     "open_issues": 11,
     "license": "AGPL-3.0"
    }
@@ -16833,8 +16879,8 @@
     "description": "PICO-8-compatible player for Analogue Pocket",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-10-28T17:13:07Z",
-    "open_issues": 20,
+    "pushed_at": "2026-11-04T13:56:37Z",
+    "open_issues": 11,
     "license": "MIT"
    }
   },
@@ -16895,7 +16941,7 @@
     "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-10-28T17:13:11Z",
+    "pushed_at": "2026-11-04T12:13:40Z",
     "open_issues": 3,
     "license": null
    }
