@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-04T14:09:02.649Z",
+ "fetched_at": "2026-11-05T14:27:18.701Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -424,10 +424,10 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 60,
+    "stars": 67,
     "archived": false,
-    "pushed_at": "2026-10-29T18:34:56Z",
-    "open_issues": 5,
+    "pushed_at": "2026-11-05T11:49:28Z",
+    "open_issues": 4,
     "license": "GPL-2.0"
    }
   },
@@ -963,7 +963,7 @@
    "updaters": null,
    "github": {
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
-    "stars": 23,
+    "stars": 24,
     "archived": false,
     "pushed_at": "2026-11-02T19:09:01Z",
     "open_issues": 2,
@@ -1447,9 +1447,9 @@
    "updaters": null,
    "github": {
     "description": "Namco System 11 arcade core for Analogue Pocket (openFPGA), port of SYSTEM11_MiSTer",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
-    "pushed_at": "2026-10-29T22:27:28Z",
+    "pushed_at": "2026-11-05T00:37:20Z",
     "open_issues": 0,
     "license": "GPL-2.0"
    }
@@ -1526,7 +1526,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-10-31T22:10:01Z",
+    "pushed_at": "2026-11-05T14:23:30Z",
     "open_issues": 1,
     "license": null
    }
@@ -1610,9 +1610,9 @@
     "owner": "RetroDriven",
     "name": "CommanderKeen-Pocket"
    },
-   "download_url": "https://github.com/RetroDriven/CommanderKeen-Pocket/releases/download/v1.0.0/RetroDriven.CommanderKeen-v1.0.0.zip",
+   "download_url": "https://github.com/RetroDriven/CommanderKeen-Pocket/releases/download/v1.0.1/CommanderKeen-v1.0.1.zip",
    "platform_id": "keen",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "release_date": "2026-10-30",
    "platform": {
     "category": "Computer",
@@ -1636,7 +1636,7 @@
     "description": "",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-04T05:22:44Z",
+    "pushed_at": "2026-11-05T05:58:34Z",
     "open_issues": 0,
     "license": null
    }
@@ -2083,8 +2083,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 129,
     "archived": false,
-    "pushed_at": "2026-11-04T11:59:22Z",
-    "open_issues": 13,
+    "pushed_at": "2026-11-05T10:20:24Z",
+    "open_issues": 14,
     "license": "BSD-3-Clause"
    }
   },
@@ -2439,7 +2439,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 572,
+    "stars": 571,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -2484,7 +2484,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy Advance core for openFPGA on Analogue Pocket",
-    "stars": 689,
+    "stars": 688,
     "archived": false,
     "pushed_at": "2022-08-27T02:56:30Z",
     "open_issues": 64,
@@ -2529,7 +2529,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 572,
+    "stars": 571,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -2566,7 +2566,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Game Gear core for openFPGA on Analogue Pocket",
-    "stars": 207,
+    "stars": 206,
     "archived": false,
     "pushed_at": "2022-09-20T19:01:26Z",
     "open_issues": 13,
@@ -2795,7 +2795,7 @@
    "updaters": null,
    "github": {
     "description": "NES core for openFPGA on Analogue Pocket",
-    "stars": 201,
+    "stars": 200,
     "archived": false,
     "pushed_at": "2022-11-08T09:18:44Z",
     "open_issues": 16,
@@ -2869,7 +2869,7 @@
    "updaters": null,
    "github": {
     "description": "Sega SG-1000 core for openFPGA on Analogue Pocket",
-    "stars": 139,
+    "stars": 138,
     "archived": false,
     "pushed_at": "2022-08-27T02:59:17Z",
     "open_issues": 3,
@@ -2906,7 +2906,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Master System core for openFPGA on Analogue Pocket",
-    "stars": 173,
+    "stars": 172,
     "archived": false,
     "pushed_at": "2022-08-27T02:58:28Z",
     "open_issues": 13,
@@ -2990,7 +2990,7 @@
    "updaters": null,
    "github": {
     "description": "Super Gameboy core for openFPGA on Analogue Pocket",
-    "stars": 82,
+    "stars": 81,
     "archived": false,
     "pushed_at": "2022-11-08T08:55:53Z",
     "open_issues": 12,
@@ -3673,7 +3673,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-04T00:24:01Z",
+    "pushed_at": "2026-11-05T00:24:04Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -3867,7 +3867,7 @@
    "updaters": null,
    "github": {
     "description": "Pocket PSX Core",
-    "stars": 14,
+    "stars": 15,
     "archived": false,
     "pushed_at": "2026-11-01T18:08:18Z",
     "open_issues": 1,
@@ -3905,7 +3905,7 @@
     "description": "Tau — an Analogue Pocket music player core, derived from HarpMudd MP3 Player",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-10-30T10:49:59Z",
+    "pushed_at": "2026-11-04T22:53:48Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -6871,10 +6871,10 @@
     "owner": "defgenx",
     "name": "openfpga-C64"
    },
-   "download_url": "https://github.com/defgenx/openfpga-C64/releases/download/v0.2.3/defgenx.C64.zip",
+   "download_url": "https://github.com/defgenx/openfpga-C64/releases/download/v0.2.4/defgenx.C64.zip",
    "platform_id": "c64",
-   "version": "0.2.3",
-   "release_date": "2026-10-26",
+   "version": "0.2.4",
+   "release_date": "2026-11-04",
    "platform": {
     "category": "Computer",
     "name": "C64",
@@ -6890,7 +6890,37 @@
     "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-04T11:47:21Z",
-    "open_issues": 1,
+    "open_issues": 0,
+    "license": "GPL-2.0"
+   }
+  },
+  {
+   "identifier": "defgenx.VIC20",
+   "repository": {
+    "platform": "github",
+    "owner": "defgenx",
+    "name": "openfpga-VIC20"
+   },
+   "download_url": "https://github.com/defgenx/openfpga-VIC20/releases/download/v0.1.1/defgenx.VIC20.zip",
+   "platform_id": "vic20",
+   "version": "0.1.1",
+   "release_date": "2026-11-04",
+   "platform": {
+    "category": "Computer",
+    "name": "VIC-20",
+    "manufacturer": "Commodore International",
+    "year": 1980
+   },
+   "assets": [],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Commodore VIC-20 core for the Analogue Pocket (openFPGA), ported from VIC20_MiSTer",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-11-04T21:54:34Z",
+    "open_issues": 3,
     "license": "GPL-2.0"
    }
   },
@@ -7766,7 +7796,7 @@
     "description": "Cave's 68000 shoot-'em-ups – DoDonPachi, ESP Ra.De., Guwange and the rest of the board's games – on the Analogue Pocket.",
     "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-04T10:48:32Z",
+    "pushed_at": "2026-11-04T15:05:21Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -7778,10 +7808,10 @@
     "owner": "Frazilpop",
     "name": "Great-1000-Miles-Rally-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.0.1/Great-1000-Miles-Rally-Pocket-1.0.1.zip",
+   "download_url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.0.3/Great-1000-Miles-Rally-Pocket-1.0.3.zip",
    "platform_id": "kaneko16",
-   "version": "1.0.1",
-   "release_date": "2026-10-14",
+   "version": "1.0.3",
+   "release_date": "2026-11-05",
    "platform": {
     "category": "Arcade",
     "name": "Great 1000 Miles Rally",
@@ -7810,8 +7840,8 @@
     "description": "Great 1000 Miles Rally (Mille Miglia) for the Analogue Pocket – Kaneko's gtmr board as an openFPGA core",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-04T10:48:07Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-05T08:10:42Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -7822,10 +7852,10 @@
     "owner": "Frazilpop",
     "name": "Toaplan-V2-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/Toaplan-V2-Pocket/releases/download/v1.0.1/toaplan2-1.0.1.zip",
+   "download_url": "https://github.com/Frazilpop/Toaplan-V2-Pocket/releases/download/v1.0.2/toaplan2-1.0.2.zip",
    "platform_id": "toaplan2",
-   "version": "1.0.1",
-   "release_date": "2026-11-01",
+   "version": "1.0.2",
+   "release_date": "2026-11-04",
    "platform": {
     "category": "Arcade Multi",
     "name": "Toaplan V2",
@@ -7854,7 +7884,7 @@
     "description": "Toaplan V2 on the Analogue Pocket.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-04T11:23:40Z",
+    "pushed_at": "2026-11-04T19:40:21Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -8008,7 +8038,7 @@
    "updaters": null,
    "github": {
     "description": "Game.com FPGA core for Analogue Pocket, ported from GameCom_MiSTer.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-21T05:10:34Z",
     "open_issues": 0,
@@ -8086,7 +8116,7 @@
     "description": "",
     "stars": 34,
     "archived": false,
-    "pushed_at": "2026-08-20T04:48:23Z",
+    "pushed_at": "2026-11-05T12:19:01Z",
     "open_issues": 0,
     "license": null
    }
@@ -13031,7 +13061,7 @@
    "updaters": null,
    "github": {
     "description": "Minicube64 for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-04T04:41:44Z",
     "open_issues": 0,
@@ -14960,7 +14990,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for the Nokia N-Gage",
-    "stars": 3,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-10-27T13:50:26Z",
     "open_issues": 1,
@@ -16650,10 +16680,10 @@
     "owner": "toby01019",
     "name": "openFPGA-C64-MiSTer"
    },
-   "download_url": "https://github.com/toby01019/openFPGA-C64-MiSTer/releases/download/v0.5.3-alpha/C64-Pocket-0.5.3-Test-SD-EN.zip",
+   "download_url": "https://github.com/toby01019/openFPGA-C64-MiSTer/releases/download/v0.5.4-beta/C64-Pocket-0.5.4-beta-Test-SD-EN.zip",
    "platform_id": "c64",
-   "version": "0.5.3-alpha",
-   "release_date": "2026-10-27",
+   "version": "0.5.4-beta",
+   "release_date": "2026-11-04",
    "platform": {
     "category": "Computer",
     "name": "C64",
@@ -16686,7 +16716,14 @@
    "requires_license": false,
    "sponsor": null,
    "updaters": null,
-   "github": null
+   "github": {
+    "description": "MiSTer C64 core port for Analogue Pocket: D64/G64, EasyFlash, REU, virtual and Dock USB keyboards. Hardware-tested alpha, EN/DE guides, AI-assisted development.",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-11-05T09:48:21Z",
+    "open_issues": 1,
+    "license": null
+   }
   },
   {
    "identifier": "tortuga.Mirlo64",
@@ -16695,10 +16732,10 @@
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v0.7/tortuga.Mirlo64_0.7.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v0.8/tortuga.Mirlo64_0.8.zip",
    "platform_id": "n64",
-   "version": "0.7",
-   "release_date": "2026-10-31",
+   "version": "0.8",
+   "release_date": "2026-11-04",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -16723,10 +16760,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
-    "pushed_at": "2026-11-03T23:12:09Z",
-    "open_issues": 15,
+    "pushed_at": "2026-11-04T17:03:35Z",
+    "open_issues": 13,
     "license": "Apache-2.0"
    }
   },
@@ -16774,10 +16811,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.8/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.9/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.8",
-   "release_date": "2026-10-28",
+   "version": "0.7.9",
+   "release_date": "2026-11-04",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
@@ -16806,7 +16843,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-04T02:09:02Z",
+    "pushed_at": "2026-11-04T18:34:28Z",
     "open_issues": 11,
     "license": "AGPL-3.0"
    }
@@ -16818,10 +16855,10 @@
     "owner": "zenibako",
     "name": "pico8pocket"
    },
-   "download_url": "https://github.com/zenibako/pico8pocket/releases/download/v0.0.36/pico8pocket-v0.0.36.zip",
+   "download_url": "https://github.com/zenibako/pico8pocket/releases/download/v0.1.0/pico8pocket-v0.1.0.zip",
    "platform_id": "pico8",
-   "version": "0.0.36",
-   "release_date": "2026-10-28",
+   "version": "0.1.0",
+   "release_date": "2026-11-04",
    "platform": {
     "category": "Computer",
     "name": "PICO-8",
@@ -16879,8 +16916,8 @@
     "description": "PICO-8-compatible player for Analogue Pocket",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-04T13:56:37Z",
-    "open_issues": 11,
+    "pushed_at": "2026-11-04T18:16:54Z",
+    "open_issues": 12,
     "license": "MIT"
    }
   },
@@ -16891,9 +16928,9 @@
     "owner": "zenibako",
     "name": "VVVVVV-pocket"
    },
-   "download_url": "https://github.com/zenibako/VVVVVV-pocket/releases/download/v0.1.2/vvvvvv-openfpga.zip",
+   "download_url": "https://github.com/zenibako/VVVVVV-pocket/releases/download/v0.2.0/vvvvvv-openfpga.zip",
    "platform_id": "vvvvvv",
-   "version": "0.1.2",
+   "version": "0.2.0",
    "release_date": "2026-10-28",
    "platform": {
     "category": "Computer",
@@ -16904,7 +16941,9 @@
    "assets": [
     {
      "platform": "vvvvvv",
-     "filename": "vvvvvv.json",
+     "extensions": [
+      "json"
+     ],
      "core_specific": true
     },
     {
@@ -16941,7 +16980,7 @@
     "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-04T12:13:40Z",
+    "pushed_at": "2026-11-04T18:16:58Z",
     "open_issues": 3,
     "license": null
    }
