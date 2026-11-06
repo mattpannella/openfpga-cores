@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-05T14:27:18.701Z",
+ "fetched_at": "2026-11-06T14:03:25.264Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -389,16 +389,70 @@
    }
   },
   {
+   "identifier": "GuardianSoul.NintendoDS",
+   "repository": {
+    "platform": "github",
+    "owner": "GuardianSoul",
+    "name": "openfpga-NintendoDS"
+   },
+   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.0/GuardianSoul.NintendoDS_0.5.0_2026-11-06.zip",
+   "platform_id": "nds",
+   "version": "0.5.0",
+   "release_date": "2026-11-06",
+   "platform": {
+    "category": "Handheld",
+    "name": "Nintendo DS",
+    "manufacturer": "Nintendo",
+    "year": 2004
+   },
+   "assets": [
+    {
+     "platform": "nds",
+     "extensions": [
+      "nds"
+     ]
+    },
+    {
+     "platform": "nds",
+     "filename": "bios9.bin"
+    },
+    {
+     "platform": "nds",
+     "filename": "bios7.bin"
+    },
+    {
+     "platform": "nds",
+     "filename": "firmware.bin"
+    },
+    {
+     "platform": "nds",
+     "filename": "nds_boot.bin",
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "A Nintendo DS core for the Analogue Pocket",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-06T01:22:55Z",
+    "open_issues": 2,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "GuardianSoul.PlayStation",
    "repository": {
     "platform": "github",
     "owner": "GuardianSoul",
     "name": "openfpga-PlayStation"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.5.7/GuardianSoul.PlayStation_0.5.7_2026-10-29.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.5.8/GuardianSoul.PlayStation_0.5.8_2026-11-05.zip",
    "platform_id": "playstation",
-   "version": "0.5.7",
-   "release_date": "2026-10-29",
+   "version": "0.5.8",
+   "release_date": "2026-11-05",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -1485,7 +1539,7 @@
    "updaters": null,
    "github": {
     "description": "Atari 2600 core for openFPGA on Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-28T22:12:58Z",
     "open_issues": 0,
@@ -1524,9 +1578,9 @@
    "updaters": null,
    "github": {
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-05T14:23:30Z",
+    "pushed_at": "2026-11-06T01:48:16Z",
     "open_issues": 1,
     "license": null
    }
@@ -2083,7 +2137,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 129,
     "archived": false,
-    "pushed_at": "2026-11-05T10:20:24Z",
+    "pushed_at": "2026-11-06T08:46:52Z",
     "open_issues": 14,
     "license": "BSD-3-Clause"
    }
@@ -3673,7 +3727,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-05T00:24:04Z",
+    "pushed_at": "2026-11-06T00:24:26Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -3828,10 +3882,10 @@
     "owner": "akoaysigod",
     "name": "pocket_psx_core"
    },
-   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3/akoaysigod.PSX_0.3.zip",
+   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.1/akoaysigod.PSX_0.3.1.zip",
    "platform_id": "psx",
-   "version": "0.3",
-   "release_date": "2026-11-01",
+   "version": "0.3.1",
+   "release_date": "2026-11-05",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -3867,11 +3921,57 @@
    "updaters": null,
    "github": {
     "description": "Pocket PSX Core",
-    "stars": 15,
+    "stars": 16,
     "archived": false,
-    "pushed_at": "2026-11-01T18:08:18Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-05T20:50:12Z",
+    "open_issues": 2,
     "license": "GPL-2.0"
+   }
+  },
+  {
+   "identifier": "akoaysigod.Saturn",
+   "repository": {
+    "platform": "github",
+    "owner": "akoaysigod",
+    "name": "pocket_saturn_core"
+   },
+   "download_url": "https://github.com/akoaysigod/pocket_saturn_core/releases/download/v0.1/akoaysigod.Saturn_0.1.zip",
+   "platform_id": "saturn",
+   "version": "0.1-a8b",
+   "release_date": "2026-11-04",
+   "platform": {
+    "category": "Console",
+    "name": "Saturn",
+    "manufacturer": "Sega",
+    "year": 1994
+   },
+   "assets": [
+    {
+     "platform": "saturn",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "saturn",
+     "filename": "boot.rom",
+     "extensions": [
+      "rom",
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "A Sega Saturn core for Analogue Pocket",
+    "stars": 8,
+    "archived": false,
+    "pushed_at": "2026-11-05T22:46:51Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
    }
   },
   {
@@ -3905,7 +4005,7 @@
     "description": "Tau — an Analogue Pocket music player core, derived from HarpMudd MP3 Player",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-04T22:53:48Z",
+    "pushed_at": "2026-11-06T13:21:47Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -6684,7 +6784,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-20T14:03:26Z",
     "open_issues": 1,
@@ -6920,7 +7020,7 @@
     "stars": 0,
     "archived": false,
     "pushed_at": "2026-11-04T21:54:34Z",
-    "open_issues": 3,
+    "open_issues": 1,
     "license": "GPL-2.0"
    }
   },
@@ -7764,10 +7864,10 @@
     "owner": "Frazilpop",
     "name": "Cave-68000-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/Cave-68000-Pocket/releases/download/v1.1.1/cave68000-1.1.1.zip",
+   "download_url": "https://github.com/Frazilpop/Cave-68000-Pocket/releases/download/v1.1.2/cave68000-1.1.2.zip",
    "platform_id": "cave68000",
-   "version": "1.1.1",
-   "release_date": "2026-11-01",
+   "version": "1.1.2",
+   "release_date": "2026-11-05",
    "platform": {
     "category": "Arcade Multi",
     "name": "Cave 68000",
@@ -7796,8 +7896,8 @@
     "description": "Cave's 68000 shoot-'em-ups – DoDonPachi, ESP Ra.De., Guwange and the rest of the board's games – on the Analogue Pocket.",
     "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-04T15:05:21Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-05T17:03:13Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -7882,7 +7982,7 @@
    "updaters": null,
    "github": {
     "description": "Toaplan V2 on the Analogue Pocket.",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-11-04T19:40:21Z",
     "open_issues": 0,
@@ -8091,10 +8191,10 @@
     "owner": "neutralinsomniac",
     "name": "openfpga-megacd"
    },
-   "download_url": "https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.7/openfpga-megacd-0.3.7.zip",
+   "download_url": "https://github.com/neutralinsomniac/openfpga-megacd/releases/download/0.3.8/openfpga-megacd-0.3.8.zip",
    "platform_id": "megacd",
-   "version": "0.3.7",
-   "release_date": "2026-08-20",
+   "version": "0.3.8",
+   "release_date": "2026-11-05",
    "platform": {
     "category": "Console",
     "name": "MegaCD",
@@ -12835,7 +12935,7 @@
    "updaters": null,
    "github": {
     "description": "Cartridge utility for the Analogue Pocket: identifies and dumps Game Boy, Game Boy Color and Game Boy Advance cartridges over the Pocket's own connector",
-    "stars": 59,
+    "stars": 60,
     "archived": false,
     "pushed_at": "2026-09-20T05:19:45Z",
     "open_issues": 1,
@@ -13260,10 +13360,10 @@
    "sponsor": null,
    "updaters": null,
    "github": {
-    "description": "Konami pre-GX multi-game arcade core for Analogue Pocket openFPGA. Gaiapolis and Mystic Warriors playable; more games planned.",
+    "description": "Konami pre-GX arcade core for Analogue Pocket. Gaiapolis, Mystic Warriors and Violent Storm playable. Next: Metamorphic Force.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-10-24T21:52:46Z",
+    "pushed_at": "2026-11-06T12:32:16Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -16680,10 +16780,10 @@
     "owner": "toby01019",
     "name": "openFPGA-C64-MiSTer"
    },
-   "download_url": "https://github.com/toby01019/openFPGA-C64-MiSTer/releases/download/v0.5.4-beta/C64-Pocket-0.5.4-beta-Test-SD-EN.zip",
+   "download_url": "https://github.com/toby01019/openFPGA-C64-MiSTer/releases/download/v0.5.4/C64-Pocket-0.5.4-Test-SD-EN.zip",
    "platform_id": "c64",
-   "version": "0.5.4-beta",
-   "release_date": "2026-11-04",
+   "version": "0.5.4",
+   "release_date": "2026-11-06",
    "platform": {
     "category": "Computer",
     "name": "C64",
@@ -16720,8 +16820,8 @@
     "description": "MiSTer C64 core port for Analogue Pocket: D64/G64, EasyFlash, REU, virtual and Dock USB keyboards. Hardware-tested alpha, EN/DE guides, AI-assisted development.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-05T09:48:21Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-06T07:14:10Z",
+    "open_issues": 0,
     "license": null
    }
   },
@@ -16762,8 +16862,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 44,
     "archived": false,
-    "pushed_at": "2026-11-04T17:03:35Z",
-    "open_issues": 13,
+    "pushed_at": "2026-11-06T12:05:47Z",
+    "open_issues": 15,
     "license": "Apache-2.0"
    }
   },
@@ -16843,8 +16943,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-04T18:34:28Z",
-    "open_issues": 11,
+    "pushed_at": "2026-11-06T13:06:38Z",
+    "open_issues": 15,
     "license": "AGPL-3.0"
    }
   },
