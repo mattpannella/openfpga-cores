@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-06T14:03:25.264Z",
+ "fetched_at": "2026-11-07T12:46:31.729Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -296,7 +296,7 @@
    "updaters": null,
    "github": {
     "description": "A digital Game Boy Printer core for Analogue Pocket openFPGA.",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-09-10T19:42:39Z",
     "open_issues": 0,
@@ -395,9 +395,9 @@
     "owner": "GuardianSoul",
     "name": "openfpga-NintendoDS"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.0/GuardianSoul.NintendoDS_0.5.0_2026-11-06.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.1/GuardianSoul.NintendoDS_0.5.1_2026-11-06.zip",
    "platform_id": "nds",
-   "version": "0.5.0",
+   "version": "0.5.1",
    "release_date": "2026-11-06",
    "platform": {
     "category": "Handheld",
@@ -435,10 +435,10 @@
    "updaters": null,
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 1,
+    "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-06T01:22:55Z",
-    "open_issues": 2,
+    "pushed_at": "2026-11-06T20:13:10Z",
+    "open_issues": 3,
     "license": "GPL-3.0"
    }
   },
@@ -1017,7 +1017,7 @@
    "updaters": null,
    "github": {
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
-    "stars": 24,
+    "stars": 25,
     "archived": false,
     "pushed_at": "2026-11-02T19:09:01Z",
     "open_issues": 2,
@@ -1458,10 +1458,10 @@
     "owner": "McNast13",
     "name": "NamcoSystem11-Pocket"
    },
-   "download_url": "https://github.com/McNast13/NamcoSystem11-Pocket/releases/download/v0.2.1/NamcoSystem11-pocket-core-v0.2.1.zip",
+   "download_url": "https://github.com/McNast13/NamcoSystem11-Pocket/releases/download/v0.2.2/NamcoSystem11-pocket-core-v0.2.2.zip",
    "platform_id": "namco_system11",
-   "version": "0.2.1",
-   "release_date": "2026-10-29",
+   "version": "0.2.2",
+   "release_date": "2026-11-06",
    "platform": {
     "category": "Arcade Multi",
     "name": "Namco System 11",
@@ -1503,7 +1503,7 @@
     "description": "Namco System 11 arcade core for Analogue Pocket (openFPGA), port of SYSTEM11_MiSTer",
     "stars": 7,
     "archived": false,
-    "pushed_at": "2026-11-05T00:37:20Z",
+    "pushed_at": "2026-11-06T23:29:01Z",
     "open_issues": 0,
     "license": "GPL-2.0"
    }
@@ -1691,6 +1691,110 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-05T05:58:34Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "RetroDriven.SimCity",
+   "repository": {
+    "platform": "github",
+    "owner": "RetroDriven",
+    "name": "RetroDriven.SimCity"
+   },
+   "download_url": "https://github.com/RetroDriven/RetroDriven.SimCity/releases/download/v1.0.0/RetroDriven.SimCity-v1.0.0.zip",
+   "platform_id": "simcity",
+   "version": "1.0.0",
+   "release_date": "2026-11-05",
+   "platform": {
+    "category": "Computer",
+    "name": "SimCity",
+    "manufacturer": "Maxis",
+    "year": 1994
+   },
+   "assets": [
+    {
+     "platform": "simcity",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "pgf"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "ppf"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "ppf"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "ofsf"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "dat"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "dat"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "dat"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "dat"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "dat"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "dat"
+     ]
+    },
+    {
+     "platform": "simcity",
+     "extensions": [
+      "dat"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-11-07T04:27:30Z",
     "open_issues": 0,
     "license": null
    }
@@ -2135,10 +2239,10 @@
    "updaters": null,
    "github": {
     "description": "Emulator, Firmware, and Bitstream",
-    "stars": 129,
+    "stars": 130,
     "archived": false,
-    "pushed_at": "2026-11-06T08:46:52Z",
-    "open_issues": 14,
+    "pushed_at": "2026-11-07T12:23:16Z",
+    "open_issues": 12,
     "license": "BSD-3-Clause"
    }
   },
@@ -3522,7 +3626,7 @@
    "updaters": null,
    "github": {
     "description": "NES for the Analogue Pocket",
-    "stars": 224,
+    "stars": 225,
     "archived": false,
     "pushed_at": "2026-09-25T03:36:59Z",
     "open_issues": 15,
@@ -3727,7 +3831,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-06T00:24:26Z",
+    "pushed_at": "2026-11-07T00:21:41Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -3967,10 +4071,10 @@
    "updaters": null,
    "github": {
     "description": "A Sega Saturn core for Analogue Pocket",
-    "stars": 8,
+    "stars": 13,
     "archived": false,
     "pushed_at": "2026-11-05T22:46:51Z",
-    "open_issues": 0,
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -4005,7 +4109,7 @@
     "description": "Tau — an Analogue Pocket music player core, derived from HarpMudd MP3 Player",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-06T13:21:47Z",
+    "pushed_at": "2026-11-07T01:46:26Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -4047,7 +4151,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2023-03-19T02:29:41Z",
     "open_issues": 2,
@@ -6990,7 +7094,7 @@
     "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-04T11:47:21Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-2.0"
    }
   },
@@ -7057,7 +7161,7 @@
    "updaters": null,
    "github": {
     "description": "PCXT core for Analogue Pocket",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-07-27T14:57:17Z",
     "open_issues": 0,
@@ -7096,7 +7200,7 @@
    "updaters": null,
    "github": {
     "description": "Vector-06C FPGA core for the Analogue Pocket",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
     "pushed_at": "2026-03-05T18:36:40Z",
     "open_issues": 0,
@@ -13232,7 +13336,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 103,
+    "stars": 104,
     "archived": false,
     "pushed_at": "2026-10-25T17:52:11Z",
     "open_issues": 3,
@@ -16860,7 +16964,7 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 44,
+    "stars": 45,
     "archived": false,
     "pushed_at": "2026-11-06T12:05:47Z",
     "open_issues": 15,
@@ -16943,8 +17047,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-06T13:06:38Z",
-    "open_issues": 15,
+    "pushed_at": "2026-11-07T12:33:47Z",
+    "open_issues": 17,
     "license": "AGPL-3.0"
    }
   },
