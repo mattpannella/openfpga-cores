@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-07T12:46:31.729Z",
+ "fetched_at": "2026-11-08T13:04:53.614Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -304,16 +304,62 @@
    }
   },
   {
+   "identifier": "BitBird.GBA",
+   "repository": {
+    "platform": "github",
+    "owner": "kewalker",
+    "name": "gba-core"
+   },
+   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.1.0/BitBird.GBA_0.1.0.zip",
+   "platform_id": "gba",
+   "version": "0.1.0",
+   "release_date": "2026-11-07",
+   "platform": {
+    "category": "Handheld",
+    "name": "GBA",
+    "manufacturer": "Nintendo",
+    "year": 2001
+   },
+   "assets": [
+    {
+     "platform": "gba",
+     "extensions": [
+      "gba",
+      "bin"
+     ]
+    },
+    {
+     "platform": "gba",
+     "filename": "gba_bios.bin",
+     "extensions": [
+      "bin",
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-11-07T16:36:43Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "Chainy.Screamer",
    "repository": {
     "platform": "github",
     "owner": "dennisbohn",
     "name": "openfpga-screamer"
    },
-   "download_url": "https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.0.2/Chainy.Screamer_1.0.2.zip",
+   "download_url": "https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.1.0/Chainy.Screamer_1.1.0.zip",
    "platform_id": "screamer",
-   "version": "1.0.2",
-   "release_date": "2026-11-03",
+   "version": "1.1.0",
+   "release_date": "2026-11-07",
    "platform": {
     "category": "Computer",
     "name": "Screamer",
@@ -345,7 +391,7 @@
     "description": "An openFPGA core that runs Screamer (Graffiti / Virgin Interactive, 1995, MS-DOS) on the Analogue Pocket.",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-03T20:42:59Z",
+    "pushed_at": "2026-11-07T22:09:46Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -435,10 +481,10 @@
    "updaters": null,
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 3,
+    "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-06T20:13:10Z",
-    "open_issues": 3,
+    "pushed_at": "2026-11-08T11:38:49Z",
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -478,10 +524,10 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 67,
+    "stars": 68,
     "archived": false,
     "pushed_at": "2026-11-05T11:49:28Z",
-    "open_issues": 4,
+    "open_issues": 5,
     "license": "GPL-2.0"
    }
   },
@@ -949,7 +995,7 @@
    "release_date": "2026-08-14",
    "platform": {
     "category": "Handheld",
-    "name": "Game Boy Advance",
+    "name": "GBA",
     "manufacturer": "Nintendo",
     "year": 2001
    },
@@ -1419,10 +1465,10 @@
     "owner": "McNast13",
     "name": "OpenFPGA_Dragon32"
    },
-   "download_url": "https://github.com/McNast13/OpenFPGA_Dragon32/releases/download/v1.0.0/Dragon32-pocket-core-v1.0.0.zip",
+   "download_url": "https://github.com/McNast13/OpenFPGA_Dragon32/releases/download/v1.0.1/Dragon32-pocket-core-v1.0.1.zip",
    "platform_id": "dragon32",
-   "version": "1.0.0",
-   "release_date": "2026-10-03",
+   "version": "1.0.1",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Computer",
     "name": "Dragon 32",
@@ -1446,7 +1492,7 @@
     "description": "Dragon 32 openFPGA core for the Analogue Pocket, ported from the MiSTer CoCo2/Dragon core",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-10-03T22:39:29Z",
+    "pushed_at": "2026-11-08T00:13:33Z",
     "open_issues": 0,
     "license": "GPL-2.0"
    }
@@ -1553,10 +1599,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-7800"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.5/M_Atari7800_Pocket_2.2.5.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.6/M_Atari7800_Pocket_2.2.6.zip",
    "platform_id": "7800",
-   "version": "2.2.5",
-   "release_date": "2026-10-31",
+   "version": "2.2.6",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Console",
     "name": "Atari 7800 ProSystem",
@@ -1580,8 +1626,62 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-06T01:48:16Z",
+    "pushed_at": "2026-11-08T06:48:21Z",
     "open_issues": 1,
+    "license": null
+   }
+  },
+  {
+   "identifier": "Miasmark.Intellivision",
+   "repository": {
+    "platform": "github",
+    "owner": "Miasmark",
+    "name": "openFPGA-Intellivision"
+   },
+   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.5/M_Intellivision_Pocket_1.0.5.zip",
+   "platform_id": "intv",
+   "version": "1.0.5",
+   "release_date": "2026-11-08",
+   "platform": {
+    "category": "Console",
+    "name": "Intellivision",
+    "manufacturer": "Mattel Electronics",
+    "year": 1979
+   },
+   "assets": [
+    {
+     "platform": "intv",
+     "extensions": [
+      "int",
+      "bin",
+      "rom",
+      "itv"
+     ]
+    },
+    {
+     "platform": "intv",
+     "filename": "exec.bin",
+     "extensions": [
+      "bin"
+     ]
+    },
+    {
+     "platform": "intv",
+     "filename": "grom.bin",
+     "extensions": [
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Mattel Intellivision with the ECS, Intellivoice and JLP. Supports save states.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-11-08T06:54:03Z",
+    "open_issues": 0,
     "license": null
    }
   },
@@ -1652,9 +1752,9 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-03T16:39:37Z",
+    "pushed_at": "2026-11-08T06:37:54Z",
     "open_issues": 0,
-    "license": null
+    "license": "GPL-3.0"
    }
   },
   {
@@ -2241,8 +2341,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 130,
     "archived": false,
-    "pushed_at": "2026-11-07T12:23:16Z",
-    "open_issues": 12,
+    "pushed_at": "2026-11-08T08:59:19Z",
+    "open_issues": 10,
     "license": "BSD-3-Clause"
    }
   },
@@ -2617,7 +2717,7 @@
    "release_date": "2022-08-25",
    "platform": {
     "category": "Handheld",
-    "name": "Game Boy Advance",
+    "name": "GBA",
     "manufacturer": "Nintendo",
     "year": 2001
    },
@@ -3831,7 +3931,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-07T00:21:41Z",
+    "pushed_at": "2026-11-08T00:26:00Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -4025,7 +4125,7 @@
    "updaters": null,
    "github": {
     "description": "Pocket PSX Core",
-    "stars": 16,
+    "stars": 17,
     "archived": false,
     "pushed_at": "2026-11-05T20:50:12Z",
     "open_issues": 2,
@@ -4071,10 +4171,10 @@
    "updaters": null,
    "github": {
     "description": "A Sega Saturn core for Analogue Pocket",
-    "stars": 13,
+    "stars": 15,
     "archived": false,
     "pushed_at": "2026-11-05T22:46:51Z",
-    "open_issues": 2,
+    "open_issues": 4,
     "license": "GPL-3.0"
    }
   },
@@ -4085,10 +4185,10 @@
     "owner": "alfatreze",
     "name": "Tau-Alpha"
    },
-   "download_url": "https://github.com/alfatreze/Tau-Alpha/releases/download/v0.6.1/alfatreze.TAU_0.6.1_2026-10-21.zip",
+   "download_url": "https://github.com/alfatreze/Tau-Alpha/releases/download/v0.7.0/alfatreze.TAU_0.7.0_2026-11-08.zip",
    "platform_id": "tau",
-   "version": "0.6.1",
-   "release_date": "2026-10-21",
+   "version": "0.7.0",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Media Players",
     "name": "TAU",
@@ -4109,7 +4209,7 @@
     "description": "Tau — an Analogue Pocket music player core, derived from HarpMudd MP3 Player",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-07T01:46:26Z",
+    "pushed_at": "2026-11-08T09:20:57Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -7091,7 +7191,7 @@
    "updaters": null,
    "github": {
     "description": "Commodore 64 core for the Analogue Pocket (openFPGA), ported from C64_MiSTer",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-11-04T11:47:21Z",
     "open_issues": 1,
@@ -13267,7 +13367,7 @@
     "description": "Minicube64 for the Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-04T04:41:44Z",
+    "pushed_at": "2026-11-08T02:28:46Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -13317,7 +13417,7 @@
    "release_date": "2026-10-25",
    "platform": {
     "category": "Handheld",
-    "name": "Game Boy Advance",
+    "name": "GBA",
     "manufacturer": "Nintendo",
     "year": 2001
    },
@@ -13464,10 +13564,10 @@
    "sponsor": null,
    "updaters": null,
    "github": {
-    "description": "Konami pre-GX arcade core for Analogue Pocket. Gaiapolis, Mystic Warriors and Violent Storm playable. Next: Metamorphic Force.",
+    "description": "Konami pre-GX arcade core for Analogue Pocket. Gaiapolis, Mystic Warriors, Violent Storm and Metamorphic Force playable. Next: Martial Champion.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-06T12:32:16Z",
+    "pushed_at": "2026-11-08T12:03:30Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -16870,7 +16970,7 @@
    "updaters": null,
    "github": {
     "description": "Pro Action Replay MK3 openFPGA core integrated with a SNES core for the Analogue Pocket",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-06-30T06:13:02Z",
     "open_issues": 1,
@@ -16936,10 +17036,10 @@
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v0.8/tortuga.Mirlo64_0.8.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v0.9/tortuga.Mirlo64_0.9.zip",
    "platform_id": "n64",
-   "version": "0.8",
-   "release_date": "2026-11-04",
+   "version": "0.9",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -16964,10 +17064,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 45,
+    "stars": 48,
     "archived": false,
-    "pushed_at": "2026-11-06T12:05:47Z",
-    "open_issues": 15,
+    "pushed_at": "2026-11-08T10:31:47Z",
+    "open_issues": 13,
     "license": "Apache-2.0"
    }
   },
@@ -17015,10 +17115,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.9/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.10/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.9",
-   "release_date": "2026-11-04",
+   "version": "0.7.10",
+   "release_date": "2026-11-07",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
@@ -17047,7 +17147,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-07T12:33:47Z",
+    "pushed_at": "2026-11-07T19:12:10Z",
     "open_issues": 17,
     "license": "AGPL-3.0"
    }
