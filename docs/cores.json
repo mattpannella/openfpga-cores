@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-08T13:04:53.614Z",
+ "fetched_at": "2026-11-09T15:47:51.395Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -304,6 +304,58 @@
    }
   },
   {
+   "identifier": "BarabashkaD.Radio86RK",
+   "repository": {
+    "platform": "github",
+    "owner": "BarabashkaD",
+    "name": "radio86-rk-pocket"
+   },
+   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.6.2/BarabashkaD.Radio86RK_0.6.2_2026-11-08.zip",
+   "platform_id": "radio86rk",
+   "version": "0.6.2",
+   "release_date": "2026-11-08",
+   "platform": {
+    "category": "Computer",
+    "name": "Radio-86RK",
+    "manufacturer": "Radio magazine",
+    "year": 1986
+   },
+   "assets": [
+    {
+     "platform": "radio86rk",
+     "filename": "monitor.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "radio86rk",
+     "filename": "font.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": {
+    "previous": [],
+    "declare_ai": [
+     "Claude"
+    ]
+   },
+   "github": {
+    "description": "Radio-86RK openFPGA core for the Analogue Pocket, on the machine of the Karabas core",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-09T13:57:38Z",
+    "open_issues": 0,
+    "license": "BSD-3-Clause"
+   }
+  },
+  {
    "identifier": "BitBird.GBA",
    "repository": {
     "platform": "github",
@@ -342,7 +394,7 @@
    "updaters": null,
    "github": {
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
-    "stars": 0,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-11-07T16:36:43Z",
     "open_issues": 0,
@@ -356,10 +408,10 @@
     "owner": "dennisbohn",
     "name": "openfpga-screamer"
    },
-   "download_url": "https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.1.0/Chainy.Screamer_1.1.0.zip",
+   "download_url": "https://github.com/dennisbohn/openfpga-screamer/releases/download/v1.1.1/Chainy.Screamer_1.1.1.zip",
    "platform_id": "screamer",
-   "version": "1.1.0",
-   "release_date": "2026-11-07",
+   "version": "1.1.1",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Computer",
     "name": "Screamer",
@@ -391,7 +443,7 @@
     "description": "An openFPGA core that runs Screamer (Graffiti / Virgin Interactive, 1995, MS-DOS) on the Analogue Pocket.",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-07T22:09:46Z",
+    "pushed_at": "2026-11-08T21:59:48Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -441,10 +493,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-NintendoDS"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.1/GuardianSoul.NintendoDS_0.5.1_2026-11-06.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.2/GuardianSoul.NintendoDS_0.5.2_2026-11-08.zip",
    "platform_id": "nds",
-   "version": "0.5.1",
-   "release_date": "2026-11-06",
+   "version": "0.5.2",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Handheld",
     "name": "Nintendo DS",
@@ -481,7 +533,7 @@
    "updaters": null,
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 5,
+    "stars": 6,
     "archived": false,
     "pushed_at": "2026-11-08T11:38:49Z",
     "open_issues": 2,
@@ -524,7 +576,7 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 68,
+    "stars": 71,
     "archived": false,
     "pushed_at": "2026-11-05T11:49:28Z",
     "open_issues": 5,
@@ -1626,7 +1678,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-08T06:48:21Z",
+    "pushed_at": "2026-11-09T02:22:29Z",
     "open_issues": 1,
     "license": null
    }
@@ -1678,7 +1730,7 @@
    "updaters": null,
    "github": {
     "description": "Mattel Intellivision with the ECS, Intellivoice and JLP. Supports save states.",
-    "stars": 0,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-08T06:54:03Z",
     "open_issues": 0,
@@ -1752,7 +1804,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-08T06:37:54Z",
+    "pushed_at": "2026-11-09T10:02:48Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1892,7 +1944,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-07T04:27:30Z",
     "open_issues": 0,
@@ -2341,7 +2393,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 130,
     "archived": false,
-    "pushed_at": "2026-11-08T08:59:19Z",
+    "pushed_at": "2026-11-09T10:45:00Z",
     "open_issues": 10,
     "license": "BSD-3-Clause"
    }
@@ -2697,7 +2749,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 571,
+    "stars": 572,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -2742,7 +2794,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy Advance core for openFPGA on Analogue Pocket",
-    "stars": 688,
+    "stars": 689,
     "archived": false,
     "pushed_at": "2022-08-27T02:56:30Z",
     "open_issues": 64,
@@ -2787,7 +2839,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 571,
+    "stars": 572,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -3931,7 +3983,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-08T00:26:00Z",
+    "pushed_at": "2026-11-09T00:25:39Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -4086,10 +4138,10 @@
     "owner": "akoaysigod",
     "name": "pocket_psx_core"
    },
-   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.1/akoaysigod.PSX_0.3.1.zip",
+   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.2/akoaysigod.PSX_0.3.2.zip",
    "platform_id": "psx",
-   "version": "0.3.1",
-   "release_date": "2026-11-05",
+   "version": "0.3.2",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -4125,9 +4177,9 @@
    "updaters": null,
    "github": {
     "description": "Pocket PSX Core",
-    "stars": 17,
+    "stars": 18,
     "archived": false,
-    "pushed_at": "2026-11-05T20:50:12Z",
+    "pushed_at": "2026-11-08T23:10:22Z",
     "open_issues": 2,
     "license": "GPL-2.0"
    }
@@ -4139,10 +4191,10 @@
     "owner": "akoaysigod",
     "name": "pocket_saturn_core"
    },
-   "download_url": "https://github.com/akoaysigod/pocket_saturn_core/releases/download/v0.1/akoaysigod.Saturn_0.1.zip",
+   "download_url": "https://github.com/akoaysigod/pocket_saturn_core/releases/download/v0.1.1/akoaysigod.Saturn_0.1.1.zip",
    "platform_id": "saturn",
-   "version": "0.1-a8b",
-   "release_date": "2026-11-04",
+   "version": "0.1.1",
+   "release_date": "2026-11-05",
    "platform": {
     "category": "Console",
     "name": "Saturn",
@@ -4171,9 +4223,9 @@
    "updaters": null,
    "github": {
     "description": "A Sega Saturn core for Analogue Pocket",
-    "stars": 15,
+    "stars": 17,
     "archived": false,
-    "pushed_at": "2026-11-05T22:46:51Z",
+    "pushed_at": "2026-11-09T14:26:21Z",
     "open_issues": 4,
     "license": "GPL-3.0"
    }
@@ -7193,8 +7245,8 @@
     "description": "Commodore 64 core for the Analogue Pocket (openFPGA), ported from C64_MiSTer",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-04T11:47:21Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-09T15:00:19Z",
+    "open_issues": 0,
     "license": "GPL-2.0"
    }
   },
@@ -7221,7 +7273,7 @@
    "updaters": null,
    "github": {
     "description": "Commodore VIC-20 core for the Analogue Pocket (openFPGA), ported from VIC20_MiSTer",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-04T21:54:34Z",
     "open_issues": 1,
@@ -7386,8 +7438,8 @@
     "description": "",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-10-13T15:35:45Z",
-    "open_issues": 4,
+    "pushed_at": "2026-11-09T14:58:01Z",
+    "open_issues": 3,
     "license": "GPL-3.0"
    }
   },
@@ -8106,6 +8158,45 @@
    }
   },
   {
+   "identifier": "frazilpop.Genesis",
+   "repository": {
+    "platform": "github",
+    "owner": "Frazilpop",
+    "name": "Genesis-Pocket"
+   },
+   "download_url": "https://github.com/Frazilpop/Genesis-Pocket/releases/download/v1.0.0/genesis-1.0.0.zip",
+   "platform_id": "genesis",
+   "version": "1.0.0",
+   "release_date": "2026-11-08",
+   "platform": {
+    "category": "Console",
+    "name": "Genesis",
+    "manufacturer": "Sega",
+    "year": 1988
+   },
+   "assets": [
+    {
+     "platform": "genesis",
+     "extensions": [
+      "md",
+      "bin",
+      "gen"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Sega Genesis / Mega Drive core with save states",
+    "stars": 5,
+    "archived": false,
+    "pushed_at": "2026-11-08T23:44:13Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "frazilpop.Great 1000 Miles Rally",
    "repository": {
     "platform": "github",
@@ -8144,7 +8235,7 @@
     "description": "Great 1000 Miles Rally (Mille Miglia) for the Analogue Pocket – Kaneko's gtmr board as an openFPGA core",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-05T08:10:42Z",
+    "pushed_at": "2026-11-09T15:08:07Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -8295,7 +8386,7 @@
    "updaters": null,
    "github": {
     "description": "Universal TV/AV IR remote core for the Analogue Pocket (openFPGA)",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-12T00:37:30Z",
     "open_issues": 0,
@@ -8418,7 +8509,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 34,
+    "stars": 35,
     "archived": false,
     "pushed_at": "2026-11-05T12:19:01Z",
     "open_issues": 0,
@@ -13341,12 +13432,12 @@
     "owner": "mee55237",
     "name": "openfpga-minicube64"
    },
-   "download_url": "https://github.com/mee55237/openfpga-minicube64/releases/download/1.01/openfpga-minicube64-1.0.0.zip",
+   "download_url": "https://github.com/mee55237/openfpga-minicube64/releases/download/v1.0.2/openfpga-minicube64-1.0.0.zip",
    "platform_id": "minicube64",
-   "version": "1.0.1",
-   "release_date": "2026-11-04",
+   "version": "1.0.2",
+   "release_date": "2026-11-09",
    "platform": {
-    "category": "fantasy console",
+    "category": "Fantasy Console",
     "name": "Minicube64",
     "manufacturer": "AERIF°RM",
     "year": 2021
@@ -13367,7 +13458,7 @@
     "description": "Minicube64 for the Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-08T02:28:46Z",
+    "pushed_at": "2026-11-08T18:36:08Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -13439,7 +13530,7 @@
     "stars": 104,
     "archived": false,
     "pushed_at": "2026-10-25T17:52:11Z",
-    "open_issues": 3,
+    "open_issues": 4,
     "license": null
    }
   },
@@ -13534,10 +13625,10 @@
     "owner": "mmmax4",
     "name": "openFPGA-Konami-PreGX"
    },
-   "download_url": "https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.2.1/mmmax4.pregx-v0.2.1.zip",
+   "download_url": "https://github.com/mmmax4/openFPGA-Konami-PreGX/releases/download/v0.4.0/mmmax4.pregx-v0.4.0.zip",
    "platform_id": "pregx",
-   "version": "0.2.1",
-   "release_date": "2026-10-24",
+   "version": "0.4.0",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Arcade Multi",
     "name": "Konami pre-GX",
@@ -17064,10 +17155,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 48,
+    "stars": 50,
     "archived": false,
-    "pushed_at": "2026-11-08T10:31:47Z",
-    "open_issues": 13,
+    "pushed_at": "2026-11-08T19:31:14Z",
+    "open_issues": 10,
     "license": "Apache-2.0"
    }
   },
@@ -17147,8 +17238,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-07T19:12:10Z",
-    "open_issues": 17,
+    "pushed_at": "2026-11-09T14:23:13Z",
+    "open_issues": 18,
     "license": "AGPL-3.0"
    }
   },
@@ -17218,7 +17309,7 @@
    },
    "github": {
     "description": "PICO-8-compatible player for Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-04T18:16:54Z",
     "open_issues": 12,
