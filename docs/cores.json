@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-09T15:47:51.395Z",
+ "fetched_at": "2026-11-10T14:41:06.634Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -310,10 +310,10 @@
     "owner": "BarabashkaD",
     "name": "radio86-rk-pocket"
    },
-   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.6.2/BarabashkaD.Radio86RK_0.6.2_2026-11-08.zip",
+   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.7.1/BarabashkaD.Radio86RK_0.7.1_2026-11-09.zip",
    "platform_id": "radio86rk",
-   "version": "0.6.2",
-   "release_date": "2026-11-08",
+   "version": "0.7.1",
+   "release_date": "2026-11-09",
    "platform": {
     "category": "Computer",
     "name": "Radio-86RK",
@@ -350,8 +350,8 @@
     "description": "Radio-86RK openFPGA core for the Analogue Pocket, on the machine of the Karabas core",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-09T13:57:38Z",
-    "open_issues": 0,
+    "pushed_at": "2026-11-10T10:10:50Z",
+    "open_issues": 1,
     "license": "BSD-3-Clause"
    }
   },
@@ -362,10 +362,10 @@
     "owner": "kewalker",
     "name": "gba-core"
    },
-   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.1.0/BitBird.GBA_0.1.0.zip",
+   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.1.1/BitBird.GBA_0.1.1.zip",
    "platform_id": "gba",
-   "version": "0.1.0",
-   "release_date": "2026-11-07",
+   "version": "0.1.1",
+   "release_date": "2026-11-09",
    "platform": {
     "category": "Handheld",
     "name": "GBA",
@@ -396,8 +396,8 @@
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-07T16:36:43Z",
-    "open_issues": 0,
+    "pushed_at": "2026-11-09T20:00:09Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -1637,7 +1637,7 @@
    "updaters": null,
    "github": {
     "description": "Atari 2600 core for openFPGA on Analogue Pocket",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-28T22:12:58Z",
     "open_issues": 0,
@@ -1676,7 +1676,7 @@
    "updaters": null,
    "github": {
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-09T02:22:29Z",
     "open_issues": 1,
@@ -1786,10 +1786,10 @@
     "owner": "Newsdee",
     "name": "openfpga-apple2e"
    },
-   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.3.2/Apple2e_Pocket_0.3.2.zip",
+   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.3.5/Apple2e_Pocket_0.3.5.zip",
    "platform_id": "apple2e",
-   "version": "0.3.2",
-   "release_date": "2026-11-03",
+   "version": "0.3.5",
+   "release_date": "2026-11-08",
    "platform": {
     "category": "Computer",
     "name": "Apple IIe",
@@ -2391,9 +2391,9 @@
    "updaters": null,
    "github": {
     "description": "Emulator, Firmware, and Bitstream",
-    "stars": 130,
+    "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-09T10:45:00Z",
+    "pushed_at": "2026-11-10T09:50:55Z",
     "open_issues": 10,
     "license": "BSD-3-Clause"
    }
@@ -3983,7 +3983,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-09T00:25:39Z",
+    "pushed_at": "2026-11-10T00:22:15Z",
     "open_issues": 28,
     "license": "GPL-3.0"
    }
@@ -4191,13 +4191,13 @@
     "owner": "akoaysigod",
     "name": "pocket_saturn_core"
    },
-   "download_url": "https://github.com/akoaysigod/pocket_saturn_core/releases/download/v0.1.1/akoaysigod.Saturn_0.1.1.zip",
+   "download_url": "https://github.com/akoaysigod/pocket_saturn_core/releases/download/v0.1.2/akoaysigod.Saturn_0.1.2.zip",
    "platform_id": "saturn",
-   "version": "0.1.1",
-   "release_date": "2026-11-05",
+   "version": "0.1.2",
+   "release_date": "2026-11-09",
    "platform": {
     "category": "Console",
-    "name": "Saturn",
+    "name": "Sega Saturn",
     "manufacturer": "Sega",
     "year": 1994
    },
@@ -4223,9 +4223,9 @@
    "updaters": null,
    "github": {
     "description": "A Sega Saturn core for Analogue Pocket",
-    "stars": 17,
+    "stars": 18,
     "archived": false,
-    "pushed_at": "2026-11-09T14:26:21Z",
+    "pushed_at": "2026-11-09T23:30:11Z",
     "open_issues": 4,
     "license": "GPL-3.0"
    }
@@ -4258,8 +4258,8 @@
    "sponsor": null,
    "updaters": null,
    "github": {
-    "description": "Tau — an Analogue Pocket music player core, derived from HarpMudd MP3 Player",
-    "stars": 4,
+    "description": "Tau — an Analogue Pocket music player and audio Viz playground",
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-11-08T09:20:57Z",
     "open_issues": 2,
@@ -7227,10 +7227,10 @@
     "owner": "defgenx",
     "name": "openfpga-C64"
    },
-   "download_url": "https://github.com/defgenx/openfpga-C64/releases/download/v0.2.4/defgenx.C64.zip",
+   "download_url": "https://github.com/defgenx/openfpga-C64/releases/download/v0.2.5/defgenx.C64.zip",
    "platform_id": "c64",
-   "version": "0.2.4",
-   "release_date": "2026-11-04",
+   "version": "0.2.5",
+   "release_date": "2026-11-09",
    "platform": {
     "category": "Computer",
     "name": "C64",
@@ -7248,6 +7248,45 @@
     "pushed_at": "2026-11-09T15:00:19Z",
     "open_issues": 0,
     "license": "GPL-2.0"
+   }
+  },
+  {
+   "identifier": "defgenx.Saturn",
+   "repository": {
+    "platform": "github",
+    "owner": "defgenx",
+    "name": "openfpga-Saturn"
+   },
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.2/defgenx.Saturn.zip",
+   "platform_id": "saturn",
+   "version": "0.1.2",
+   "release_date": "2026-11-09",
+   "platform": {
+    "category": "Console",
+    "name": "Sega Saturn",
+    "manufacturer": "Sega",
+    "year": 1994
+   },
+   "assets": [
+    {
+     "platform": "saturn",
+     "extensions": [
+      "bin",
+      "rom"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
+    "stars": 8,
+    "archived": false,
+    "pushed_at": "2026-11-10T14:34:20Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
    }
   },
   {
@@ -8189,7 +8228,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Genesis / Mega Drive core with save states",
-    "stars": 5,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2026-11-08T23:44:13Z",
     "open_issues": 0,
@@ -8203,10 +8242,10 @@
     "owner": "Frazilpop",
     "name": "Great-1000-Miles-Rally-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.0.3/Great-1000-Miles-Rally-Pocket-1.0.3.zip",
+   "download_url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.1.0/Great-1000-Miles-Rally-Pocket-1.1.0.zip",
    "platform_id": "kaneko16",
-   "version": "1.0.3",
-   "release_date": "2026-11-05",
+   "version": "1.1.0",
+   "release_date": "2026-11-09",
    "platform": {
     "category": "Arcade",
     "name": "Great 1000 Miles Rally",
@@ -8358,7 +8397,7 @@
     "description": "Generative ambient music core for the Analogue Pocket (openFPGA): DRIFT, TIDES, HUSH and MOTHER",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-10-19T04:49:26Z",
+    "pushed_at": "2026-11-10T04:41:30Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -13530,7 +13569,7 @@
     "stars": 104,
     "archived": false,
     "pushed_at": "2026-10-25T17:52:11Z",
-    "open_issues": 4,
+    "open_issues": 5,
     "license": null
    }
   },
@@ -17197,6 +17236,157 @@
     "pushed_at": "2026-09-06T20:38:34Z",
     "open_issues": 6,
     "license": "MIT"
+   }
+  },
+  {
+   "identifier": "uniplexed.NeoMillie",
+   "repository": {
+    "platform": "github",
+    "owner": "uniplexed",
+    "name": "neomillie"
+   },
+   "download_url": "https://github.com/uniplexed/neomillie/releases/download/cart-v0.5.1/uniplexed.NeoMillie_0.5.1.zip",
+   "platform_id": "ng",
+   "version": "0.5.1",
+   "release_date": "2026-11-10",
+   "platform": {
+    "category": "Console",
+    "name": "Neo Geo",
+    "manufacturer": "SNK",
+    "year": 1990
+   },
+   "assets": [
+    {
+     "platform": "ng",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "ng",
+     "filename": "uni-bios_4_0.rom",
+     "extensions": [
+      "rom",
+      "sp1",
+      "bin"
+     ]
+    },
+    {
+     "platform": "ng",
+     "filename": "000-lo.lo",
+     "extensions": [
+      "lo"
+     ]
+    },
+    {
+     "platform": "ng",
+     "filename": "sfix.sfix",
+     "extensions": [
+      "sfix"
+     ]
+    },
+    {
+     "platform": "ng",
+     "extensions": [
+      "srom"
+     ]
+    },
+    {
+     "platform": "ng",
+     "extensions": [
+      "bin",
+      "pbin",
+      "prom"
+     ]
+    },
+    {
+     "platform": "ng",
+     "extensions": [
+      "cbin",
+      "crom0"
+     ]
+    },
+    {
+     "platform": "ng",
+     "extensions": [
+      "mbin",
+      "m1rom"
+     ]
+    },
+    {
+     "platform": "ng",
+     "extensions": [
+      "vbin",
+      "vroma0"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": {
+    "custom": [
+     "https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628"
+    ]
+   },
+   "updaters": null,
+   "github": {
+    "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
+    "stars": 4,
+    "archived": false,
+    "pushed_at": "2026-11-10T10:50:32Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "uniplexed.NeoMillieCD",
+   "repository": {
+    "platform": "github",
+    "owner": "uniplexed",
+    "name": "neomillie"
+   },
+   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.5.3/uniplexed.NeoMillieCD_0.5.3.zip",
+   "platform_id": "ngcd",
+   "version": "0.5.3",
+   "release_date": "2026-11-10",
+   "platform": {
+    "category": "Console",
+    "name": "Neo Geo CD",
+    "manufacturer": "SNK",
+    "year": 1994
+   },
+   "assets": [
+    {
+     "platform": "ngcd",
+     "filename": "uni-bioscd.rom",
+     "extensions": [
+      "rom",
+      "bin",
+      "sp1"
+     ]
+    },
+    {
+     "platform": "ngcd",
+     "filename": "000-lo.lo",
+     "extensions": [
+      "lo"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": {
+    "custom": [
+     "https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628"
+    ]
+   },
+   "updaters": null,
+   "github": {
+    "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
+    "stars": 4,
+    "archived": false,
+    "pushed_at": "2026-11-10T10:50:32Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
    }
   },
   {
