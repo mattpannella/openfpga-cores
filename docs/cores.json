@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-11T13:55:53.775Z",
+ "fetched_at": "2026-11-12T14:57:35.117Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -310,10 +310,10 @@
     "owner": "BarabashkaD",
     "name": "radio86-rk-pocket"
    },
-   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.7.1/BarabashkaD.Radio86RK_0.7.1_2026-11-09.zip",
+   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.8.2/BarabashkaD.Radio86RK_0.8.2_2026-11-11.zip",
    "platform_id": "radio86rk",
-   "version": "0.7.1",
-   "release_date": "2026-11-09",
+   "version": "0.8.2",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Computer",
     "name": "Radio-86RK",
@@ -350,7 +350,7 @@
     "description": "Radio-86RK openFPGA core for the Analogue Pocket, on the machine of the Karabas core",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-11T08:15:12Z",
+    "pushed_at": "2026-11-12T09:56:57Z",
     "open_issues": 0,
     "license": "BSD-3-Clause"
    }
@@ -362,13 +362,13 @@
     "owner": "kewalker",
     "name": "gba-core"
    },
-   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.1.1/BitBird.GBA_0.1.1.zip",
+   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.1.2/BitBird.GBA_0.1.2.zip",
    "platform_id": "gba",
-   "version": "0.1.1",
-   "release_date": "2026-11-09",
+   "version": "0.1.2",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Handheld",
-    "name": "GBA",
+    "name": "Game Boy Advance",
     "manufacturer": "Nintendo",
     "year": 2001
    },
@@ -396,8 +396,8 @@
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-09T20:00:09Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-11T23:00:50Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -533,10 +533,10 @@
    "updaters": null,
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-11-08T11:38:49Z",
-    "open_issues": 2,
+    "open_issues": 4,
     "license": "GPL-3.0"
    }
   },
@@ -576,7 +576,7 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 72,
+    "stars": 74,
     "archived": false,
     "pushed_at": "2026-11-05T11:49:28Z",
     "open_issues": 6,
@@ -942,7 +942,7 @@
    "updaters": null,
    "github": {
     "description": "Spy Hunter for the Analogue Pocket",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-10T21:42:00Z",
     "open_issues": 0,
@@ -1095,7 +1095,7 @@
    "release_date": "2026-08-14",
    "platform": {
     "category": "Handheld",
-    "name": "GBA",
+    "name": "Game Boy Advance",
     "manufacturer": "Nintendo",
     "year": 2001
    },
@@ -1163,7 +1163,7 @@
    "updaters": null,
    "github": {
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
-    "stars": 25,
+    "stars": 26,
     "archived": false,
     "pushed_at": "2026-11-02T19:09:01Z",
     "open_issues": 2,
@@ -1738,10 +1738,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-Intellivision"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.5/M_Intellivision_Pocket_1.0.5.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.6/M_Intellivision_Pocket_1.0.6.zip",
    "platform_id": "intv",
-   "version": "1.0.5",
-   "release_date": "2026-11-08",
+   "version": "1.0.6",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Console",
     "name": "Intellivision",
@@ -1780,7 +1780,7 @@
     "description": "Mattel Intellivision with the ECS, Intellivoice and JLP. Supports save states.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-08T06:54:03Z",
+    "pushed_at": "2026-11-11T19:06:48Z",
     "open_issues": 0,
     "license": null
    }
@@ -2404,10 +2404,10 @@
     "owner": "picocomputer",
     "name": "rp6502"
    },
-   "download_url": "https://github.com/picocomputer/rp6502/releases/download/v0.42/rp6502-0.42-pocket.zip",
+   "download_url": "https://github.com/picocomputer/rp6502/releases/download/v0.43/rp6502-0.43-pocket.zip",
    "platform_id": "rp6502",
-   "version": "0.42",
-   "release_date": "2026-10-26",
+   "version": "0.43",
+   "release_date": "2026-11-12",
    "platform": {
     "category": "Computer",
     "name": "Picocomputer 6502",
@@ -2441,8 +2441,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-11T10:25:17Z",
-    "open_issues": 13,
+    "pushed_at": "2026-11-12T04:03:47Z",
+    "open_issues": 12,
     "license": "BSD-3-Clause"
    }
   },
@@ -2817,7 +2817,7 @@
    "release_date": "2022-08-25",
    "platform": {
     "category": "Handheld",
-    "name": "GBA",
+    "name": "Game Boy Advance",
     "manufacturer": "Nintendo",
     "year": 2001
    },
@@ -3826,7 +3826,7 @@
    "updaters": null,
    "github": {
     "description": "NES for the Analogue Pocket",
-    "stars": 225,
+    "stars": 226,
     "archived": false,
     "pushed_at": "2026-09-25T03:36:59Z",
     "open_issues": 15,
@@ -4031,7 +4031,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-11T00:23:24Z",
+    "pushed_at": "2026-11-12T00:24:08Z",
     "open_issues": 29,
     "license": "GPL-3.0"
    }
@@ -4273,8 +4273,8 @@
     "description": "A Sega Saturn core for Analogue Pocket",
     "stars": 19,
     "archived": false,
-    "pushed_at": "2026-11-10T15:30:20Z",
-    "open_issues": 4,
+    "pushed_at": "2026-11-11T21:11:41Z",
+    "open_issues": 7,
     "license": "GPL-3.0"
    }
   },
@@ -4285,10 +4285,10 @@
     "owner": "alfatreze",
     "name": "Tau-Alpha"
    },
-   "download_url": "https://github.com/alfatreze/Tau-Alpha/releases/download/v0.7.0/alfatreze.TAU_0.7.0_2026-11-08.zip",
+   "download_url": "https://github.com/alfatreze/Tau-Alpha/releases/download/v0.7.1/alfatreze.TAU_0.7.1_2026-11-11.zip",
    "platform_id": "tau",
-   "version": "0.7.0",
-   "release_date": "2026-11-08",
+   "version": "0.7.1",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Media Players",
     "name": "TAU",
@@ -4304,12 +4304,15 @@
    ],
    "requires_license": false,
    "sponsor": null,
-   "updaters": null,
+   "updaters": {
+    "previous": [],
+    "declare_ai": []
+   },
    "github": {
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-08T09:20:57Z",
+    "pushed_at": "2026-11-12T13:54:35Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -7305,10 +7308,10 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.3/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.4/defgenx.Saturn.zip",
    "platform_id": "saturn",
-   "version": "0.1.3",
-   "release_date": "2026-11-10",
+   "version": "0.1.4",
+   "release_date": "2026-11-12",
    "platform": {
     "category": "Console",
     "name": "Sega Saturn",
@@ -7330,9 +7333,9 @@
    "updaters": null,
    "github": {
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
-    "pushed_at": "2026-11-10T14:45:28Z",
+    "pushed_at": "2026-11-12T11:55:07Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -8364,7 +8367,7 @@
    "updaters": null,
    "github": {
     "description": "Gaelco's two-player downhill snowboard racer.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-11T07:35:19Z",
     "open_issues": 0,
@@ -8452,7 +8455,7 @@
    "updaters": null,
    "github": {
     "description": "Gaelco's twin-cabinet rally racer, played on one screen by one player.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-11T06:42:20Z",
     "open_issues": 0,
@@ -8545,7 +8548,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket openFPGA core: the DMG panel and speaker model from brickboy — passive-matrix crosstalk, LCD persistence, air-gap drop shadow, reflector grain, dead electrode lines, sealed-box speaker",
-    "stars": 45,
+    "stars": 46,
     "archived": false,
     "pushed_at": "2026-09-02T23:51:56Z",
     "open_issues": 8,
@@ -8577,7 +8580,7 @@
     "description": "Generative ambient music core for the Analogue Pocket (openFPGA): DRIFT, TIDES, HUSH and MOTHER",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-10T04:41:30Z",
+    "pushed_at": "2026-11-12T08:42:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -13677,7 +13680,7 @@
     "description": "Minicube64 for the Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-08T18:36:08Z",
+    "pushed_at": "2026-11-12T02:45:33Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -13727,7 +13730,7 @@
    "release_date": "2026-10-25",
    "platform": {
     "category": "Handheld",
-    "name": "GBA",
+    "name": "Game Boy Advance",
     "manufacturer": "Nintendo",
     "year": 2001
    },
@@ -13916,10 +13919,10 @@
    "updaters": null,
    "github": {
     "description": "Atari Jaguar (cartridge) core for the Analogue Pocket, ported from Jaguar_MiSTer",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
     "pushed_at": "2026-11-11T01:36:15Z",
-    "open_issues": 4,
+    "open_issues": 3,
     "license": "GPL-2.0"
    }
   },
@@ -17233,7 +17236,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 8,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2026-08-20T23:54:17Z",
     "open_issues": 2,
@@ -17377,7 +17380,7 @@
     "stars": 50,
     "archived": false,
     "pushed_at": "2026-11-08T19:31:14Z",
-    "open_issues": 10,
+    "open_issues": 12,
     "license": "Apache-2.0"
    }
   },
@@ -17513,7 +17516,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-10T10:50:32Z",
+    "pushed_at": "2026-11-11T16:55:28Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17564,7 +17567,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-10T10:50:32Z",
+    "pushed_at": "2026-11-11T16:55:28Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17576,10 +17579,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.10/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.11/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.10",
-   "release_date": "2026-11-07",
+   "version": "0.7.11",
+   "release_date": "2026-11-12",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
@@ -17608,8 +17611,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-11T13:01:31Z",
-    "open_issues": 21,
+    "pushed_at": "2026-11-12T14:20:59Z",
+    "open_issues": 22,
     "license": "AGPL-3.0"
    }
   },
@@ -17679,10 +17682,10 @@
    },
    "github": {
     "description": "PICO-8-compatible player for Analogue Pocket",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-11-04T18:16:54Z",
-    "open_issues": 12,
+    "open_issues": 13,
     "license": "MIT"
    }
   },
