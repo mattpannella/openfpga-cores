@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-12T14:57:35.117Z",
+ "fetched_at": "2026-11-13T14:23:30.993Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -547,10 +547,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-PlayStation"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.5.8/GuardianSoul.PlayStation_0.5.8_2026-11-05.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.5.9/GuardianSoul.PlayStation_0.5.9_2026-11-12.zip",
    "platform_id": "playstation",
-   "version": "0.5.8",
-   "release_date": "2026-11-05",
+   "version": "0.5.9",
+   "release_date": "2026-11-12",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -572,14 +572,17 @@
    "sponsor": null,
    "updaters": {
     "previous": [],
-    "declare_ai": []
+    "declare_ai": [
+     "Claude",
+     "Codex"
+    ]
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
     "stars": 74,
     "archived": false,
-    "pushed_at": "2026-11-05T11:49:28Z",
-    "open_issues": 6,
+    "pushed_at": "2026-11-12T22:13:55Z",
+    "open_issues": 5,
     "license": "GPL-2.0"
    }
   },
@@ -1212,7 +1215,7 @@
     "stars": 90,
     "archived": false,
     "pushed_at": "2026-10-17T13:02:09Z",
-    "open_issues": 19,
+    "open_issues": 20,
     "license": "GPL-3.0"
    }
   },
@@ -1604,10 +1607,10 @@
     "owner": "McNast13",
     "name": "NamcoSystem11-Pocket"
    },
-   "download_url": "https://github.com/McNast13/NamcoSystem11-Pocket/releases/download/v0.2.2/NamcoSystem11-pocket-core-v0.2.2.zip",
+   "download_url": "https://github.com/McNast13/NamcoSystem11-Pocket/releases/download/v0.3.0/NamcoSystem11-pocket-core-v0.3.0.zip",
    "platform_id": "namco_system11",
-   "version": "0.2.2",
-   "release_date": "2026-11-06",
+   "version": "0.3.0",
+   "release_date": "2026-11-12",
    "platform": {
     "category": "Arcade Multi",
     "name": "Namco System 11",
@@ -1643,13 +1646,15 @@
     }
    ],
    "requires_license": false,
-   "sponsor": null,
+   "sponsor": {
+    "ko_fi": "https://ko-fi.com/mcnast13"
+   },
    "updaters": null,
    "github": {
     "description": "Namco System 11 arcade core for Analogue Pocket (openFPGA), port of SYSTEM11_MiSTer",
     "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-06T23:29:01Z",
+    "pushed_at": "2026-11-12T22:31:41Z",
     "open_issues": 0,
     "license": "GPL-2.0"
    }
@@ -1687,7 +1692,7 @@
     "description": "Atari 2600 core for openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-10-28T22:12:58Z",
+    "pushed_at": "2026-11-12T15:38:26Z",
     "open_issues": 0,
     "license": null
    }
@@ -1726,7 +1731,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-09T02:22:29Z",
+    "pushed_at": "2026-11-12T15:06:16Z",
     "open_issues": 1,
     "license": null
    }
@@ -1738,10 +1743,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-Intellivision"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.6/M_Intellivision_Pocket_1.0.6.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.7/M_Intellivision_Pocket_1.0.7.zip",
    "platform_id": "intv",
-   "version": "1.0.6",
-   "release_date": "2026-11-11",
+   "version": "1.0.7",
+   "release_date": "2026-11-12",
    "platform": {
     "category": "Console",
     "name": "Intellivision",
@@ -1755,7 +1760,7 @@
       "int",
       "bin",
       "rom",
-      "itv"
+      "luigi"
      ]
     },
     {
@@ -1780,7 +1785,7 @@
     "description": "Mattel Intellivision with the ECS, Intellivoice and JLP. Supports save states.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-11T19:06:48Z",
+    "pushed_at": "2026-11-12T17:44:46Z",
     "open_issues": 0,
     "license": null
    }
@@ -2441,8 +2446,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-12T04:03:47Z",
-    "open_issues": 12,
+    "pushed_at": "2026-11-13T09:27:09Z",
+    "open_issues": 11,
     "license": "BSD-3-Clause"
    }
   },
@@ -4031,7 +4036,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-12T00:24:08Z",
+    "pushed_at": "2026-11-13T00:23:23Z",
     "open_issues": 29,
     "license": "GPL-3.0"
    }
@@ -4273,8 +4278,8 @@
     "description": "A Sega Saturn core for Analogue Pocket",
     "stars": 19,
     "archived": false,
-    "pushed_at": "2026-11-11T21:11:41Z",
-    "open_issues": 7,
+    "pushed_at": "2026-11-13T00:39:26Z",
+    "open_issues": 9,
     "license": "GPL-3.0"
    }
   },
@@ -4312,7 +4317,7 @@
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-12T13:54:35Z",
+    "pushed_at": "2026-11-12T19:46:41Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -5310,7 +5315,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-04-13T18:25:19Z",
     "open_issues": 41,
@@ -5357,7 +5362,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-04-13T18:25:19Z",
     "open_issues": 41,
@@ -7335,8 +7340,8 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 10,
     "archived": false,
-    "pushed_at": "2026-11-12T11:55:07Z",
-    "open_issues": 0,
+    "pushed_at": "2026-11-13T12:00:28Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -13602,7 +13607,7 @@
    "updaters": null,
    "github": {
     "description": "Virtual Boy Core for Analogue Pocket",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
     "pushed_at": "2026-10-06T14:05:19Z",
     "open_issues": 2,
@@ -13678,7 +13683,7 @@
    "updaters": null,
    "github": {
     "description": "Minicube64 for the Analogue Pocket",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-11-12T02:45:33Z",
     "open_issues": 0,
@@ -13749,7 +13754,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 104,
+    "stars": 105,
     "archived": false,
     "pushed_at": "2026-10-25T17:52:11Z",
     "open_issues": 5,
@@ -17380,7 +17385,7 @@
     "stars": 50,
     "archived": false,
     "pushed_at": "2026-11-08T19:31:14Z",
-    "open_issues": 12,
+    "open_issues": 13,
     "license": "Apache-2.0"
    }
   },
@@ -17611,8 +17616,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-12T14:20:59Z",
-    "open_issues": 22,
+    "pushed_at": "2026-11-13T14:15:03Z",
+    "open_issues": 23,
     "license": "AGPL-3.0"
    }
   },
@@ -17685,7 +17690,7 @@
     "stars": 3,
     "archived": false,
     "pushed_at": "2026-11-04T18:16:54Z",
-    "open_issues": 13,
+    "open_issues": 14,
     "license": "MIT"
    }
   },
@@ -17749,7 +17754,7 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-04T18:16:58Z",
-    "open_issues": 3,
+    "open_issues": 4,
     "license": null
    }
   }
