@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-13T14:23:30.993Z",
+ "fetched_at": "2026-11-14T13:17:36.449Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -296,7 +296,7 @@
    "updaters": null,
    "github": {
     "description": "A digital Game Boy Printer core for Analogue Pocket openFPGA.",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2026-09-10T19:42:39Z",
     "open_issues": 0,
@@ -348,9 +348,9 @@
    },
    "github": {
     "description": "Radio-86RK openFPGA core for the Analogue Pocket, on the machine of the Karabas core",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-12T09:56:57Z",
+    "pushed_at": "2026-11-14T12:12:45Z",
     "open_issues": 0,
     "license": "BSD-3-Clause"
    }
@@ -547,10 +547,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-PlayStation"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.5.9/GuardianSoul.PlayStation_0.5.9_2026-11-12.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.5.10/GuardianSoul.PlayStation_0.5.10_2026-11-14.zip",
    "platform_id": "playstation",
-   "version": "0.5.9",
-   "release_date": "2026-11-12",
+   "version": "0.5.10",
+   "release_date": "2026-11-14",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -581,7 +581,7 @@
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
     "stars": 74,
     "archived": false,
-    "pushed_at": "2026-11-12T22:13:55Z",
+    "pushed_at": "2026-11-14T00:44:34Z",
     "open_issues": 5,
     "license": "GPL-2.0"
    }
@@ -1168,8 +1168,8 @@
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
     "stars": 26,
     "archived": false,
-    "pushed_at": "2026-11-02T19:09:01Z",
-    "open_issues": 2,
+    "pushed_at": "2026-11-13T22:44:13Z",
+    "open_issues": 3,
     "license": "GPL-3.0"
    }
   },
@@ -1215,7 +1215,7 @@
     "stars": 90,
     "archived": false,
     "pushed_at": "2026-10-17T13:02:09Z",
-    "open_issues": 20,
+    "open_issues": 19,
     "license": "GPL-3.0"
    }
   },
@@ -2446,7 +2446,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-13T09:27:09Z",
+    "pushed_at": "2026-11-14T08:23:22Z",
     "open_issues": 11,
     "license": "BSD-3-Clause"
    }
@@ -2802,7 +2802,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 572,
+    "stars": 571,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -2847,7 +2847,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy Advance core for openFPGA on Analogue Pocket",
-    "stars": 689,
+    "stars": 688,
     "archived": false,
     "pushed_at": "2022-08-27T02:56:30Z",
     "open_issues": 64,
@@ -2892,7 +2892,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 572,
+    "stars": 571,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -3043,7 +3043,7 @@
    "updaters": null,
    "github": {
     "description": "Genesis core for openFPGA on Analogue Pocket",
-    "stars": 105,
+    "stars": 104,
     "archived": false,
     "pushed_at": "2022-11-08T08:26:50Z",
     "open_issues": 16,
@@ -3353,7 +3353,7 @@
    "updaters": null,
    "github": {
     "description": "Super Gameboy core for openFPGA on Analogue Pocket",
-    "stars": 81,
+    "stars": 80,
     "archived": false,
     "pushed_at": "2022-11-08T08:55:53Z",
     "open_issues": 12,
@@ -4036,7 +4036,7 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-13T00:23:23Z",
+    "pushed_at": "2026-11-14T00:22:30Z",
     "open_issues": 29,
     "license": "GPL-3.0"
    }
@@ -4320,6 +4320,42 @@
     "pushed_at": "2026-11-12T19:46:41Z",
     "open_issues": 2,
     "license": "MIT"
+   }
+  },
+  {
+   "identifier": "alfatreze.Tau Gallery",
+   "repository": {
+    "platform": "github",
+    "owner": "alfatreze",
+    "name": "Tau-Gallery"
+   },
+   "download_url": "https://github.com/alfatreze/Tau-Gallery/releases/download/v0.9.0/alfatreze.Tau_Gallery_0.9.0_2026-11-14.zip",
+   "platform_id": "tau_gallery",
+   "version": "0.9.0",
+   "release_date": "2026-11-14",
+   "platform": {
+    "category": "Media Players",
+    "name": "Tau Gallery",
+    "manufacturer": "alfatreze",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "tau_gallery",
+     "filename": "tau.rom",
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Tau Gallery: a hardware-accelerated photo gallery core for the Analogue Pocket (openFPGA), with a hardware image decoder",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-11-14T02:36:36Z",
+    "open_issues": 0,
+    "license": "Apache-2.0"
    }
   },
   {
@@ -7313,10 +7349,10 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.4/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.5/defgenx.Saturn.zip",
    "platform_id": "saturn",
-   "version": "0.1.4",
-   "release_date": "2026-11-12",
+   "version": "0.1.5",
+   "release_date": "2026-11-13",
    "platform": {
     "category": "Console",
     "name": "Sega Saturn",
@@ -7490,7 +7526,7 @@
     "description": "",
     "stars": 9,
     "archived": false,
-    "pushed_at": "2026-10-10T00:40:30Z",
+    "pushed_at": "2026-11-14T00:12:41Z",
     "open_issues": 6,
     "license": "GPL-3.0"
    }
@@ -7574,7 +7610,7 @@
     "description": "",
     "stars": 9,
     "archived": false,
-    "pushed_at": "2026-10-10T00:40:30Z",
+    "pushed_at": "2026-11-14T00:12:41Z",
     "open_issues": 6,
     "license": "GPL-3.0"
    }
@@ -7615,7 +7651,7 @@
     "description": "",
     "stars": 9,
     "archived": false,
-    "pushed_at": "2026-10-10T00:40:30Z",
+    "pushed_at": "2026-11-14T00:12:41Z",
     "open_issues": 6,
     "license": "GPL-3.0"
    }
@@ -8331,7 +8367,7 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-09T15:08:07Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -8583,9 +8619,9 @@
    "updaters": null,
    "github": {
     "description": "Generative ambient music core for the Analogue Pocket (openFPGA): DRIFT, TIDES, HUSH and MOTHER",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-12T08:42:14Z",
+    "pushed_at": "2026-11-14T04:16:59Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -8613,7 +8649,7 @@
    "updaters": null,
    "github": {
     "description": "Universal TV/AV IR remote core for the Analogue Pocket (openFPGA)",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-10-12T00:37:30Z",
     "open_issues": 0,
@@ -13653,6 +13689,43 @@
    }
   },
   {
+   "identifier": "mee55237.GameTank",
+   "repository": {
+    "platform": "github",
+    "owner": "mee55237",
+    "name": "openfpga-gametank"
+   },
+   "download_url": "https://github.com/mee55237/openfpga-gametank/releases/download/v1.02/openfpga-gametank-1.0.2.zip",
+   "platform_id": "gametank",
+   "version": "1.0.2",
+   "release_date": "2026-11-14",
+   "platform": {
+    "category": "Console",
+    "name": "GameTank",
+    "manufacturer": "Clyde Shaffer",
+    "year": 2020
+   },
+   "assets": [
+    {
+     "platform": "gametank",
+     "extensions": [
+      "gtr"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Gametank for the Analogue Pocket",
+    "stars": 3,
+    "archived": false,
+    "pushed_at": "2026-11-13T22:14:44Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "mee55237.Minicube64",
    "repository": {
     "platform": "github",
@@ -17382,7 +17455,7 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 50,
+    "stars": 51,
     "archived": false,
     "pushed_at": "2026-11-08T19:31:14Z",
     "open_issues": 13,
@@ -17616,8 +17689,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-13T14:15:03Z",
-    "open_issues": 23,
+    "pushed_at": "2026-11-14T03:40:10Z",
+    "open_issues": 14,
     "license": "AGPL-3.0"
    }
   },
@@ -17754,7 +17827,7 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-04T18:16:58Z",
-    "open_issues": 4,
+    "open_issues": 3,
     "license": null
    }
   }
