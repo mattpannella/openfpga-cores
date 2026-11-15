@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-14T13:17:36.449Z",
+ "fetched_at": "2026-11-15T13:45:59.009Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -32,7 +32,7 @@
    "updaters": null,
    "github": {
     "description": "GB/GBC/GBA cartridge backup, save management and flash programming for Analogue Pocket / openFPGA",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2026-10-13T06:16:00Z",
     "open_issues": 0,
@@ -310,10 +310,10 @@
     "owner": "BarabashkaD",
     "name": "radio86-rk-pocket"
    },
-   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.8.2/BarabashkaD.Radio86RK_0.8.2_2026-11-11.zip",
+   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.9.0/BarabashkaD.Radio86RK_0.9.0_2026-11-14.zip",
    "platform_id": "radio86rk",
-   "version": "0.8.2",
-   "release_date": "2026-11-11",
+   "version": "0.9.0",
+   "release_date": "2026-11-14",
    "platform": {
     "category": "Computer",
     "name": "Radio-86RK",
@@ -339,7 +339,12 @@
     }
    ],
    "requires_license": false,
-   "sponsor": null,
+   "sponsor": {
+    "github": [
+     "https://github.com/sponsors/barabashkad"
+    ],
+    "buy_me_a_coffee": "https://buymeacoffee.com/barabashkad"
+   },
    "updaters": {
     "previous": [],
     "declare_ai": [
@@ -350,7 +355,7 @@
     "description": "Radio-86RK openFPGA core for the Analogue Pocket, on the machine of the Karabas core",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-14T12:12:45Z",
+    "pushed_at": "2026-11-15T01:09:41Z",
     "open_issues": 0,
     "license": "BSD-3-Clause"
    }
@@ -443,7 +448,54 @@
     "description": "An openFPGA core that runs Screamer (Graffiti / Virgin Interactive, 1995, MS-DOS) on the Analogue Pocket.",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-08T21:59:48Z",
+    "pushed_at": "2026-11-14T15:01:01Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "Chainy.Screamer2",
+   "repository": {
+    "platform": "github",
+    "owner": "dennisbohn",
+    "name": "openfpga-screamer2"
+   },
+   "download_url": "https://github.com/dennisbohn/openfpga-screamer2/releases/download/v1.1.1/Chainy.Screamer2_1.1.1.zip",
+   "platform_id": "screamer2",
+   "version": "1.1.1",
+   "release_date": "2026-11-14",
+   "platform": {
+    "category": "Computer",
+    "name": "Screamer 2",
+    "manufacturer": "Virgin Interactive",
+    "year": 1996
+   },
+   "assets": [
+    {
+     "platform": "screamer2",
+     "filename": "firmware.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "screamer2",
+     "filename": "program.bin",
+     "extensions": [
+      "bin"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "An openFPGA core that runs Screamer 2 (Graffiti / Virgin Interactive, 1996, MS-DOS) on the Analogue Pocket.",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-14T16:42:57Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -493,10 +545,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-NintendoDS"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.2/GuardianSoul.NintendoDS_0.5.2_2026-11-08.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.3/GuardianSoul.NintendoDS_0.5.3_2026-11-14.zip",
    "platform_id": "nds",
-   "version": "0.5.2",
-   "release_date": "2026-11-08",
+   "version": "0.5.3",
+   "release_date": "2026-11-14",
    "platform": {
     "category": "Handheld",
     "name": "Nintendo DS",
@@ -530,13 +582,19 @@
    ],
    "requires_license": false,
    "sponsor": null,
-   "updaters": null,
+   "updaters": {
+    "previous": [],
+    "declare_ai": [
+     "Claude",
+     "Codex"
+    ]
+   },
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
     "stars": 9,
     "archived": false,
-    "pushed_at": "2026-11-08T11:38:49Z",
-    "open_issues": 4,
+    "pushed_at": "2026-11-14T16:44:30Z",
+    "open_issues": 3,
     "license": "GPL-3.0"
    }
   },
@@ -582,7 +640,7 @@
     "stars": 74,
     "archived": false,
     "pushed_at": "2026-11-14T00:44:34Z",
-    "open_issues": 5,
+    "open_issues": 7,
     "license": "GPL-2.0"
    }
   },
@@ -1166,7 +1224,7 @@
    "updaters": null,
    "github": {
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
-    "stars": 26,
+    "stars": 27,
     "archived": false,
     "pushed_at": "2026-11-13T22:44:13Z",
     "open_issues": 3,
@@ -1743,10 +1801,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-Intellivision"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.7/M_Intellivision_Pocket_1.0.7.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.8/M_Intellivision_Pocket_1.0.8.zip",
    "platform_id": "intv",
-   "version": "1.0.7",
-   "release_date": "2026-11-12",
+   "version": "1.0.8",
+   "release_date": "2026-11-14",
    "platform": {
     "category": "Console",
     "name": "Intellivision",
@@ -1785,7 +1843,7 @@
     "description": "Mattel Intellivision with the ECS, Intellivoice and JLP. Supports save states.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-12T17:44:46Z",
+    "pushed_at": "2026-11-14T18:22:10Z",
     "open_issues": 0,
     "license": null
    }
@@ -2446,7 +2504,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-14T08:23:22Z",
+    "pushed_at": "2026-11-15T09:54:39Z",
     "open_issues": 11,
     "license": "BSD-3-Clause"
    }
@@ -4036,8 +4094,8 @@
     "description": "SNES for the Analogue Pocket",
     "stars": 448,
     "archived": false,
-    "pushed_at": "2026-11-14T00:22:30Z",
-    "open_issues": 29,
+    "pushed_at": "2026-11-14T14:05:46Z",
+    "open_issues": 28,
     "license": "GPL-3.0"
    }
   },
@@ -4276,7 +4334,7 @@
    "updaters": null,
    "github": {
     "description": "A Sega Saturn core for Analogue Pocket",
-    "stars": 19,
+    "stars": 20,
     "archived": false,
     "pushed_at": "2026-11-13T00:39:26Z",
     "open_issues": 9,
@@ -4351,9 +4409,9 @@
    "updaters": null,
    "github": {
     "description": "Tau Gallery: a hardware-accelerated photo gallery core for the Analogue Pocket (openFPGA), with a hardware image decoder",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-14T02:36:36Z",
+    "pushed_at": "2026-11-15T12:55:48Z",
     "open_issues": 0,
     "license": "Apache-2.0"
    }
@@ -7055,6 +7113,50 @@
    }
   },
   {
+   "identifier": "danimanx.SpaceFish",
+   "repository": {
+    "platform": "github",
+    "owner": "DanimanX",
+    "name": "SpaceFish"
+   },
+   "download_url": "https://github.com/DanimanX/SpaceFish/releases/download/v1.0.0/SpaceFish_Pocket_v1.0.0.zip",
+   "platform_id": "taitof3",
+   "version": "1.0.0",
+   "release_date": "2026-11-12",
+   "platform": {
+    "category": "Arcade",
+    "name": "Taito F3 System",
+    "manufacturer": "Taito",
+    "year": 1992
+   },
+   "assets": [
+    {
+     "platform": "taitof3",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "taitof3",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Taito F3 System arcade multigame openFPGA core for Analogue Pocket",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-13T21:35:19Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "danmorelle.Astrocade",
    "repository": {
     "platform": "github",
@@ -8407,7 +8509,7 @@
    "sponsor": null,
    "updaters": null,
    "github": {
-    "description": "Gaelco's two-player downhill snowboard racer.",
+    "description": "Gaelco's downhill snowboard racer.",
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-11T07:35:19Z",
@@ -13830,7 +13932,7 @@
     "stars": 105,
     "archived": false,
     "pushed_at": "2026-10-25T17:52:11Z",
-    "open_issues": 5,
+    "open_issues": 6,
     "license": null
    }
   },
@@ -17458,7 +17560,7 @@
     "stars": 51,
     "archived": false,
     "pushed_at": "2026-11-08T19:31:14Z",
-    "open_issues": 13,
+    "open_issues": 14,
     "license": "Apache-2.0"
    }
   },
@@ -17689,8 +17791,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-14T03:40:10Z",
-    "open_issues": 14,
+    "pushed_at": "2026-11-15T13:07:06Z",
+    "open_issues": 15,
     "license": "AGPL-3.0"
    }
   },
