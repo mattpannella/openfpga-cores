@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-15T13:45:59.009Z",
+ "fetched_at": "2026-11-16T15:24:28.416Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -115,7 +115,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Macross II (1993) for Analogue Pocket/openFPGA, with hardware-validated NMK16 video and audio.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-17T05:45:52Z",
     "open_issues": 0,
@@ -153,7 +153,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Super Spacefortress Macross (1992) for Analogue Pocket/openFPGA, with hardware-validated NMK16 video and audio.",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-06T16:34:08Z",
     "open_issues": 1,
@@ -355,7 +355,7 @@
     "description": "Radio-86RK openFPGA core for the Analogue Pocket, on the machine of the Karabas core",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-15T01:09:41Z",
+    "pushed_at": "2026-11-16T00:09:33Z",
     "open_issues": 0,
     "license": "BSD-3-Clause"
    }
@@ -399,7 +399,7 @@
    "updaters": null,
    "github": {
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-11T23:00:50Z",
     "open_issues": 0,
@@ -446,7 +446,7 @@
    "updaters": null,
    "github": {
     "description": "An openFPGA core that runs Screamer (Graffiti / Virgin Interactive, 1995, MS-DOS) on the Analogue Pocket.",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-14T15:01:01Z",
     "open_issues": 0,
@@ -493,7 +493,7 @@
    "updaters": null,
    "github": {
     "description": "An openFPGA core that runs Screamer 2 (Graffiti / Virgin Interactive, 1996, MS-DOS) on the Analogue Pocket.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-14T16:42:57Z",
     "open_issues": 0,
@@ -531,7 +531,7 @@
    "updaters": null,
    "github": {
     "description": "An openFPGA core for the Analogue Pocket that recreates the arcade hardware of **Nibbler** (Rock-Ola, 1982): the 6502 CPU, video, and the custom tone, SN76477 and analog sound circuits. Developed entirely by AI utilizing Claude Code",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-22T18:47:37Z",
     "open_issues": 0,
@@ -591,10 +591,10 @@
    },
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 9,
+    "stars": 11,
     "archived": false,
     "pushed_at": "2026-11-14T16:44:30Z",
-    "open_issues": 3,
+    "open_issues": 5,
     "license": "GPL-3.0"
    }
   },
@@ -637,10 +637,10 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 74,
+    "stars": 75,
     "archived": false,
     "pushed_at": "2026-11-14T00:44:34Z",
-    "open_issues": 7,
+    "open_issues": 8,
     "license": "GPL-2.0"
    }
   },
@@ -685,7 +685,7 @@
    "updaters": null,
    "github": {
     "description": "Berzerk for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-09-14T20:52:05Z",
     "open_issues": 0,
@@ -733,7 +733,7 @@
    "updaters": null,
    "github": {
     "description": "Bomb Jack for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-30T21:41:40Z",
     "open_issues": 0,
@@ -907,7 +907,7 @@
    "updaters": null,
    "github": {
     "description": "Ring King for the Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-08-15T14:25:53Z",
     "open_issues": 0,
@@ -955,7 +955,7 @@
    "updaters": null,
    "github": {
     "description": "Satan's Hollow for the Analogue Pocket",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-08-15T14:25:56Z",
     "open_issues": 0,
@@ -1136,7 +1136,7 @@
    "updaters": null,
    "github": {
     "description": "A port of the game Dstroy to the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-12T22:16:49Z",
     "open_issues": 0,
@@ -1173,7 +1173,7 @@
    "updaters": null,
    "github": {
     "description": "K3V GBA core for Analogue Pocket with RTC, save states, and fast-forward",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2026-08-15T00:03:11Z",
     "open_issues": 2,
@@ -1224,7 +1224,7 @@
    "updaters": null,
    "github": {
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
-    "stars": 27,
+    "stars": 28,
     "archived": false,
     "pushed_at": "2026-11-13T22:44:13Z",
     "open_issues": 3,
@@ -1560,7 +1560,7 @@
    "updaters": null,
    "github": {
     "description": "The openFPGA PCECD Core",
-    "stars": 67,
+    "stars": 68,
     "archived": false,
     "pushed_at": "2024-11-13T02:58:34Z",
     "open_issues": 37,
@@ -1710,7 +1710,7 @@
    "updaters": null,
    "github": {
     "description": "Namco System 11 arcade core for Analogue Pocket (openFPGA), port of SYSTEM11_MiSTer",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-11-12T22:31:41Z",
     "open_issues": 0,
@@ -1801,10 +1801,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-Intellivision"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.8/M_Intellivision_Pocket_1.0.8.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.9/M_Intellivision_Pocket_1.0.9.zip",
    "platform_id": "intv",
-   "version": "1.0.8",
-   "release_date": "2026-11-14",
+   "version": "1.0.9",
+   "release_date": "2026-11-15",
    "platform": {
     "category": "Console",
     "name": "Intellivision",
@@ -1843,7 +1843,7 @@
     "description": "Mattel Intellivision with the ECS, Intellivoice and JLP. Supports save states.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-14T18:22:10Z",
+    "pushed_at": "2026-11-15T19:10:26Z",
     "open_issues": 0,
     "license": null
    }
@@ -1883,7 +1883,7 @@
    },
    "github": {
     "description": "An Analogue Pocket core that plays Namco's Rally-X & New Rally-X.",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-10-10T12:09:00Z",
     "open_issues": 1,
@@ -2315,7 +2315,7 @@
    "updaters": null,
    "github": {
     "description": "Pocket port for the Xain'd Sleena MiSTer core",
-    "stars": 5,
+    "stars": 6,
     "archived": false,
     "pushed_at": "2026-09-26T09:35:05Z",
     "open_issues": 0,
@@ -2359,7 +2359,7 @@
    "updaters": null,
    "github": {
     "description": "SNK ASO/Alpha Mission gateware IP Core",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2023-11-16T19:30:23Z",
     "open_issues": 0,
@@ -2504,7 +2504,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-15T09:54:39Z",
+    "pushed_at": "2026-11-16T13:40:42Z",
     "open_issues": 11,
     "license": "BSD-3-Clause"
    }
@@ -2546,7 +2546,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 119,
+    "stars": 120,
     "archived": false,
     "pushed_at": "2022-08-23T15:16:15Z",
     "open_issues": 1,
@@ -2860,7 +2860,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 571,
+    "stars": 570,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -2905,7 +2905,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy Advance core for openFPGA on Analogue Pocket",
-    "stars": 688,
+    "stars": 687,
     "archived": false,
     "pushed_at": "2022-08-27T02:56:30Z",
     "open_issues": 64,
@@ -2950,7 +2950,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 571,
+    "stars": 570,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -2987,7 +2987,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Game Gear core for openFPGA on Analogue Pocket",
-    "stars": 206,
+    "stars": 205,
     "archived": false,
     "pushed_at": "2022-09-20T19:01:26Z",
     "open_issues": 13,
@@ -3290,7 +3290,7 @@
    "updaters": null,
    "github": {
     "description": "Sega SG-1000 core for openFPGA on Analogue Pocket",
-    "stars": 138,
+    "stars": 137,
     "archived": false,
     "pushed_at": "2022-08-27T02:59:17Z",
     "open_issues": 3,
@@ -3327,7 +3327,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Master System core for openFPGA on Analogue Pocket",
-    "stars": 172,
+    "stars": 171,
     "archived": false,
     "pushed_at": "2022-08-27T02:58:28Z",
     "open_issues": 13,
@@ -3530,7 +3530,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket openFPGA core for Namco Pac-Man hardware (Pac-Man, Ms. Pac-Man, and same-board variants).",
-    "stars": 14,
+    "stars": 15,
     "archived": false,
     "pushed_at": "2026-06-25T18:36:00Z",
     "open_issues": 1,
@@ -3889,7 +3889,7 @@
    "updaters": null,
    "github": {
     "description": "NES for the Analogue Pocket",
-    "stars": 226,
+    "stars": 227,
     "archived": false,
     "pushed_at": "2026-09-25T03:36:59Z",
     "open_issues": 15,
@@ -4048,7 +4048,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA Pong implementation, specifically for the Analogue Pocket",
-    "stars": 69,
+    "stars": 70,
     "archived": false,
     "pushed_at": "2023-01-04T22:31:28Z",
     "open_issues": 2,
@@ -4375,7 +4375,7 @@
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-12T19:46:41Z",
+    "pushed_at": "2026-11-16T09:32:51Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -4411,7 +4411,7 @@
     "description": "Tau Gallery: a hardware-accelerated photo gallery core for the Analogue Pocket (openFPGA), with a hardware image decoder",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-15T12:55:48Z",
+    "pushed_at": "2026-11-15T14:33:47Z",
     "open_issues": 0,
     "license": "Apache-2.0"
    }
@@ -4669,7 +4669,7 @@
    "updaters": null,
    "github": {
     "description": "A Sega 32x core for the Analogue Pocket",
-    "stars": 14,
+    "stars": 15,
     "archived": false,
     "pushed_at": "2026-10-02T12:33:20Z",
     "open_issues": 0,
@@ -4897,7 +4897,7 @@
    "updaters": null,
    "github": {
     "description": "Experimental NHL Open Ice revision 1.21 openFPGA port for Analogue Pocket. ROMs not included.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-25T09:09:56Z",
     "open_issues": 0,
@@ -5042,7 +5042,7 @@
    "updaters": null,
    "github": {
     "description": "Namco Dig Dug Compatible Gateware IP Core",
-    "stars": 24,
+    "stars": 25,
     "archived": false,
     "pushed_at": "2022-09-20T05:55:42Z",
     "open_issues": 3,
@@ -5090,7 +5090,7 @@
    "updaters": null,
    "github": {
     "description": "Namco Galaga Compatible Gateware IP Core for FPGA",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2022-09-15T22:14:48Z",
     "open_issues": 1,
@@ -5138,7 +5138,7 @@
    "updaters": null,
    "github": {
     "description": "Green Beret/Rush n' Attack Compatible Gateware IP Core",
-    "stars": 10,
+    "stars": 11,
     "archived": false,
     "pushed_at": "2022-10-03T12:13:05Z",
     "open_issues": 1,
@@ -5184,7 +5184,7 @@
    "updaters": null,
    "github": {
     "description": "Irem M72 Arcade Compatible Gateware IP Core",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2025-04-13T09:35:51Z",
     "open_issues": 3,
@@ -5355,7 +5355,7 @@
    "updaters": null,
    "github": {
     "description": "Namco Xevious Compatible Gateware IP Core",
-    "stars": 22,
+    "stars": 23,
     "archived": false,
     "pushed_at": "2022-09-25T04:00:01Z",
     "open_issues": 2,
@@ -5409,7 +5409,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 309,
+    "stars": 310,
     "archived": false,
     "pushed_at": "2026-04-13T18:25:19Z",
     "open_issues": 41,
@@ -5456,7 +5456,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 309,
+    "stars": 310,
     "archived": false,
     "pushed_at": "2026-04-13T18:25:19Z",
     "open_issues": 41,
@@ -5686,7 +5686,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket openFPGA core for Mattel Electronic Football II (1978, Rockwell MM77LA / PPS-4/1)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-08-29T20:01:31Z",
     "open_issues": 0,
@@ -5721,7 +5721,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket openFPGA core for the 1977 Mattel Electronic Football (Rockwell B6100)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-08-29T19:58:45Z",
     "open_issues": 0,
@@ -7149,10 +7149,10 @@
    "updaters": null,
    "github": {
     "description": "Taito F3 System arcade multigame openFPGA core for Analogue Pocket",
-    "stars": 1,
+    "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-13T21:35:19Z",
-    "open_issues": 0,
+    "pushed_at": "2026-11-16T12:31:42Z",
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -7439,7 +7439,7 @@
     "description": "Commodore 64 core for the Analogue Pocket (openFPGA), ported from C64_MiSTer",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-09T15:00:19Z",
+    "pushed_at": "2026-11-16T15:23:05Z",
     "open_issues": 1,
     "license": "GPL-2.0"
    }
@@ -7478,7 +7478,7 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 10,
     "archived": false,
-    "pushed_at": "2026-11-13T12:00:28Z",
+    "pushed_at": "2026-11-16T10:17:06Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -7626,7 +7626,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2026-11-14T00:12:41Z",
     "open_issues": 6,
@@ -7669,7 +7669,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-11-09T14:58:01Z",
     "open_issues": 3,
@@ -7710,7 +7710,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2026-11-14T00:12:41Z",
     "open_issues": 6,
@@ -7751,7 +7751,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2026-11-14T00:12:41Z",
     "open_issues": 6,
@@ -7787,7 +7787,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Arcade Asteroids (Atari, 1979) for Analogue Pocket.",
-    "stars": 43,
+    "stars": 44,
     "archived": false,
     "pushed_at": "2026-04-08T22:51:55Z",
     "open_issues": 0,
@@ -7822,7 +7822,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Arcade Dominos (Atari, 1977) for Analogue Pocket.",
-    "stars": 27,
+    "stars": 28,
     "archived": false,
     "pushed_at": "2022-10-05T13:51:01Z",
     "open_issues": 1,
@@ -7866,7 +7866,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 27,
+    "stars": 28,
     "archived": false,
     "pushed_at": "2026-04-07T03:44:25Z",
     "open_issues": 0,
@@ -7906,7 +7906,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Sega Genesis for Analogue Pocket.",
-    "stars": 129,
+    "stars": 130,
     "archived": false,
     "pushed_at": "2026-07-30T21:12:16Z",
     "open_issues": 21,
@@ -7982,7 +7982,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Arcade Lunar Lander (Atari, 1979) for Analogue Pocket.",
-    "stars": 35,
+    "stars": 36,
     "archived": false,
     "pushed_at": "2026-04-07T02:18:47Z",
     "open_issues": 0,
@@ -8082,7 +8082,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Arcade Space Race (Atari, 1973) for Analogue Pocket.",
-    "stars": 34,
+    "stars": 35,
     "archived": false,
     "pushed_at": "2022-10-11T20:26:13Z",
     "open_issues": 0,
@@ -8117,7 +8117,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA implementation of Arcade Super Breakout (Atari, 1978) for Analogue Pocket.",
-    "stars": 37,
+    "stars": 38,
     "archived": false,
     "pushed_at": "2026-04-05T06:33:11Z",
     "open_issues": 0,
@@ -8203,7 +8203,7 @@
    "updaters": null,
    "github": {
     "description": "Magical Cat Adventure (Wintechno LINDA) openFPGA core for Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-08-16T05:44:03Z",
     "open_issues": 1,
@@ -8248,7 +8248,7 @@
    "updaters": null,
    "github": {
     "description": "Rally Bike / Dash Yarou (Toaplan TP-012) openFPGA core for Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-08-16T05:50:00Z",
     "open_issues": 0,
@@ -8293,7 +8293,7 @@
    "updaters": null,
    "github": {
     "description": "Sega System 1/2 arcade openFPGA core for Analogue Pocket (MiSTer/blackwine port)",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-08-16T05:32:15Z",
     "open_issues": 0,
@@ -8339,7 +8339,7 @@
    "updaters": null,
    "github": {
     "description": "Sega System C/C2 arcade core for Analogue Pocket openFPGA",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-08-16T05:47:05Z",
     "open_issues": 0,
@@ -8383,7 +8383,7 @@
    "updaters": null,
    "github": {
     "description": "Cave's 68000 shoot-'em-ups – DoDonPachi, ESP Ra.De., Guwange and the rest of the board's games – on the Analogue Pocket.",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-11-05T17:03:13Z",
     "open_issues": 0,
@@ -8422,7 +8422,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Genesis / Mega Drive core with save states",
-    "stars": 10,
+    "stars": 12,
     "archived": false,
     "pushed_at": "2026-11-08T23:44:13Z",
     "open_issues": 0,
@@ -8466,7 +8466,7 @@
    "updaters": null,
    "github": {
     "description": "Great 1000 Miles Rally (Mille Miglia) for the Analogue Pocket – Kaneko's gtmr board as an openFPGA core",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-09T15:08:07Z",
     "open_issues": 1,
@@ -8510,7 +8510,7 @@
    "updaters": null,
    "github": {
     "description": "Gaelco's downhill snowboard racer.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-11T07:35:19Z",
     "open_issues": 0,
@@ -8554,7 +8554,7 @@
    "updaters": null,
    "github": {
     "description": "Toaplan V2 on the Analogue Pocket.",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-04T19:40:21Z",
     "open_issues": 0,
@@ -8598,7 +8598,7 @@
    "updaters": null,
    "github": {
     "description": "Gaelco's twin-cabinet rally racer, played on one screen by one player.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-11T06:42:20Z",
     "open_issues": 0,
@@ -8642,7 +8642,7 @@
    "updaters": null,
    "github": {
     "description": "Gaelco's top-down rally racer for one or two players, the forerunner of World Rally 2.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-11T07:02:01Z",
     "open_issues": 0,
@@ -8691,7 +8691,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket openFPGA core: the DMG panel and speaker model from brickboy — passive-matrix crosstalk, LCD persistence, air-gap drop shadow, reflector grain, dead electrode lines, sealed-box speaker",
-    "stars": 46,
+    "stars": 47,
     "archived": false,
     "pushed_at": "2026-09-02T23:51:56Z",
     "open_issues": 8,
@@ -8837,7 +8837,7 @@
    "updaters": null,
    "github": {
     "description": "AI-created port of Kitrinx's Neo Geo Pocket / Color core to Analogue Pocket -- code by Claude (Anthropic), direction and hardware testing by janisc. Sleep, flash saves, cart-carrying savestates, real-time clock.",
-    "stars": 18,
+    "stars": 19,
     "archived": false,
     "pushed_at": "2026-10-24T15:38:24Z",
     "open_issues": 0,
@@ -8874,7 +8874,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 35,
+    "stars": 36,
     "archived": false,
     "pushed_at": "2026-11-05T12:19:01Z",
     "open_issues": 0,
@@ -13783,7 +13783,7 @@
    "updaters": null,
    "github": {
     "description": "Atari Tempest arcade core for the Analogue Pocket (openFPGA)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-24T20:17:36Z",
     "open_issues": 0,
@@ -13820,9 +13820,9 @@
    "updaters": null,
    "github": {
     "description": "Gametank for the Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-13T22:14:44Z",
+    "pushed_at": "2026-11-16T04:52:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -13929,7 +13929,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 105,
+    "stars": 106,
     "archived": false,
     "pushed_at": "2026-10-25T17:52:11Z",
     "open_issues": 6,
@@ -13968,7 +13968,7 @@
    "updaters": null,
    "github": {
     "description": "Asterix World EAD arcade core for Analogue Pocket openFPGA, with source and ROM tools",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-24T15:49:10Z",
     "open_issues": 0,
@@ -14013,7 +14013,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket openFPGA arcade core for Moo Mesa and Bucky O Hare (World EAB)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-24T15:49:13Z",
     "open_issues": 0,
@@ -14058,7 +14058,7 @@
    "updaters": null,
    "github": {
     "description": "Konami pre-GX arcade core for Analogue Pocket. Gaiapolis, Mystic Warriors, Violent Storm and Metamorphic Force playable. Next: Martial Champion.",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-11-08T12:03:30Z",
     "open_issues": 0,
@@ -14102,7 +14102,7 @@
     "stars": 8,
     "archived": false,
     "pushed_at": "2026-11-11T01:36:15Z",
-    "open_issues": 3,
+    "open_issues": 2,
     "license": "GPL-2.0"
    }
   },
@@ -14213,7 +14213,7 @@
    "updaters": null,
    "github": {
     "description": "Bosconian - Star Destroyer (1981) for Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-08-16T20:19:53Z",
     "open_issues": 0,
@@ -14259,7 +14259,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 46,
+    "stars": 47,
     "archived": false,
     "pushed_at": "2024-11-02T23:32:03Z",
     "open_issues": 4,
@@ -14350,7 +14350,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2024-03-31T18:26:55Z",
     "open_issues": 0,
@@ -14394,7 +14394,7 @@
    "updaters": null,
    "github": {
     "description": "Bagman-compatible OpenFPGA Core",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2025-07-05T14:52:46Z",
     "open_issues": 2,
@@ -14438,7 +14438,7 @@
    "updaters": null,
    "github": {
     "description": "Defender for openFPGA",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2024-03-09T15:27:52Z",
     "open_issues": 0,
@@ -14473,7 +14473,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 12,
+    "stars": 13,
     "archived": false,
     "pushed_at": "2024-02-24T03:48:53Z",
     "open_issues": 1,
@@ -14508,7 +14508,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 11,
+    "stars": 12,
     "archived": false,
     "pushed_at": "2025-07-05T14:52:34Z",
     "open_issues": 0,
@@ -14552,7 +14552,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 10,
+    "stars": 11,
     "archived": false,
     "pushed_at": "2025-07-05T14:51:28Z",
     "open_issues": 0,
@@ -14596,7 +14596,7 @@
    "updaters": null,
    "github": {
     "description": "Gaplus-compatible core for Analogue Pocket",
-    "stars": 5,
+    "stars": 6,
     "archived": false,
     "pushed_at": "2024-06-08T17:59:51Z",
     "open_issues": 0,
@@ -14640,7 +14640,7 @@
    "updaters": null,
    "github": {
     "description": "Gauntlet-compatible FPGA core for Analogue Pocket",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2024-06-22T23:22:00Z",
     "open_issues": 0,
@@ -14720,7 +14720,7 @@
    "updaters": null,
    "github": {
     "description": "Gyruss-compatible openFPGA core",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2025-07-05T14:51:46Z",
     "open_issues": 0,
@@ -14764,7 +14764,7 @@
    "updaters": null,
    "github": {
     "description": "Joust2 / Williams 6809 \"Rev 2\" Compatible arcade core for Analogue Pocket",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2024-07-01T17:18:20Z",
     "open_issues": 0,
@@ -14799,7 +14799,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 12,
+    "stars": 13,
     "archived": false,
     "pushed_at": "2025-07-05T14:52:00Z",
     "open_issues": 0,
@@ -14884,7 +14884,7 @@
    "updaters": null,
    "github": {
     "description": "Robotron for Analogue Pocket",
-    "stars": 12,
+    "stars": 13,
     "archived": false,
     "pushed_at": "2026-05-15T02:27:36Z",
     "open_issues": 1,
@@ -14929,7 +14929,7 @@
    "updaters": null,
    "github": {
     "description": "Space Invaders Arcade Compatible Gateware Core",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-04-28T01:44:09Z",
     "open_issues": 0,
@@ -14973,7 +14973,7 @@
    "updaters": null,
    "github": {
     "description": "StarForce-compatible gateware core for Analogue Pocket",
-    "stars": 5,
+    "stars": 6,
     "archived": false,
     "pushed_at": "2025-07-30T03:12:28Z",
     "open_issues": 0,
@@ -15017,7 +15017,7 @@
    "updaters": null,
    "github": {
     "description": "Atari System 1 compatible FPGA core - port for Analogue Pocket",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
     "pushed_at": "2026-08-05T01:28:21Z",
     "open_issues": 2,
@@ -15151,7 +15151,7 @@
    "updaters": null,
    "github": {
     "description": "Data East 32-bit ARM \"DECO32\" Compatible Gateware IP Core",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-06-15T23:11:58Z",
     "open_issues": 0,
@@ -15197,7 +15197,7 @@
    "updaters": null,
    "github": {
     "description": "Irem M92 Arcade Compatible Gateware IP Core",
-    "stars": 15,
+    "stars": 16,
     "archived": false,
     "pushed_at": "2024-05-04T04:28:14Z",
     "open_issues": 4,
@@ -15375,7 +15375,7 @@
    "updaters": null,
    "github": {
     "description": "Atari System 2 Slopcore for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-15T07:32:26Z",
     "open_issues": 1,
@@ -15451,7 +15451,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for Cadash",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:34Z",
     "open_issues": 0,
@@ -15489,7 +15489,7 @@
    "updaters": null,
    "github": {
     "description": "A slopcore for Cloak and Dagger (Atari 1983)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:53Z",
     "open_issues": 0,
@@ -15527,7 +15527,7 @@
    "updaters": null,
    "github": {
     "description": "An Analogue Pocket Slopcore for Gaiapolis on Arcade",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-29T18:40:17Z",
     "open_issues": 0,
@@ -15565,7 +15565,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for Master of Weapon",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:55:25Z",
     "open_issues": 0,
@@ -15603,7 +15603,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for Wild West C.O.W.-Boys of Moo Mesa (Konami 1992)",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:05Z",
     "open_issues": 1,
@@ -15685,7 +15685,7 @@
    "updaters": null,
    "github": {
     "description": "A Namco Classic Collection Vol. 1 (AND 2!!) Slopcore for the Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:18Z",
     "open_issues": 0,
@@ -15729,7 +15729,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for NBA Jam",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:12Z",
     "open_issues": 1,
@@ -15831,7 +15831,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for Phoenix and Pleiades",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:55:17Z",
     "open_issues": 0,
@@ -15869,7 +15869,7 @@
    "updaters": null,
    "github": {
     "description": "An Analogue Pocket Slopcore for Pole Position",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-09-15T07:27:39Z",
     "open_issues": 0,
@@ -15913,7 +15913,7 @@
    "updaters": null,
    "github": {
     "description": "A Punch-Out!! Core for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:24Z",
     "open_issues": 0,
@@ -15951,7 +15951,7 @@
    "updaters": null,
    "github": {
     "description": "A Slopcore for Smash TV (Williams 1990)",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:48Z",
     "open_issues": 0,
@@ -15989,7 +15989,7 @@
    "updaters": null,
    "github": {
     "description": "A S.T.U.N. Runner Core for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:58Z",
     "open_issues": 0,
@@ -16027,7 +16027,7 @@
    "updaters": null,
    "github": {
     "description": "A Time Pilot Core for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:28Z",
     "open_issues": 0,
@@ -16065,7 +16065,7 @@
    "updaters": null,
    "github": {
     "description": "OpenFPGA implementation of Time Pilot '84 for the Analogue Pocket",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-13T21:54:39Z",
     "open_issues": 0,
@@ -16141,7 +16141,7 @@
    "updaters": null,
    "github": {
     "description": "A Xenophobe arcade core for the Analogue Pocket",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-13T21:55:05Z",
     "open_issues": 0,
@@ -17091,7 +17091,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2024-04-30T12:50:45Z",
     "open_issues": 1,
@@ -17132,7 +17132,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket port of jailbreak",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
     "pushed_at": "2024-03-03T09:35:01Z",
     "open_issues": 0,
@@ -17162,7 +17162,7 @@
    "updaters": null,
    "github": {
     "description": "Flappy Bird core for MiSTer, MiST, DeMiSTify, Pocket, Xilinx, GoWin, ...",
-    "stars": 21,
+    "stars": 22,
     "archived": false,
     "pushed_at": "2023-08-04T17:27:48Z",
     "open_issues": 0,
@@ -17207,7 +17207,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA Development for the Atari Dual 68k Boardset ",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-23T03:31:03Z",
     "open_issues": 0,
@@ -17252,7 +17252,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA Development for the Atari Dual 68k Boardset ",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-23T03:31:03Z",
     "open_issues": 0,
@@ -17297,7 +17297,7 @@
    "updaters": null,
    "github": {
     "description": "FPGA Development for the Atari Dual 68k Boardset ",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
     "pushed_at": "2026-10-23T03:31:03Z",
     "open_issues": 0,
@@ -17557,10 +17557,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 51,
+    "stars": 52,
     "archived": false,
-    "pushed_at": "2026-11-08T19:31:14Z",
-    "open_issues": 14,
+    "pushed_at": "2026-11-16T15:21:03Z",
+    "open_issues": 12,
     "license": "Apache-2.0"
    }
   },
@@ -17608,10 +17608,10 @@
     "owner": "uniplexed",
     "name": "neomillie"
    },
-   "download_url": "https://github.com/uniplexed/neomillie/releases/download/cart-v0.5.1/uniplexed.NeoMillie_0.5.1.zip",
+   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.6.0/uniplexed.NeoMillie_0.6.0.zip",
    "platform_id": "ng",
-   "version": "0.5.1",
-   "release_date": "2026-11-10",
+   "version": "0.6.0",
+   "release_date": "2026-11-15",
    "platform": {
     "category": "Console",
     "name": "Neo Geo",
@@ -17691,12 +17691,17 @@
      "https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628"
     ]
    },
-   "updaters": null,
+   "updaters": {
+    "previous": [],
+    "declare_ai": [
+     "Claude Code"
+    ]
+   },
    "github": {
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-11T16:55:28Z",
+    "pushed_at": "2026-11-15T20:57:50Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17708,10 +17713,10 @@
     "owner": "uniplexed",
     "name": "neomillie"
    },
-   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.5.3/uniplexed.NeoMillieCD_0.5.3.zip",
+   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.6.0/uniplexed.NeoMillieCD_0.6.0.zip",
    "platform_id": "ngcd",
-   "version": "0.5.3",
-   "release_date": "2026-11-10",
+   "version": "0.6.0",
+   "release_date": "2026-11-15",
    "platform": {
     "category": "Console",
     "name": "Neo Geo CD",
@@ -17742,12 +17747,17 @@
      "https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628"
     ]
    },
-   "updaters": null,
+   "updaters": {
+    "previous": [],
+    "declare_ai": [
+     "Claude Code"
+    ]
+   },
    "github": {
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-11T16:55:28Z",
+    "pushed_at": "2026-11-15T20:57:50Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17791,7 +17801,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-15T13:07:06Z",
+    "pushed_at": "2026-11-16T13:38:14Z",
     "open_issues": 15,
     "license": "AGPL-3.0"
    }
