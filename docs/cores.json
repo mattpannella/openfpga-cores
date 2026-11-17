@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-16T15:24:28.416Z",
+ "fetched_at": "2026-11-17T15:47:35.575Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -310,10 +310,10 @@
     "owner": "BarabashkaD",
     "name": "radio86-rk-pocket"
    },
-   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.9.0/BarabashkaD.Radio86RK_0.9.0_2026-11-14.zip",
+   "download_url": "https://github.com/BarabashkaD/radio86-rk-pocket/releases/download/v0.10.0/BarabashkaD.Radio86RK_0.10.0_2026-11-16.zip",
    "platform_id": "radio86rk",
-   "version": "0.9.0",
-   "release_date": "2026-11-14",
+   "version": "0.10.0",
+   "release_date": "2026-11-16",
    "platform": {
     "category": "Computer",
     "name": "Radio-86RK",
@@ -355,7 +355,7 @@
     "description": "Radio-86RK openFPGA core for the Analogue Pocket, on the machine of the Karabas core",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-16T00:09:33Z",
+    "pushed_at": "2026-11-16T21:54:27Z",
     "open_issues": 0,
     "license": "BSD-3-Clause"
    }
@@ -591,10 +591,10 @@
    },
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 11,
+    "stars": 12,
     "archived": false,
     "pushed_at": "2026-11-14T16:44:30Z",
-    "open_issues": 5,
+    "open_issues": 6,
     "license": "GPL-3.0"
    }
   },
@@ -772,7 +772,7 @@
    "updaters": null,
    "github": {
     "description": "MP3 player for the Analogue Pocket",
-    "stars": 21,
+    "stars": 22,
     "archived": false,
     "pushed_at": "2026-10-20T15:48:34Z",
     "open_issues": 0,
@@ -1224,7 +1224,7 @@
    "updaters": null,
    "github": {
     "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack.",
-    "stars": 28,
+    "stars": 29,
     "archived": false,
     "pushed_at": "2026-11-13T22:44:13Z",
     "open_issues": 3,
@@ -1724,10 +1724,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-2600"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-2600/releases/download/1.0.1/M_Atari2600_Pocket_1.0.1.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-2600/releases/download/1.1.0/M_Atari2600_Pocket_1.1.0.zip",
    "platform_id": "2600",
-   "version": "1.0.1",
-   "release_date": "2026-10-24",
+   "version": "1.1.0",
+   "release_date": "2026-11-16",
    "platform": {
     "category": "Console",
     "name": "Atari VCS (2600)",
@@ -1750,7 +1750,7 @@
     "description": "Atari 2600 core for openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-12T15:38:26Z",
+    "pushed_at": "2026-11-17T02:44:26Z",
     "open_issues": 0,
     "license": null
    }
@@ -1789,7 +1789,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-12T15:06:16Z",
+    "pushed_at": "2026-11-17T02:41:11Z",
     "open_issues": 1,
     "license": null
    }
@@ -2504,7 +2504,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-16T13:40:42Z",
+    "pushed_at": "2026-11-17T08:34:15Z",
     "open_issues": 11,
     "license": "BSD-3-Clause"
    }
@@ -2860,7 +2860,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 570,
+    "stars": 571,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -2905,7 +2905,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy Advance core for openFPGA on Analogue Pocket",
-    "stars": 687,
+    "stars": 688,
     "archived": false,
     "pushed_at": "2022-08-27T02:56:30Z",
     "open_issues": 64,
@@ -2950,7 +2950,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy and Game Boy Color cores for openFPGA on Analogue Pocket",
-    "stars": 570,
+    "stars": 571,
     "archived": false,
     "pushed_at": "2022-08-27T02:55:22Z",
     "open_issues": 43,
@@ -3891,8 +3891,8 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-09-25T03:36:59Z",
-    "open_issues": 15,
+    "pushed_at": "2026-11-17T00:01:45Z",
+    "open_issues": 16,
     "license": "GPL-3.0"
    }
   },
@@ -4092,7 +4092,7 @@
    "updaters": null,
    "github": {
     "description": "SNES for the Analogue Pocket",
-    "stars": 448,
+    "stars": 449,
     "archived": false,
     "pushed_at": "2026-11-14T14:05:46Z",
     "open_issues": 28,
@@ -4291,7 +4291,7 @@
     "stars": 19,
     "archived": false,
     "pushed_at": "2026-11-10T15:06:43Z",
-    "open_issues": 3,
+    "open_issues": 4,
     "license": "GPL-2.0"
    }
   },
@@ -4302,10 +4302,10 @@
     "owner": "akoaysigod",
     "name": "pocket_saturn_core"
    },
-   "download_url": "https://github.com/akoaysigod/pocket_saturn_core/releases/download/v0.1.2/akoaysigod.Saturn_0.1.2.zip",
+   "download_url": "https://github.com/akoaysigod/pocket_saturn_core/releases/download/v0.1.3/akoaysigod.Saturn_0.1.3.zip",
    "platform_id": "saturn",
-   "version": "0.1.2",
-   "release_date": "2026-11-09",
+   "version": "0.1.3",
+   "release_date": "2026-11-16",
    "platform": {
     "category": "Console",
     "name": "Sega Saturn",
@@ -4336,8 +4336,8 @@
     "description": "A Sega Saturn core for Analogue Pocket",
     "stars": 20,
     "archived": false,
-    "pushed_at": "2026-11-13T00:39:26Z",
-    "open_issues": 9,
+    "pushed_at": "2026-11-17T13:39:12Z",
+    "open_issues": 8,
     "license": "GPL-3.0"
    }
   },
@@ -7151,7 +7151,7 @@
     "description": "Taito F3 System arcade multigame openFPGA core for Analogue Pocket",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-16T12:31:42Z",
+    "pushed_at": "2026-11-17T12:32:49Z",
     "open_issues": 2,
     "license": "GPL-3.0"
    }
@@ -7451,10 +7451,10 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.5/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.6/defgenx.Saturn.zip",
    "platform_id": "saturn",
-   "version": "0.1.5",
-   "release_date": "2026-11-13",
+   "version": "0.1.6",
+   "release_date": "2026-11-16",
    "platform": {
     "category": "Console",
     "name": "Sega Saturn",
@@ -8397,10 +8397,10 @@
     "owner": "Frazilpop",
     "name": "Genesis-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/Genesis-Pocket/releases/download/v1.0.0/genesis-1.0.0.zip",
+   "download_url": "https://github.com/Frazilpop/Genesis-Pocket/releases/download/v1.0.1/genesis-1.0.1.zip",
    "platform_id": "genesis",
-   "version": "1.0.0",
-   "release_date": "2026-11-08",
+   "version": "1.0.1",
+   "release_date": "2026-11-16",
    "platform": {
     "category": "Console",
     "name": "Genesis",
@@ -8424,7 +8424,7 @@
     "description": "Sega Genesis / Mega Drive core with save states",
     "stars": 12,
     "archived": false,
-    "pushed_at": "2026-11-08T23:44:13Z",
+    "pushed_at": "2026-11-16T15:35:22Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -8468,7 +8468,7 @@
     "description": "Great 1000 Miles Rally (Mille Miglia) for the Analogue Pocket – Kaneko's gtmr board as an openFPGA core",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-09T15:08:07Z",
+    "pushed_at": "2026-11-17T09:09:04Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -13797,10 +13797,10 @@
     "owner": "mee55237",
     "name": "openfpga-gametank"
    },
-   "download_url": "https://github.com/mee55237/openfpga-gametank/releases/download/v1.02/openfpga-gametank-1.0.2.zip",
+   "download_url": "https://github.com/mee55237/openfpga-gametank/releases/download/v1.0.3/openfpga-gametank-1.0.3.zip",
    "platform_id": "gametank",
-   "version": "1.0.2",
-   "release_date": "2026-11-14",
+   "version": "1.0.3",
+   "release_date": "2026-11-16",
    "platform": {
     "category": "Console",
     "name": "GameTank",
@@ -13858,7 +13858,7 @@
    "updaters": null,
    "github": {
     "description": "Minicube64 for the Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-12T02:45:33Z",
     "open_issues": 0,
@@ -17559,8 +17559,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 52,
     "archived": false,
-    "pushed_at": "2026-11-16T15:21:03Z",
-    "open_issues": 12,
+    "pushed_at": "2026-11-17T07:36:51Z",
+    "open_issues": 7,
     "license": "Apache-2.0"
    }
   },
@@ -17699,7 +17699,7 @@
    },
    "github": {
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
-    "stars": 5,
+    "stars": 6,
     "archived": false,
     "pushed_at": "2026-11-15T20:57:50Z",
     "open_issues": 0,
@@ -17755,7 +17755,7 @@
    },
    "github": {
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
-    "stars": 5,
+    "stars": 6,
     "archived": false,
     "pushed_at": "2026-11-15T20:57:50Z",
     "open_issues": 0,
@@ -17801,7 +17801,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-16T13:38:14Z",
+    "pushed_at": "2026-11-16T21:12:53Z",
     "open_issues": 15,
     "license": "AGPL-3.0"
    }
