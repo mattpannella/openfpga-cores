@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-19T15:33:26.424Z",
+ "fetched_at": "2026-11-20T15:12:02.507Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -401,7 +401,7 @@
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-11T23:00:50Z",
+    "pushed_at": "2026-11-20T14:53:49Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -594,7 +594,7 @@
     "stars": 12,
     "archived": false,
     "pushed_at": "2026-11-14T16:44:30Z",
-    "open_issues": 7,
+    "open_issues": 8,
     "license": "GPL-3.0"
    }
   },
@@ -640,7 +640,7 @@
     "stars": 75,
     "archived": false,
     "pushed_at": "2026-11-14T00:44:34Z",
-    "open_issues": 8,
+    "open_issues": 9,
     "license": "GPL-2.0"
    }
   },
@@ -1273,7 +1273,7 @@
     "stars": 90,
     "archived": false,
     "pushed_at": "2026-10-17T13:02:09Z",
-    "open_issues": 19,
+    "open_issues": 20,
     "license": "GPL-3.0"
    }
   },
@@ -1762,10 +1762,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-7800"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.6/M_Atari7800_Pocket_2.2.6.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-7800/releases/download/2.2.7/M_Atari7800_Pocket_2.2.7.zip",
    "platform_id": "7800",
-   "version": "2.2.6",
-   "release_date": "2026-11-08",
+   "version": "2.2.7",
+   "release_date": "2026-11-20",
    "platform": {
     "category": "Console",
     "name": "Atari 7800 ProSystem",
@@ -1789,7 +1789,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-19T15:19:33Z",
+    "pushed_at": "2026-11-20T05:46:36Z",
     "open_issues": 1,
     "license": null
    }
@@ -1897,15 +1897,15 @@
     "owner": "Newsdee",
     "name": "openfpga-apple2e"
    },
-   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.3.5/Apple2e_Pocket_0.3.5.zip",
+   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.4.0/Apple2e_Pocket_0.4.0.zip",
    "platform_id": "apple2e",
-   "version": "0.3.5",
-   "release_date": "2026-11-08",
+   "version": "0.4.0",
+   "release_date": "2026-11-19",
    "platform": {
     "category": "Computer",
     "name": "Apple IIe",
     "manufacturer": "Apple",
-    "year": 1979
+    "year": 1983
    },
    "assets": [],
    "requires_license": false,
@@ -1915,8 +1915,8 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-19T15:17:58Z",
-    "open_issues": 0,
+    "pushed_at": "2026-11-20T05:19:36Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -2504,8 +2504,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-19T09:56:33Z",
-    "open_issues": 12,
+    "pushed_at": "2026-11-20T08:37:56Z",
+    "open_issues": 8,
     "license": "BSD-3-Clause"
    }
   },
@@ -3891,7 +3891,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-19T00:01:56Z",
+    "pushed_at": "2026-11-20T00:01:35Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4411,7 +4411,7 @@
     "description": "Tau Gallery: a hardware-accelerated photo gallery core for the Analogue Pocket (openFPGA), with a hardware image decoder",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-19T15:09:44Z",
+    "pushed_at": "2026-11-19T21:10:34Z",
     "open_issues": 0,
     "license": "Apache-2.0"
    }
@@ -4902,6 +4902,45 @@
     "pushed_at": "2026-10-25T09:09:56Z",
     "open_issues": 0,
     "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "bertrandom.SkyRoads",
+   "repository": {
+    "platform": "github",
+    "owner": "bertrandom",
+    "name": "skyroads-pocket"
+   },
+   "download_url": "https://github.com/bertrandom/skyroads-pocket/releases/download/v0.2.2/bertrandom.SkyRoads_0.2.2_2026-11-19.zip",
+   "platform_id": "skyroads",
+   "version": "0.2.2",
+   "release_date": "2026-11-19",
+   "platform": {
+    "category": "Computer",
+    "name": "SkyRoads",
+    "manufacturer": "Bluemoon Interactive",
+    "year": 1993
+   },
+   "assets": [
+    {
+     "platform": "skyroads",
+     "filename": "skyroads_fw.bin"
+    },
+    {
+     "platform": "skyroads",
+     "filename": "skyroads_data.bin"
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-20T01:12:51Z",
+    "open_issues": 0,
+    "license": null
    }
   },
   {
@@ -5607,7 +5646,7 @@
     "stars": 22,
     "archived": false,
     "pushed_at": "2024-09-21T16:56:02Z",
-    "open_issues": 5,
+    "open_issues": 6,
     "license": null
    }
   },
@@ -7193,7 +7232,7 @@
    "updaters": null,
    "github": {
     "description": "Psikyo 68k arcade (Tengai, Strikers 1945, Gunbird, Samurai Aces, Battle K-Road) openFPGA core for Analogue Pocket, ported from Arcade-Psikyo_MiSTer",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-18T02:02:53Z",
     "open_issues": 1,
@@ -7522,7 +7561,7 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 12,
     "archived": false,
-    "pushed_at": "2026-11-16T10:17:06Z",
+    "pushed_at": "2026-11-19T16:25:57Z",
     "open_issues": 2,
     "license": "GPL-3.0"
    }
@@ -8513,7 +8552,7 @@
     "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-17T09:09:04Z",
-    "open_issues": 1,
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -8524,10 +8563,10 @@
     "owner": "Frazilpop",
     "name": "PCEngineCD-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/PCEngineCD-Pocket/releases/download/v1.2.0/pcenginecd-1.2.0.zip",
+   "download_url": "https://github.com/Frazilpop/PCEngineCD-Pocket/releases/download/v1.2.1/pcenginecd-1.2.1.zip",
    "platform_id": "pcecd",
-   "version": "1.2.0",
-   "release_date": "2026-11-18",
+   "version": "1.2.1",
+   "release_date": "2026-11-19",
    "platform": {
     "category": "Console",
     "name": "PC Engine CD",
@@ -8563,9 +8602,9 @@
    "updaters": null,
    "github": {
     "description": "PC Engine CD core for the Analogue Pocket with save states",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
-    "pushed_at": "2026-11-18T23:19:13Z",
+    "pushed_at": "2026-11-20T11:19:15Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -8742,6 +8781,51 @@
     "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-11T07:02:01Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "frazilpop.X68000",
+   "repository": {
+    "platform": "github",
+    "owner": "Frazilpop",
+    "name": "X68000-Pocket"
+   },
+   "download_url": "https://github.com/Frazilpop/X68000-Pocket/releases/download/v1.0.0/x68000-1.0.0.zip",
+   "platform_id": "x68000",
+   "version": "1.0.0",
+   "release_date": "2026-11-19",
+   "platform": {
+    "category": "Computer",
+    "name": "X68000",
+    "manufacturer": "Sharp",
+    "year": 1987
+   },
+   "assets": [
+    {
+     "platform": "x68000",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "x68000",
+     "filename": "boot.rom",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Sharp X68000 home computer on the Analogue Pocket",
+    "stars": 3,
+    "archived": false,
+    "pushed_at": "2026-11-19T17:24:08Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17656,8 +17740,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 52,
     "archived": false,
-    "pushed_at": "2026-11-18T08:05:46Z",
-    "open_issues": 5,
+    "pushed_at": "2026-11-20T13:12:28Z",
+    "open_issues": 7,
     "license": "Apache-2.0"
    }
   },
@@ -17866,10 +17950,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.11/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.12/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.11",
-   "release_date": "2026-11-12",
+   "version": "0.7.12",
+   "release_date": "2026-11-19",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
@@ -17898,8 +17982,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-19T15:27:03Z",
-    "open_issues": 17,
+    "pushed_at": "2026-11-19T20:11:20Z",
+    "open_issues": 18,
     "license": "AGPL-3.0"
    }
   },
