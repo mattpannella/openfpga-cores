@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-21T14:29:21.522Z",
+ "fetched_at": "2026-11-22T14:24:38.092Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -605,10 +605,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-PlayStation"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.5.10/GuardianSoul.PlayStation_0.5.10_2026-11-14.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.6.0/GuardianSoul.PlayStation_0.6.0_2026-11-21.zip",
    "platform_id": "playstation",
-   "version": "0.5.10",
-   "release_date": "2026-11-14",
+   "version": "0.6.0",
+   "release_date": "2026-11-21",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -639,8 +639,8 @@
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
     "stars": 75,
     "archived": false,
-    "pushed_at": "2026-11-14T00:44:34Z",
-    "open_issues": 9,
+    "pushed_at": "2026-11-21T16:16:07Z",
+    "open_issues": 7,
     "license": "GPL-2.0"
    }
   },
@@ -1718,6 +1718,61 @@
    }
   },
   {
+   "identifier": "McNast13.Tekken3",
+   "repository": {
+    "platform": "github",
+    "owner": "McNast13",
+    "name": "Tekken3-Pocket-Core"
+   },
+   "download_url": "https://github.com/McNast13/Tekken3-Pocket-Core/releases/download/v0.0.1/Tekken3-pocket-core-v0.0.1.zip",
+   "platform_id": "tekken3",
+   "version": "0.0.1",
+   "release_date": "2026-11-21",
+   "platform": {
+    "category": "Arcade",
+    "name": "Tekken 3",
+    "manufacturer": "Namco",
+    "year": 1997
+   },
+   "assets": [
+    {
+     "platform": "tekken3",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "tekken3"
+    },
+    {
+     "platform": "tekken3"
+    },
+    {
+     "platform": "tekken3"
+    },
+    {
+     "platform": "tekken3"
+    },
+    {
+     "platform": "tekken3"
+    }
+   ],
+   "requires_license": false,
+   "sponsor": {
+    "ko_fi": "https://ko-fi.com/mcnast13"
+   },
+   "updaters": null,
+   "github": {
+    "description": "Tekken 3 (Namco System 12) arcade core for the Analogue Pocket - work in progress",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-21T01:45:50Z",
+    "open_issues": 0,
+    "license": "GPL-2.0"
+   }
+  },
+  {
    "identifier": "Miasmark.2600",
    "repository": {
     "platform": "github",
@@ -1801,10 +1856,10 @@
     "owner": "Miasmark",
     "name": "openFPGA-Intellivision"
    },
-   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.9/M_Intellivision_Pocket_1.0.9.zip",
+   "download_url": "https://github.com/Miasmark/openFPGA-Intellivision/releases/download/v1.0.10/M_Intellivision_Pocket_1.0.10.zip",
    "platform_id": "intv",
-   "version": "1.0.9",
-   "release_date": "2026-11-15",
+   "version": "1.0.10",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Console",
     "name": "Intellivision",
@@ -1843,7 +1898,7 @@
     "description": "Mattel Intellivision with the ECS, Intellivoice and JLP. Supports save states.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-21T01:56:34Z",
+    "pushed_at": "2026-11-22T07:18:21Z",
     "open_issues": 0,
     "license": null
    }
@@ -1885,8 +1940,8 @@
     "description": "An Analogue Pocket core that plays Namco's Rally-X & New Rally-X.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-10-10T12:09:00Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-22T10:18:27Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -2504,7 +2559,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-21T08:50:47Z",
+    "pushed_at": "2026-11-22T08:55:07Z",
     "open_issues": 10,
     "license": "BSD-3-Clause"
    }
@@ -3891,7 +3946,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-21T00:01:32Z",
+    "pushed_at": "2026-11-22T00:01:39Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4192,7 +4247,7 @@
    "updaters": null,
    "github": {
     "description": "Tamagotchi P1 for Analogue Pocket and MiSTer",
-    "stars": 177,
+    "stars": 176,
     "archived": false,
     "pushed_at": "2024-05-19T13:21:38Z",
     "open_issues": 1,
@@ -4337,7 +4392,7 @@
     "stars": 21,
     "archived": false,
     "pushed_at": "2026-11-17T13:39:12Z",
-    "open_issues": 8,
+    "open_issues": 9,
     "license": "GPL-3.0"
    }
   },
@@ -4375,7 +4430,7 @@
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-21T00:13:15Z",
+    "pushed_at": "2026-11-22T14:15:13Z",
     "open_issues": 2,
     "license": "MIT"
    }
@@ -4411,7 +4466,7 @@
     "description": "Tau Gallery: a hardware-accelerated photo gallery core for the Analogue Pocket (openFPGA), with a hardware image decoder",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-19T21:10:34Z",
+    "pushed_at": "2026-11-22T10:16:07Z",
     "open_issues": 0,
     "license": "Apache-2.0"
    }
@@ -7504,10 +7559,10 @@
     "owner": "defgenx",
     "name": "openfpga-C64"
    },
-   "download_url": "https://github.com/defgenx/openfpga-C64/releases/download/v0.2.6/defgenx.C64.zip",
+   "download_url": "https://github.com/defgenx/openfpga-C64/releases/download/v0.2.7/defgenx.C64.zip",
    "platform_id": "c64",
-   "version": "0.2.6",
-   "release_date": "2026-11-20",
+   "version": "0.2.7",
+   "release_date": "2026-11-21",
    "platform": {
     "category": "Computer",
     "name": "C64",
@@ -7522,7 +7577,7 @@
     "description": "Commodore 64 core for the Analogue Pocket (openFPGA), ported from C64_MiSTer",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-20T17:08:53Z",
+    "pushed_at": "2026-11-21T20:46:43Z",
     "open_issues": 1,
     "license": "GPL-2.0"
    }
@@ -7534,10 +7589,10 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.6/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.7/defgenx.Saturn.zip",
    "platform_id": "saturn",
-   "version": "0.1.6",
-   "release_date": "2026-11-16",
+   "version": "0.1.7",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Console",
     "name": "Sega Saturn",
@@ -7561,8 +7616,8 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 12,
     "archived": false,
-    "pushed_at": "2026-11-21T10:27:24Z",
-    "open_issues": 2,
+    "pushed_at": "2026-11-22T00:09:58Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -8563,10 +8618,10 @@
     "owner": "Frazilpop",
     "name": "PCEngineCD-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/PCEngineCD-Pocket/releases/download/v1.2.2/pcenginecd-1.2.2.zip",
+   "download_url": "https://github.com/Frazilpop/PCEngineCD-Pocket/releases/download/v1.2.3/pcenginecd-1.2.3.zip",
    "platform_id": "pcecd",
-   "version": "1.2.2",
-   "release_date": "2026-11-20",
+   "version": "1.2.3",
+   "release_date": "2026-11-21",
    "platform": {
     "category": "Console",
     "name": "PC Engine CD",
@@ -8578,13 +8633,6 @@
      "platform": "pcecd",
      "extensions": [
       "cue",
-      "pce"
-     ]
-    },
-    {
-     "platform": "pcecd",
-     "filename": "bios_3_0_jap.pce",
-     "extensions": [
       "pce"
      ]
     },
@@ -8605,7 +8653,7 @@
     "stars": 7,
     "archived": false,
     "pushed_at": "2026-11-21T14:09:51Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -8792,10 +8840,10 @@
     "owner": "Frazilpop",
     "name": "X68000-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/X68000-Pocket/releases/download/v1.0.0/x68000-1.0.0.zip",
+   "download_url": "https://github.com/Frazilpop/X68000-Pocket/releases/download/v1.0.1/x68000-1.0.1.zip",
    "platform_id": "x68000",
-   "version": "1.0.0",
-   "release_date": "2026-11-19",
+   "version": "1.0.1",
+   "release_date": "2026-11-21",
    "platform": {
     "category": "Computer",
     "name": "X68000",
@@ -8825,7 +8873,7 @@
     "description": "Sharp X68000 home computer on the Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-19T17:24:08Z",
+    "pushed_at": "2026-11-21T16:10:49Z",
     "open_issues": 2,
     "license": "GPL-3.0"
    }
@@ -14242,7 +14290,7 @@
     "stars": 3,
     "archived": false,
     "pushed_at": "2026-11-08T12:03:30Z",
-    "open_issues": 1,
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -14285,6 +14333,80 @@
     "pushed_at": "2026-11-11T01:36:15Z",
     "open_issues": 1,
     "license": "GPL-2.0"
+   }
+  },
+  {
+   "identifier": "mmnbass.System32",
+   "repository": {
+    "platform": "github",
+    "owner": "mmnbass",
+    "name": "openfpga-System32"
+   },
+   "download_url": "https://github.com/mmnbass/openfpga-System32/releases/download/v0.1.0/mmnbass.System32_0.1.0.zip",
+   "platform_id": "segas32",
+   "version": "0.1.0",
+   "release_date": "2026-11-21",
+   "platform": {
+    "category": "Arcade",
+    "name": "Sega System 32",
+    "manufacturer": "Sega",
+    "year": 1990
+   },
+   "assets": [
+    {
+     "platform": "segas32",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "segas32",
+     "extensions": [
+      "bin"
+     ]
+    },
+    {
+     "platform": "segas32",
+     "extensions": [
+      "bin"
+     ]
+    },
+    {
+     "platform": "segas32",
+     "extensions": [
+      "bin"
+     ]
+    },
+    {
+     "platform": "segas32",
+     "extensions": [
+      "bin"
+     ]
+    },
+    {
+     "platform": "segas32",
+     "extensions": [
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": {
+    "previous": [],
+    "declare_ai": [
+     "Claude Code",
+     "OpenAI Codex"
+    ]
+   },
+   "github": {
+    "description": "Sega System 32 arcade core for the Analogue Pocket, based on the MiSTer core by Meathax",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-22T13:36:32Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
    }
   },
   {
@@ -17740,8 +17862,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 53,
     "archived": false,
-    "pushed_at": "2026-11-21T12:12:30Z",
-    "open_issues": 6,
+    "pushed_at": "2026-11-22T14:03:33Z",
+    "open_issues": 5,
     "license": "Apache-2.0"
    }
   },
@@ -17950,10 +18072,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.12/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.13/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.12",
-   "release_date": "2026-11-19",
+   "version": "0.7.13",
+   "release_date": "2026-11-21",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
@@ -17982,7 +18104,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-21T13:58:17Z",
+    "pushed_at": "2026-11-22T13:29:59Z",
     "open_issues": 17,
     "license": "AGPL-3.0"
    }
@@ -17994,10 +18116,10 @@
     "owner": "zenibako",
     "name": "pico8pocket"
    },
-   "download_url": "https://github.com/zenibako/pico8pocket/releases/download/v0.1.0/pico8pocket-v0.1.0.zip",
+   "download_url": "https://github.com/zenibako/pico8pocket/releases/download/v0.1.1/pico8pocket-v0.1.1.zip",
    "platform_id": "pico8",
-   "version": "0.1.0",
-   "release_date": "2026-11-04",
+   "version": "0.1.1",
+   "release_date": "2026-11-21",
    "platform": {
     "category": "Computer",
     "name": "PICO-8",
