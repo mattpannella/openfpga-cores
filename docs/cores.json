@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-22T14:24:38.092Z",
+ "fetched_at": "2026-11-23T17:48:44.667Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -637,10 +637,10 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 75,
+    "stars": 77,
     "archived": false,
     "pushed_at": "2026-11-21T16:16:07Z",
-    "open_issues": 7,
+    "open_issues": 6,
     "license": "GPL-2.0"
    }
   },
@@ -1910,10 +1910,10 @@
     "owner": "morgan-vieira",
     "name": "openfpga-rallyx"
    },
-   "download_url": "https://github.com/vieira-fpga/openFPGA-RallyX/releases/download/v1.5.6/MorganVieira.Rally-X_1.5.6_2026-10-09.zip",
+   "download_url": "https://github.com/vieira-fpga/openFPGA-RallyX/releases/download/v1.5.7/MorganVieira.Rally-X_1.5.7_2026-11-22.zip",
    "platform_id": "rallyx",
-   "version": "1.5.6",
-   "release_date": "2026-10-09",
+   "version": "1.5.7",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Arcade",
     "name": "Rally-X",
@@ -1921,6 +1921,13 @@
     "year": 1980
    },
    "assets": [
+    {
+     "platform": "rallyx",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
     {
      "platform": "rallyx",
      "extensions": [
@@ -1952,10 +1959,10 @@
     "owner": "Newsdee",
     "name": "openfpga-apple2e"
    },
-   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.4.2/Apple2e_Pocket_0.4.2.zip",
+   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.4.4/Apple2e_Pocket_0.4.4.zip",
    "platform_id": "apple2e",
-   "version": "0.4.2",
-   "release_date": "2026-11-21",
+   "version": "0.4.4",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Computer",
     "name": "Apple IIe",
@@ -1970,8 +1977,8 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-21T02:38:26Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-23T03:41:44Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -2559,7 +2566,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-22T08:55:07Z",
+    "pushed_at": "2026-11-23T17:02:27Z",
     "open_issues": 10,
     "license": "BSD-3-Clause"
    }
@@ -3946,7 +3953,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-22T00:01:39Z",
+    "pushed_at": "2026-11-23T00:01:48Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4147,7 +4154,7 @@
    "updaters": null,
    "github": {
     "description": "SNES for the Analogue Pocket",
-    "stars": 449,
+    "stars": 450,
     "archived": false,
     "pushed_at": "2026-11-14T14:05:46Z",
     "open_issues": 28,
@@ -4304,10 +4311,10 @@
     "owner": "akoaysigod",
     "name": "pocket_psx_core"
    },
-   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.2/akoaysigod.PSX_0.3.2.zip",
+   "download_url": "https://github.com/akoaysigod/pocket_psx_core/releases/download/v0.3.3/akoaysigod.PSX_0.3.3.zip",
    "platform_id": "psx",
-   "version": "0.3.2",
-   "release_date": "2026-11-08",
+   "version": "0.3.3",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -4343,10 +4350,10 @@
    "updaters": null,
    "github": {
     "description": "Pocket PSX Core",
-    "stars": 19,
+    "stars": 20,
     "archived": false,
-    "pushed_at": "2026-11-19T02:48:17Z",
-    "open_issues": 4,
+    "pushed_at": "2026-11-22T19:21:09Z",
+    "open_issues": 2,
     "license": "GPL-2.0"
    }
   },
@@ -4391,8 +4398,8 @@
     "description": "A Sega Saturn core for Analogue Pocket",
     "stars": 21,
     "archived": false,
-    "pushed_at": "2026-11-17T13:39:12Z",
-    "open_issues": 9,
+    "pushed_at": "2026-11-22T19:15:03Z",
+    "open_issues": 11,
     "license": "GPL-3.0"
    }
   },
@@ -4403,12 +4410,12 @@
     "owner": "alfatreze",
     "name": "Tau-Alpha"
    },
-   "download_url": "https://github.com/alfatreze/Tau-Alpha/releases/download/v0.7.1/alfatreze.TAU_0.7.1_2026-11-11.zip",
+   "download_url": "https://github.com/alfatreze/Tau-Alpha/releases/download/v0.7.5/alfatreze.TAU_0.7.5_2026-11-23.zip",
    "platform_id": "tau",
-   "version": "0.7.1",
-   "release_date": "2026-11-11",
+   "version": "0.7.5",
+   "release_date": "2026-11-23",
    "platform": {
-    "category": "Media Players",
+    "category": "Media",
     "name": "TAU",
     "manufacturer": "alfatreze",
     "year": 2026
@@ -4428,10 +4435,10 @@
    },
    "github": {
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
-    "stars": 5,
+    "stars": 7,
     "archived": false,
-    "pushed_at": "2026-11-22T14:15:13Z",
-    "open_issues": 2,
+    "pushed_at": "2026-11-23T04:16:31Z",
+    "open_issues": 1,
     "license": "MIT"
    }
   },
@@ -4442,10 +4449,10 @@
     "owner": "alfatreze",
     "name": "Tau-Gallery"
    },
-   "download_url": "https://github.com/alfatreze/Tau-Gallery/releases/download/v0.9.0/alfatreze.Tau_Gallery_0.9.0_2026-11-14.zip",
+   "download_url": "https://github.com/alfatreze/Tau-Gallery/releases/download/v1.0.0/alfatreze.Tau_Gallery_1.0.0_2026-11-22.zip",
    "platform_id": "tau_gallery",
-   "version": "0.9.0",
-   "release_date": "2026-11-14",
+   "version": "1.0.0",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Media Players",
     "name": "Tau Gallery",
@@ -4466,7 +4473,7 @@
     "description": "Tau Gallery: a hardware-accelerated photo gallery core for the Analogue Pocket (openFPGA), with a hardware image decoder",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-22T10:16:07Z",
+    "pushed_at": "2026-11-23T01:33:37Z",
     "open_issues": 0,
     "license": "Apache-2.0"
    }
@@ -7246,7 +7253,7 @@
     "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-17T12:32:49Z",
-    "open_issues": 2,
+    "open_issues": 3,
     "license": "GPL-3.0"
    }
   },
@@ -7290,7 +7297,7 @@
     "stars": 5,
     "archived": false,
     "pushed_at": "2026-11-18T02:02:53Z",
-    "open_issues": 1,
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -7578,7 +7585,7 @@
     "stars": 5,
     "archived": false,
     "pushed_at": "2026-11-21T20:46:43Z",
-    "open_issues": 1,
+    "open_issues": 0,
     "license": "GPL-2.0"
    }
   },
@@ -7589,9 +7596,9 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.7/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.7-t2/defgenx.Saturn-0.1.7-t2-cdrow.zip",
    "platform_id": "saturn",
-   "version": "0.1.7",
+   "version": "0.1.7-t2",
    "release_date": "2026-11-22",
    "platform": {
     "category": "Console",
@@ -7616,8 +7623,8 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 12,
     "archived": false,
-    "pushed_at": "2026-11-22T00:09:58Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-23T16:53:44Z",
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -9117,10 +9124,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jt1942.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jt1942.zip",
    "platform_id": "jt1942",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jt1942",
@@ -9157,7 +9164,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9169,10 +9176,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jt1943.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jt1943.zip",
    "platform_id": "jt1943",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jt1943",
@@ -9209,7 +9216,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9221,10 +9228,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jt88game.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jt88game.zip",
    "platform_id": "jt88game",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jt88game",
@@ -9267,7 +9274,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9279,10 +9286,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtajax.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtajax.zip",
    "platform_id": "jtajax",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtajax",
@@ -9319,7 +9326,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9331,10 +9338,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtaliens.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtaliens.zip",
    "platform_id": "jtaliens",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtaliens",
@@ -9371,7 +9378,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9383,10 +9390,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtarblst.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtarblst.zip",
    "platform_id": "jtarblst",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtarblst",
@@ -9423,7 +9430,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9435,10 +9442,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtbiocom.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtbiocom.zip",
    "platform_id": "jtbiocom",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtbiocom",
@@ -9475,7 +9482,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9487,10 +9494,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtblkout.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtblkout.zip",
    "platform_id": "jtblkout",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtblkout",
@@ -9527,7 +9534,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9539,10 +9546,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtbtiger.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtbtiger.zip",
    "platform_id": "jtbtiger",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtbtiger",
@@ -9579,7 +9586,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9591,10 +9598,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtbubl.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtbubl.zip",
    "platform_id": "jtbubl",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtbubl",
@@ -9631,7 +9638,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9643,10 +9650,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcal50.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcal50.zip",
    "platform_id": "jtcal50",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcal50",
@@ -9683,7 +9690,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9695,10 +9702,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcastle.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcastle.zip",
    "platform_id": "jtcastle",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcastle",
@@ -9735,7 +9742,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9747,10 +9754,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcircus.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcircus.zip",
    "platform_id": "jtcircus",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcircus",
@@ -9787,7 +9794,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9799,10 +9806,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcommnd.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcommnd.zip",
    "platform_id": "jtcommnd",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcommnd",
@@ -9839,7 +9846,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9851,10 +9858,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcomsc.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcomsc.zip",
    "platform_id": "jtcomsc",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcomsc",
@@ -9891,7 +9898,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9903,10 +9910,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcontra.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcontra.zip",
    "platform_id": "jtcontra",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcontra",
@@ -9943,7 +9950,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -9955,10 +9962,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcop.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcop.zip",
    "platform_id": "jtcop",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcop",
@@ -9995,7 +10002,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10007,10 +10014,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcps1.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcps1.zip",
    "platform_id": "jtcps1",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcps1",
@@ -10047,7 +10054,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10059,10 +10066,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcps15.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcps15.zip",
    "platform_id": "jtcps15",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcps15",
@@ -10099,7 +10106,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10111,10 +10118,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtcps2.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtcps2.zip",
    "platform_id": "jtcps2",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtcps2",
@@ -10151,7 +10158,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10163,10 +10170,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtdd.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtdd.zip",
    "platform_id": "jtdd",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtdd",
@@ -10203,7 +10210,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10215,10 +10222,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtdd2.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtdd2.zip",
    "platform_id": "jtdd2",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtdd2",
@@ -10255,7 +10262,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10267,10 +10274,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtddrbl.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtddrbl.zip",
    "platform_id": "jtddrbl",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtddrbl",
@@ -10307,7 +10314,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10319,10 +10326,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtexed.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtexed.zip",
    "platform_id": "jtexed",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtexed",
@@ -10359,7 +10366,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10371,10 +10378,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtflane.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtflane.zip",
    "platform_id": "jtflane",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtflane",
@@ -10411,7 +10418,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10423,10 +10430,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtflstory.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtflstory.zip",
    "platform_id": "jtflstory",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtflstory",
@@ -10463,7 +10470,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10475,10 +10482,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtfround.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtfround.zip",
    "platform_id": "jtfround",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtfround",
@@ -10515,7 +10522,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10527,10 +10534,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtgae1.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtgae1.zip",
    "platform_id": "jtgae1",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtgae1",
@@ -10567,7 +10574,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10579,10 +10586,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtgaiden.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtgaiden.zip",
    "platform_id": "jtgaiden",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtgaiden",
@@ -10619,7 +10626,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10631,10 +10638,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtgals.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtgals.zip",
    "platform_id": "jtgals",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtgals",
@@ -10671,7 +10678,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10683,10 +10690,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtgng.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtgng.zip",
    "platform_id": "jtgng",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtgng",
@@ -10723,7 +10730,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10735,10 +10742,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtgrad3.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtgrad3.zip",
    "platform_id": "jtgrad3",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtgrad3",
@@ -10781,7 +10788,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10793,10 +10800,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtgunsmk.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtgunsmk.zip",
    "platform_id": "jtgunsmk",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtgunsmk",
@@ -10833,7 +10840,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10845,10 +10852,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtharier.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtharier.zip",
    "platform_id": "jtharier",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtharier",
@@ -10891,7 +10898,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10903,10 +10910,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtkarnov.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtkarnov.zip",
    "platform_id": "jtkarnov",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtkarnov",
@@ -10943,7 +10950,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -10955,10 +10962,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtkchamp.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtkchamp.zip",
    "platform_id": "jtkchamp",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtkchamp",
@@ -10995,7 +11002,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11007,10 +11014,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtkicker.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtkicker.zip",
    "platform_id": "jtkicker",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtkicker",
@@ -11047,7 +11054,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11059,10 +11066,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtkiwi.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtkiwi.zip",
    "platform_id": "jtkiwi",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtkiwi",
@@ -11099,7 +11106,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11111,10 +11118,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtktiger.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtktiger.zip",
    "platform_id": "jtktiger",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtktiger",
@@ -11157,7 +11164,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11169,10 +11176,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtkunio.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtkunio.zip",
    "platform_id": "jtkunio",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtkunio",
@@ -11209,7 +11216,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11221,10 +11228,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtlabrun.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtlabrun.zip",
    "platform_id": "jtlabrun",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtlabrun",
@@ -11261,7 +11268,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11273,10 +11280,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtmidres.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtmidres.zip",
    "platform_id": "jtmidres",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtmidres",
@@ -11313,7 +11320,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11325,10 +11332,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtmikie.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtmikie.zip",
    "platform_id": "jtmikie",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtmikie",
@@ -11365,7 +11372,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11377,10 +11384,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtmx5k.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtmx5k.zip",
    "platform_id": "jtmx5k",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtmx5k",
@@ -11417,7 +11424,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11429,10 +11436,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtngp.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtngp.zip",
    "platform_id": "jtngp",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Handheld",
     "name": "jtngp",
@@ -11471,7 +11478,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11483,10 +11490,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtngpc.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtngpc.zip",
    "platform_id": "jtngpc",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Handheld",
     "name": "jtngpc",
@@ -11525,7 +11532,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11537,10 +11544,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtninja.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtninja.zip",
    "platform_id": "jtninja",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtninja",
@@ -11577,7 +11584,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11589,10 +11596,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtoutrun.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtoutrun.zip",
    "platform_id": "jtoutrun",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtoutrun",
@@ -11629,7 +11636,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11641,10 +11648,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtpaclan.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtpaclan.zip",
    "platform_id": "jtpaclan",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtpaclan",
@@ -11681,7 +11688,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11693,10 +11700,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtpang.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtpang.zip",
    "platform_id": "jtpang",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtpang",
@@ -11733,7 +11740,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11745,10 +11752,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtparoda.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtparoda.zip",
    "platform_id": "jtparoda",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtparoda",
@@ -11785,7 +11792,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11797,10 +11804,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtpinpon.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtpinpon.zip",
    "platform_id": "jtpinpon",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtpinpon",
@@ -11837,7 +11844,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11849,10 +11856,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtpktgal.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtpktgal.zip",
    "platform_id": "jtpktgal",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtpktgal",
@@ -11889,7 +11896,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11901,10 +11908,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtprmr.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtprmr.zip",
    "platform_id": "jtprmr",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtprmr",
@@ -11941,7 +11948,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -11953,10 +11960,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtrastan.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtrastan.zip",
    "platform_id": "jtrastan",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtrastan",
@@ -11993,7 +12000,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12005,10 +12012,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtriders.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtriders.zip",
    "platform_id": "jtriders",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtriders",
@@ -12045,7 +12052,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12057,10 +12064,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtroadf.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtroadf.zip",
    "platform_id": "jtroadf",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtroadf",
@@ -12097,7 +12104,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12109,10 +12116,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtroc.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtroc.zip",
    "platform_id": "jtroc",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtroc",
@@ -12149,7 +12156,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12161,10 +12168,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtroller.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtroller.zip",
    "platform_id": "jtroller",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtroller",
@@ -12207,7 +12214,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12219,10 +12226,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtrumble.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtrumble.zip",
    "platform_id": "jtrumble",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtrumble",
@@ -12259,7 +12266,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12271,10 +12278,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtrungun.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtrungun.zip",
    "platform_id": "jtrungun",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtrungun",
@@ -12311,7 +12318,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12323,10 +12330,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jts16.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jts16.zip",
    "platform_id": "jts16",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jts16",
@@ -12363,7 +12370,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12375,10 +12382,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jts16b.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jts16b.zip",
    "platform_id": "jts16b",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jts16b",
@@ -12415,7 +12422,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12427,10 +12434,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jts18.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jts18.zip",
    "platform_id": "jts18",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jts18",
@@ -12467,7 +12474,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12479,10 +12486,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtsarms.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtsarms.zip",
    "platform_id": "jtsarms",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtsarms",
@@ -12519,7 +12526,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12531,10 +12538,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtsbaskt.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtsbaskt.zip",
    "platform_id": "jtsbaskt",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtsbaskt",
@@ -12571,7 +12578,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12583,10 +12590,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtsectnz.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtsectnz.zip",
    "platform_id": "jtsectnz",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtsectnz",
@@ -12623,7 +12630,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12635,10 +12642,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtsf.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtsf.zip",
    "platform_id": "jtsf",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtsf",
@@ -12675,7 +12682,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12687,10 +12694,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtshanon.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtshanon.zip",
    "platform_id": "jtshanon",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtshanon",
@@ -12727,7 +12734,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12739,10 +12746,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtshouse.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtshouse.zip",
    "platform_id": "jtshouse",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtshouse",
@@ -12779,7 +12786,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12791,10 +12798,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtsimson.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtsimson.zip",
    "platform_id": "jtsimson",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtsimson",
@@ -12831,7 +12838,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12843,10 +12850,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtskykid.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtskykid.zip",
    "platform_id": "jtskykid",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtskykid",
@@ -12883,7 +12890,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12895,10 +12902,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtslyspy.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtslyspy.zip",
    "platform_id": "jtslyspy",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtslyspy",
@@ -12935,7 +12942,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -12992,7 +12999,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13004,10 +13011,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jttaitox.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jttaitox.zip",
    "platform_id": "jttaitox",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jttaitox",
@@ -13050,7 +13057,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13062,10 +13069,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtthundr.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtthundr.zip",
    "platform_id": "jtthundr",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtthundr",
@@ -13102,7 +13109,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13114,10 +13121,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jttmnt.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jttmnt.zip",
    "platform_id": "jttmnt",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jttmnt",
@@ -13154,7 +13161,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13166,10 +13173,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jttoki.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jttoki.zip",
    "platform_id": "jttoki",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jttoki",
@@ -13206,7 +13213,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13218,10 +13225,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jttora.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jttora.zip",
    "platform_id": "jttora",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jttora",
@@ -13258,7 +13265,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13270,10 +13277,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jttrack.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jttrack.zip",
    "platform_id": "jttrack",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jttrack",
@@ -13310,7 +13317,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13322,10 +13329,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jttrojan.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jttrojan.zip",
    "platform_id": "jttrojan",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jttrojan",
@@ -13362,7 +13369,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13374,10 +13381,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jttwin16.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jttwin16.zip",
    "platform_id": "jttwin16",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jttwin16",
@@ -13414,7 +13421,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13426,10 +13433,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtvigil.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtvigil.zip",
    "platform_id": "jtvigil",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtvigil",
@@ -13466,7 +13473,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13478,10 +13485,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtvlfied.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtvlfied.zip",
    "platform_id": "jtvlfied",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtvlfied",
@@ -13518,7 +13525,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13530,10 +13537,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtwardnr.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtwardnr.zip",
    "platform_id": "jtwardnr",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtwardnr",
@@ -13576,7 +13583,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13588,10 +13595,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtwc.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtwc.zip",
    "platform_id": "jtwc",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtwc",
@@ -13628,7 +13635,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13640,10 +13647,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtwwfss.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtwwfss.zip",
    "platform_id": "jtwwfss",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtwwfss",
@@ -13680,7 +13687,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13692,10 +13699,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtxmen.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtxmen.zip",
    "platform_id": "jtxmen",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtxmen",
@@ -13732,7 +13739,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -13744,10 +13751,10 @@
     "owner": "jotego",
     "name": "jtbin"
    },
-   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/a1486684eed33a6c54f20bb445c313aed4fa6d56/pocket/zips/jotego.jtyiear.zip",
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtyiear.zip",
    "platform_id": "jtyiear",
-   "version": "660989b",
-   "release_date": "2026-10-24",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
    "platform": {
     "category": "Arcade",
     "name": "jtyiear",
@@ -13784,7 +13791,7 @@
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 308,
     "archived": false,
-    "pushed_at": "2026-10-25T09:41:41Z",
+    "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
     "license": null
    }
@@ -14401,7 +14408,7 @@
     ]
    },
    "github": {
-    "description": "Sega System 32 arcade core for the Analogue Pocket, based on the MiSTer core by Meathax",
+    "description": "Sega System 32 core for the Analogue Pocket, ported from Arcade-SegaSystem32_MiSTer",
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-22T13:36:32Z",
@@ -17695,10 +17702,10 @@
     "owner": "openfpgaOS",
     "name": "Wolfenstein"
    },
-   "download_url": "https://github.com/openfpgaOS/Wolfenstein/releases/download/wolfenstein-v1.1.7/wolfenstein-v1.1.7.zip",
+   "download_url": "https://github.com/openfpgaOS/Wolfenstein/releases/download/wolfenstein-v1.1.8/wolfenstein-v1.1.8.zip",
    "platform_id": "wolfenstein",
-   "version": "1.1.7",
-   "release_date": "2026-07-17",
+   "version": "1.1.8",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Computer",
     "name": "Wolfenstein",
@@ -17721,7 +17728,7 @@
     "description": "",
     "stars": 7,
     "archived": false,
-    "pushed_at": "2026-08-20T23:54:17Z",
+    "pushed_at": "2026-11-22T17:46:35Z",
     "open_issues": 2,
     "license": null
    }
@@ -17860,9 +17867,9 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 53,
+    "stars": 54,
     "archived": false,
-    "pushed_at": "2026-11-22T14:03:33Z",
+    "pushed_at": "2026-11-23T14:21:03Z",
     "open_issues": 5,
     "license": "Apache-2.0"
    }
@@ -18004,7 +18011,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-11-15T20:57:50Z",
+    "pushed_at": "2026-11-22T15:54:30Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -18060,7 +18067,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-11-15T20:57:50Z",
+    "pushed_at": "2026-11-22T15:54:30Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -18072,10 +18079,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.13/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.14/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.13",
-   "release_date": "2026-11-21",
+   "version": "0.7.14",
+   "release_date": "2026-11-22",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
@@ -18104,8 +18111,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-22T13:29:59Z",
-    "open_issues": 17,
+    "pushed_at": "2026-11-23T14:21:46Z",
+    "open_issues": 10,
     "license": "AGPL-3.0"
    }
   },
@@ -18177,8 +18184,8 @@
     "description": "PICO-8-compatible player for Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-21T14:04:52Z",
-    "open_issues": 15,
+    "pushed_at": "2026-11-23T13:41:47Z",
+    "open_issues": 8,
     "license": "MIT"
    }
   },
@@ -18241,8 +18248,8 @@
     "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-21T03:43:38Z",
-    "open_issues": 7,
+    "pushed_at": "2026-11-23T14:15:39Z",
+    "open_issues": 6,
     "license": null
    }
   }
