@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-23T17:48:44.667Z",
+ "fetched_at": "2026-11-24T17:21:26.206Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -1899,7 +1899,7 @@
     "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-22T07:18:21Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": null
    }
   },
@@ -1947,7 +1947,7 @@
     "description": "An Analogue Pocket core that plays Namco's Rally-X & New Rally-X.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-22T10:18:27Z",
+    "pushed_at": "2026-11-24T12:11:32Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2566,7 +2566,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-23T17:02:27Z",
+    "pushed_at": "2026-11-24T09:33:17Z",
     "open_issues": 10,
     "license": "BSD-3-Clause"
    }
@@ -3953,7 +3953,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-23T00:01:48Z",
+    "pushed_at": "2026-11-24T00:02:56Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4154,7 +4154,7 @@
    "updaters": null,
    "github": {
     "description": "SNES for the Analogue Pocket",
-    "stars": 450,
+    "stars": 451,
     "archived": false,
     "pushed_at": "2026-11-14T14:05:46Z",
     "open_issues": 28,
@@ -4435,7 +4435,7 @@
    },
    "github": {
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
     "pushed_at": "2026-11-23T04:16:31Z",
     "open_issues": 1,
@@ -4473,7 +4473,7 @@
     "description": "Tau Gallery: a hardware-accelerated photo gallery core for the Analogue Pocket (openFPGA), with a hardware image decoder",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-23T01:33:37Z",
+    "pushed_at": "2026-11-24T14:13:36Z",
     "open_issues": 0,
     "license": "Apache-2.0"
    }
@@ -5000,7 +5000,7 @@
     "description": "",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-20T01:12:51Z",
+    "pushed_at": "2026-11-24T15:49:04Z",
     "open_issues": 0,
     "license": null
    }
@@ -7253,7 +7253,7 @@
     "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-17T12:32:49Z",
-    "open_issues": 3,
+    "open_issues": 4,
     "license": "GPL-3.0"
    }
   },
@@ -7596,9 +7596,9 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.7-t2/defgenx.Saturn-0.1.7-t2-cdrow.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.8/defgenx.Saturn.zip",
    "platform_id": "saturn",
-   "version": "0.1.7-t2",
+   "version": "0.1.8",
    "release_date": "2026-11-22",
    "platform": {
     "category": "Console",
@@ -7623,8 +7623,8 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 12,
     "archived": false,
-    "pushed_at": "2026-11-23T16:53:44Z",
-    "open_issues": 2,
+    "pushed_at": "2026-11-23T22:02:25Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -8614,7 +8614,7 @@
     "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-17T09:09:04Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -8660,7 +8660,7 @@
     "stars": 7,
     "archived": false,
     "pushed_at": "2026-11-21T14:09:51Z",
-    "open_issues": 1,
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -8878,10 +8878,10 @@
    "updaters": null,
    "github": {
     "description": "Sharp X68000 home computer on the Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-21T16:10:49Z",
-    "open_issues": 2,
+    "pushed_at": "2026-11-24T07:41:05Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -9162,7 +9162,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9214,7 +9214,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9272,7 +9272,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9324,7 +9324,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9376,7 +9376,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9428,7 +9428,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9480,7 +9480,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9532,7 +9532,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9584,7 +9584,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9636,7 +9636,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9688,7 +9688,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9740,7 +9740,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9792,7 +9792,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9844,7 +9844,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9896,7 +9896,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -9948,7 +9948,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10000,7 +10000,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10052,7 +10052,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10104,7 +10104,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10156,7 +10156,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10208,7 +10208,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10260,7 +10260,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10312,7 +10312,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10364,7 +10364,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10416,7 +10416,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10468,7 +10468,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10520,7 +10520,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10572,7 +10572,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10624,7 +10624,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10676,7 +10676,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10728,7 +10728,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10786,7 +10786,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10838,7 +10838,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10896,7 +10896,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -10948,7 +10948,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11000,7 +11000,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11052,7 +11052,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11104,7 +11104,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11162,7 +11162,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11214,7 +11214,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11266,7 +11266,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11318,7 +11318,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11370,7 +11370,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11422,7 +11422,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11476,7 +11476,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11530,7 +11530,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11582,7 +11582,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11634,7 +11634,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11686,7 +11686,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11738,7 +11738,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11790,7 +11790,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11842,7 +11842,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11894,7 +11894,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11946,7 +11946,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -11998,7 +11998,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12050,7 +12050,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12102,7 +12102,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12154,7 +12154,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12212,7 +12212,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12264,7 +12264,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12316,7 +12316,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12368,7 +12368,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12420,7 +12420,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12472,7 +12472,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12524,7 +12524,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12576,7 +12576,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12628,7 +12628,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12680,7 +12680,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12732,7 +12732,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12784,7 +12784,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12836,7 +12836,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12888,7 +12888,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12940,7 +12940,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -12997,7 +12997,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13055,7 +13055,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13107,7 +13107,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13159,7 +13159,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13211,7 +13211,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13263,7 +13263,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13315,7 +13315,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13367,7 +13367,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13419,7 +13419,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13471,7 +13471,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13523,7 +13523,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13581,7 +13581,7 @@
    },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13633,7 +13633,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13685,7 +13685,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13737,7 +13737,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -13789,7 +13789,7 @@
    "updaters": null,
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
-    "stars": 308,
+    "stars": 309,
     "archived": false,
     "pushed_at": "2026-11-22T18:17:56Z",
     "open_issues": 0,
@@ -14126,7 +14126,7 @@
    "updaters": null,
    "github": {
     "description": "A simple music player openFPGA core for the Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-09-01T23:01:55Z",
     "open_issues": 0,
@@ -17833,16 +17833,58 @@
    }
   },
   {
+   "identifier": "tortuga.Mirlo64 Enhanced",
+   "repository": {
+    "platform": "github",
+    "owner": "tortugaveloz",
+    "name": "MIRLO64"
+   },
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0/tortuga.Mirlo64_1.0.zip",
+   "platform_id": "n64",
+   "version": "1.0 Enhanced",
+   "release_date": "2026-11-23",
+   "platform": {
+    "category": "Console",
+    "name": "Nintendo 64",
+    "manufacturer": "Nintendo",
+    "year": 1996
+   },
+   "assets": [
+    {
+     "platform": "n64",
+     "extensions": [
+      "z64",
+      "bin"
+     ]
+    },
+    {
+     "platform": "n64",
+     "filename": "n64rt_enh.sys"
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "An N64 core for the Analogue Pocket",
+    "stars": 57,
+    "archived": false,
+    "pushed_at": "2026-11-24T15:50:28Z",
+    "open_issues": 8,
+    "license": "Apache-2.0"
+   }
+  },
+  {
    "identifier": "tortuga.Mirlo64",
    "repository": {
     "platform": "github",
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v0.9/tortuga.Mirlo64_0.9.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0/tortuga.Mirlo64_1.0.zip",
    "platform_id": "n64",
-   "version": "0.9",
-   "release_date": "2026-11-08",
+   "version": "1.0",
+   "release_date": "2026-11-23",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -17867,10 +17909,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 54,
+    "stars": 57,
     "archived": false,
-    "pushed_at": "2026-11-23T14:21:03Z",
-    "open_issues": 5,
+    "pushed_at": "2026-11-24T15:50:28Z",
+    "open_issues": 8,
     "license": "Apache-2.0"
    }
   },
@@ -18111,7 +18153,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-23T14:21:46Z",
+    "pushed_at": "2026-11-24T16:39:45Z",
     "open_issues": 10,
     "license": "AGPL-3.0"
    }
@@ -18184,8 +18226,8 @@
     "description": "PICO-8-compatible player for Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-23T13:41:47Z",
-    "open_issues": 8,
+    "pushed_at": "2026-11-24T04:30:51Z",
+    "open_issues": 6,
     "license": "MIT"
    }
   },
