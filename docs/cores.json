@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-24T17:21:26.206Z",
+ "fetched_at": "2026-11-25T17:02:06.215Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -296,7 +296,7 @@
    "updaters": null,
    "github": {
     "description": "A digital Game Boy Printer core for Analogue Pocket openFPGA.",
-    "stars": 10,
+    "stars": 11,
     "archived": false,
     "pushed_at": "2026-09-10T19:42:39Z",
     "open_issues": 0,
@@ -1947,8 +1947,8 @@
     "description": "An Analogue Pocket core that plays Namco's Rally-X & New Rally-X.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-24T12:11:32Z",
-    "open_issues": 0,
+    "pushed_at": "2026-11-24T21:13:52Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -2566,8 +2566,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-24T09:33:17Z",
-    "open_issues": 10,
+    "pushed_at": "2026-11-25T07:48:28Z",
+    "open_issues": 9,
     "license": "BSD-3-Clause"
    }
   },
@@ -3953,7 +3953,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-24T00:02:56Z",
+    "pushed_at": "2026-11-25T00:01:35Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4437,7 +4437,7 @@
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
     "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-23T04:16:31Z",
+    "pushed_at": "2026-11-25T15:59:28Z",
     "open_issues": 1,
     "license": "MIT"
    }
@@ -4973,10 +4973,10 @@
     "owner": "bertrandom",
     "name": "skyroads-pocket"
    },
-   "download_url": "https://github.com/bertrandom/skyroads-pocket/releases/download/v0.2.2/bertrandom.SkyRoads_0.2.2_2026-11-19.zip",
+   "download_url": "https://github.com/bertrandom/skyroads-pocket/releases/download/v0.2.3/bertrandom.SkyRoads_0.2.3_2026-11-24.zip",
    "platform_id": "skyroads",
-   "version": "0.2.2",
-   "release_date": "2026-11-19",
+   "version": "0.2.3",
+   "release_date": "2026-11-24",
    "platform": {
     "category": "Computer",
     "name": "SkyRoads",
@@ -7253,7 +7253,7 @@
     "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-17T12:32:49Z",
-    "open_issues": 4,
+    "open_issues": 6,
     "license": "GPL-3.0"
    }
   },
@@ -7623,7 +7623,7 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 12,
     "archived": false,
-    "pushed_at": "2026-11-23T22:02:25Z",
+    "pushed_at": "2026-11-25T14:48:09Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -8847,10 +8847,10 @@
     "owner": "Frazilpop",
     "name": "X68000-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/X68000-Pocket/releases/download/v1.0.1/x68000-1.0.1.zip",
+   "download_url": "https://github.com/Frazilpop/X68000-Pocket/releases/download/v1.0.2/x68000-1.0.2.zip",
    "platform_id": "x68000",
-   "version": "1.0.1",
-   "release_date": "2026-11-21",
+   "version": "1.0.2",
+   "release_date": "2026-11-24",
    "platform": {
     "category": "Computer",
     "name": "X68000",
@@ -8880,7 +8880,7 @@
     "description": "Sharp X68000 home computer on the Analogue Pocket",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-24T07:41:05Z",
+    "pushed_at": "2026-11-25T14:49:42Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -8931,6 +8931,45 @@
     "archived": false,
     "pushed_at": "2026-09-02T23:51:56Z",
     "open_issues": 8,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "groucho.NES",
+   "repository": {
+    "platform": "github",
+    "owner": "GrouchoGlasses42",
+    "name": "openfpga-NES"
+   },
+   "download_url": "https://github.com/GrouchoGlasses42/openfpga-NES/releases/download/1.1.0/groucho.NES_1.1.0.zip",
+   "platform_id": "nes",
+   "version": "1.1.0",
+   "release_date": "2026-11-24",
+   "platform": {
+    "category": "Console",
+    "name": "NES",
+    "manufacturer": "Nintendo",
+    "year": 1983
+   },
+   "assets": [
+    {
+     "platform": "nes",
+     "extensions": [
+      "nes",
+      "fc",
+      "fds"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "NES/Famicom for the Analogue Pocket with FDS, additional mappers, and composite blend",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-11-24T21:10:56Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -11274,6 +11313,64 @@
    }
   },
   {
+   "identifier": "jotego.jtmeikyu",
+   "repository": {
+    "platform": "github",
+    "owner": "jotego",
+    "name": "jtbin"
+   },
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtmeikyu.zip",
+   "platform_id": "jtmeikyu",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
+   "platform": {
+    "category": "Arcade",
+    "name": "jtmeikyu",
+    "manufacturer": "JT FPGA",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "jtmeikyu",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "jtmeikyu",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": true,
+   "sponsor": {
+    "github": [
+     "https://github.com/sponsors/jotego"
+    ],
+    "patreon": "https://www.patreon.com/jotego",
+    "custom": [
+     "https://www.paypal.me/topapate"
+    ]
+   },
+   "updaters": {
+    "license": {
+     "filename": "beta.bin"
+    },
+    "previous": [],
+    "declare_ai": []
+   },
+   "github": {
+    "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
+    "stars": 309,
+    "archived": false,
+    "pushed_at": "2026-11-22T18:17:56Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
    "identifier": "jotego.jtmidres",
    "repository": {
     "platform": "github",
@@ -11420,6 +11517,64 @@
     ]
    },
    "updaters": null,
+   "github": {
+    "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
+    "stars": 309,
+    "archived": false,
+    "pushed_at": "2026-11-22T18:17:56Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "jotego.jtmzone",
+   "repository": {
+    "platform": "github",
+    "owner": "jotego",
+    "name": "jtbin"
+   },
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/c6f78d2ed5bc839a67175dc82e50271b48354be5/pocket/zips/jotego.jtmzone.zip",
+   "platform_id": "jtmzone",
+   "version": "ea0ef4e",
+   "release_date": "2026-11-11",
+   "platform": {
+    "category": "Arcade",
+    "name": "jtmzone",
+    "manufacturer": "JT FPGA",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "jtmzone",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "jtmzone",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": true,
+   "sponsor": {
+    "github": [
+     "https://github.com/sponsors/jotego"
+    ],
+    "patreon": "https://www.patreon.com/jotego",
+    "custom": [
+     "https://www.paypal.me/topapate"
+    ]
+   },
+   "updaters": {
+    "license": {
+     "filename": "beta.bin"
+    },
+    "previous": [],
+    "declare_ai": []
+   },
    "github": {
     "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
     "stars": 309,
@@ -13803,10 +13958,10 @@
     "owner": "kroy-the-rabbit",
     "name": "openfpga-carttools"
    },
-   "download_url": "https://github.com/kroy-the-rabbit/openfpga-carttools/releases/download/v0.9999.20260920.1/kroy.CartTools_0.9999.20260920.1.zip",
+   "download_url": "https://github.com/kroy-the-rabbit/openfpga-carttools/releases/download/v0.9999.20261125/kroy.CartTools_0.9999.20261125.zip",
    "platform_id": "carttools",
-   "version": "0.9999.20260920.1",
-   "release_date": "2026-09-20",
+   "version": "0.9999.20261125",
+   "release_date": "2026-11-25",
    "platform": {
     "category": "Tools",
     "name": "Cartridge Tools",
@@ -13833,7 +13988,7 @@
     "description": "Cartridge utility for the Analogue Pocket: identifies and dumps Game Boy, Game Boy Color and Game Boy Advance cartridges over the Pocket's own connector",
     "stars": 60,
     "archived": false,
-    "pushed_at": "2026-09-20T05:19:45Z",
+    "pushed_at": "2026-11-25T05:55:29Z",
     "open_issues": 1,
     "license": null
    }
@@ -17869,8 +18024,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 57,
     "archived": false,
-    "pushed_at": "2026-11-24T15:50:28Z",
-    "open_issues": 8,
+    "pushed_at": "2026-11-25T05:40:07Z",
+    "open_issues": 10,
     "license": "Apache-2.0"
    }
   },
@@ -17911,8 +18066,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 57,
     "archived": false,
-    "pushed_at": "2026-11-24T15:50:28Z",
-    "open_issues": 8,
+    "pushed_at": "2026-11-25T05:40:07Z",
+    "open_issues": 10,
     "license": "Apache-2.0"
    }
   },
@@ -18153,8 +18308,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-24T16:39:45Z",
-    "open_issues": 10,
+    "pushed_at": "2026-11-24T20:24:27Z",
+    "open_issues": 8,
     "license": "AGPL-3.0"
    }
   },
@@ -18224,9 +18379,9 @@
    },
    "github": {
     "description": "PICO-8-compatible player for Analogue Pocket",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-24T04:30:51Z",
+    "pushed_at": "2026-11-24T20:22:49Z",
     "open_issues": 6,
     "license": "MIT"
    }
@@ -18290,8 +18445,8 @@
     "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-23T14:15:39Z",
-    "open_issues": 6,
+    "pushed_at": "2026-11-24T20:32:19Z",
+    "open_issues": 8,
     "license": null
    }
   }
