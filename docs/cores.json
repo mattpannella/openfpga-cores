@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-25T17:02:06.215Z",
+ "fetched_at": "2026-11-26T16:41:57.572Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -32,7 +32,7 @@
    "updaters": null,
    "github": {
     "description": "GB/GBC/GBA cartridge backup, save management and flash programming for Analogue Pocket / openFPGA",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
     "pushed_at": "2026-10-13T06:16:00Z",
     "open_issues": 0,
@@ -637,7 +637,7 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 77,
+    "stars": 78,
     "archived": false,
     "pushed_at": "2026-11-21T16:16:07Z",
     "open_issues": 6,
@@ -1977,7 +1977,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-23T03:41:44Z",
+    "pushed_at": "2026-11-26T14:45:37Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2529,10 +2529,10 @@
     "owner": "picocomputer",
     "name": "rp6502"
    },
-   "download_url": "https://github.com/picocomputer/rp6502/releases/download/v0.43/rp6502-0.43-pocket.zip",
+   "download_url": "https://github.com/picocomputer/rp6502/releases/download/v0.44/rp6502-0.44-pocket.zip",
    "platform_id": "rp6502",
-   "version": "0.43",
-   "release_date": "2026-11-12",
+   "version": "0.44",
+   "release_date": "2026-11-26",
    "platform": {
     "category": "Computer",
     "name": "Picocomputer 6502",
@@ -2548,15 +2548,7 @@
     },
     {
      "platform": "rp6502",
-     "filename": "fonts.bin"
-    },
-    {
-     "platform": "rp6502",
-     "filename": "oemcp.bin"
-    },
-    {
-     "platform": "rp6502",
-     "filename": "keyboard.bin"
+     "filename": "firmware.bin"
     }
    ],
    "requires_license": false,
@@ -2566,8 +2558,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-25T07:48:28Z",
-    "open_issues": 9,
+    "pushed_at": "2026-11-26T04:06:27Z",
+    "open_issues": 8,
     "license": "BSD-3-Clause"
    }
   },
@@ -3913,7 +3905,7 @@
     "stars": 71,
     "archived": false,
     "pushed_at": "2023-10-11T23:22:25Z",
-    "open_issues": 10,
+    "open_issues": 12,
     "license": "MIT"
    }
   },
@@ -3953,7 +3945,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-25T00:01:35Z",
+    "pushed_at": "2026-11-26T00:01:41Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4350,7 +4342,7 @@
    "updaters": null,
    "github": {
     "description": "Pocket PSX Core",
-    "stars": 20,
+    "stars": 21,
     "archived": false,
     "pushed_at": "2026-11-22T19:21:09Z",
     "open_issues": 2,
@@ -4396,7 +4388,7 @@
    "updaters": null,
    "github": {
     "description": "A Sega Saturn core for Analogue Pocket",
-    "stars": 21,
+    "stars": 22,
     "archived": false,
     "pushed_at": "2026-11-22T19:15:03Z",
     "open_issues": 11,
@@ -4437,7 +4429,7 @@
     "description": "Tau — an Analogue Pocket music player and audio Viz playground",
     "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-25T15:59:28Z",
+    "pushed_at": "2026-11-26T12:52:57Z",
     "open_issues": 1,
     "license": "MIT"
    }
@@ -7596,10 +7588,10 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.8/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.9/defgenx.Saturn.zip",
    "platform_id": "saturn",
-   "version": "0.1.8",
-   "release_date": "2026-11-22",
+   "version": "0.1.9",
+   "release_date": "2026-11-26",
    "platform": {
     "category": "Console",
     "name": "Sega Saturn",
@@ -7623,7 +7615,7 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 12,
     "archived": false,
-    "pushed_at": "2026-11-25T14:48:09Z",
+    "pushed_at": "2026-11-26T09:50:33Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -8847,10 +8839,10 @@
     "owner": "Frazilpop",
     "name": "X68000-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/X68000-Pocket/releases/download/v1.0.2/x68000-1.0.2.zip",
+   "download_url": "https://github.com/Frazilpop/X68000-Pocket/releases/download/v1.0.3/x68000-1.0.3.zip",
    "platform_id": "x68000",
-   "version": "1.0.2",
-   "release_date": "2026-11-24",
+   "version": "1.0.3",
+   "release_date": "2026-11-25",
    "platform": {
     "category": "Computer",
     "name": "X68000",
@@ -8881,7 +8873,7 @@
     "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-25T14:49:42Z",
-    "open_issues": 1,
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -18022,7 +18014,7 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 57,
+    "stars": 58,
     "archived": false,
     "pushed_at": "2026-11-25T05:40:07Z",
     "open_issues": 10,
@@ -18064,7 +18056,7 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 57,
+    "stars": 58,
     "archived": false,
     "pushed_at": "2026-11-25T05:40:07Z",
     "open_issues": 10,
