@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-26T16:41:57.572Z",
+ "fetched_at": "2026-11-27T16:27:38.921Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -32,7 +32,7 @@
    "updaters": null,
    "github": {
     "description": "GB/GBC/GBA cartridge backup, save management and flash programming for Analogue Pocket / openFPGA",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "pushed_at": "2026-10-13T06:16:00Z",
     "open_issues": 0,
@@ -367,10 +367,10 @@
     "owner": "kewalker",
     "name": "gba-core"
    },
-   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.2.1/BitBird.GBA_0.2.1.zip",
+   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.3.0/BitBird.GBA_0.3.0.zip",
    "platform_id": "gba",
-   "version": "0.2.1",
-   "release_date": "2026-11-20",
+   "version": "0.3.0",
+   "release_date": "2026-11-27",
    "platform": {
     "category": "Handheld",
     "name": "Game Boy Advance",
@@ -401,7 +401,7 @@
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-21T02:07:11Z",
+    "pushed_at": "2026-11-27T15:17:25Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -534,7 +534,7 @@
     "stars": 2,
     "archived": false,
     "pushed_at": "2026-10-22T18:47:37Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": null
    }
   },
@@ -593,7 +593,7 @@
     "description": "A Nintendo DS core for the Analogue Pocket",
     "stars": 13,
     "archived": false,
-    "pushed_at": "2026-11-21T11:30:25Z",
+    "pushed_at": "2026-11-27T16:20:40Z",
     "open_issues": 7,
     "license": "GPL-3.0"
    }
@@ -605,10 +605,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-PlayStation"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.6.0/GuardianSoul.PlayStation_0.6.0_2026-11-21.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.6.1/GuardianSoul.PlayStation_0.6.1_2026-11-27.zip",
    "platform_id": "playstation",
-   "version": "0.6.0",
-   "release_date": "2026-11-21",
+   "version": "0.6.1",
+   "release_date": "2026-11-27",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -627,7 +627,9 @@
     }
    ],
    "requires_license": false,
-   "sponsor": null,
+   "sponsor": {
+    "ko_fi": "https://ko-fi.com/guardiansoul7"
+   },
    "updaters": {
     "previous": [],
     "declare_ai": [
@@ -637,10 +639,10 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 78,
+    "stars": 79,
     "archived": false,
-    "pushed_at": "2026-11-21T16:16:07Z",
-    "open_issues": 6,
+    "pushed_at": "2026-11-27T14:01:38Z",
+    "open_issues": 5,
     "license": "GPL-2.0"
    }
   },
@@ -1977,7 +1979,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-26T14:45:37Z",
+    "pushed_at": "2026-11-27T16:22:50Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2558,8 +2560,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-26T04:06:27Z",
-    "open_issues": 8,
+    "pushed_at": "2026-11-27T16:24:40Z",
+    "open_issues": 12,
     "license": "BSD-3-Clause"
    }
   },
@@ -3945,7 +3947,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-26T00:01:41Z",
+    "pushed_at": "2026-11-27T00:01:34Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -7613,7 +7615,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
-    "stars": 12,
+    "stars": 13,
     "archived": false,
     "pushed_at": "2026-11-26T09:50:33Z",
     "open_issues": 1,
@@ -14496,10 +14498,10 @@
     "owner": "mmnbass",
     "name": "openfpga-System32"
    },
-   "download_url": "https://github.com/mmnbass/openfpga-System32/releases/download/v0.1.0/mmnbass.System32_0.1.0.zip",
+   "download_url": "https://github.com/mmnbass/openfpga-System32/releases/download/v0.2.0/mmnbass.System32_0.2.0.zip",
    "platform_id": "segas32",
-   "version": "0.1.0",
-   "release_date": "2026-11-21",
+   "version": "0.2.0",
+   "release_date": "2026-11-24",
    "platform": {
     "category": "Arcade",
     "name": "Sega System 32",
@@ -14558,7 +14560,7 @@
     "description": "Sega System 32 core for the Analogue Pocket, ported from Arcade-SegaSystem32_MiSTer",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-22T13:36:32Z",
+    "pushed_at": "2026-11-27T12:29:49Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17986,10 +17988,10 @@
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0/tortuga.Mirlo64_1.0.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0.1/tortuga.Mirlo64_1.0.1.zip",
    "platform_id": "n64",
-   "version": "1.0 Enhanced",
-   "release_date": "2026-11-23",
+   "version": "1.0.1 Enhanced",
+   "release_date": "2026-11-27",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -18016,7 +18018,7 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 58,
     "archived": false,
-    "pushed_at": "2026-11-25T05:40:07Z",
+    "pushed_at": "2026-11-27T15:22:27Z",
     "open_issues": 10,
     "license": "Apache-2.0"
    }
@@ -18028,10 +18030,10 @@
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0/tortuga.Mirlo64_1.0.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0.1/tortuga.Mirlo64_1.0.1.zip",
    "platform_id": "n64",
-   "version": "1.0",
-   "release_date": "2026-11-23",
+   "version": "1.0.1",
+   "release_date": "2026-11-27",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -18058,7 +18060,7 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 58,
     "archived": false,
-    "pushed_at": "2026-11-25T05:40:07Z",
+    "pushed_at": "2026-11-27T15:22:27Z",
     "open_issues": 10,
     "license": "Apache-2.0"
    }
