@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-27T16:27:38.921Z",
+ "fetched_at": "2026-11-28T15:20:02.931Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -367,9 +367,9 @@
     "owner": "kewalker",
     "name": "gba-core"
    },
-   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.3.0/BitBird.GBA_0.3.0.zip",
+   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.3.1/BitBird.GBA_0.3.1.zip",
    "platform_id": "gba",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "release_date": "2026-11-27",
    "platform": {
     "category": "Handheld",
@@ -399,10 +399,48 @@
    "updaters": null,
    "github": {
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-27T15:17:25Z",
+    "pushed_at": "2026-11-27T19:38:05Z",
     "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "Buyukcaglar.lotus2",
+   "repository": {
+    "platform": "github",
+    "owner": "Buyukcaglar",
+    "name": "PocketLotus2"
+   },
+   "download_url": "https://github.com/Buyukcaglar/PocketLotus2/releases/download/v1.0/PocketLotus2-1.0-core-without-game.zip",
+   "platform_id": "lotus2",
+   "version": "1.0",
+   "release_date": "2026-11-24",
+   "platform": {
+    "category": "openfpgaOS",
+    "name": "PocketLotus2",
+    "manufacturer": "Krisalis",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "lotus2",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Lotus Turbo Challenge 2 (Acorn Archimedes) statically recompiled for the Analogue Pocket on openfpgaOS, with two-Pocket link cable play. Bring your own disks.",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-11-24T09:07:37Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -545,10 +583,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-NintendoDS"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.3/GuardianSoul.NintendoDS_0.5.3_2026-11-14.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.4/GuardianSoul.NintendoDS_0.5.4_2026-11-27.zip",
    "platform_id": "nds",
-   "version": "0.5.3",
-   "release_date": "2026-11-14",
+   "version": "0.5.4",
+   "release_date": "2026-11-27",
    "platform": {
     "category": "Handheld",
     "name": "Nintendo DS",
@@ -581,7 +619,9 @@
     }
    ],
    "requires_license": false,
-   "sponsor": null,
+   "sponsor": {
+    "ko_fi": "https://ko-fi.com/guardiansoul7"
+   },
    "updaters": {
     "previous": [],
     "declare_ai": [
@@ -594,7 +634,7 @@
     "stars": 13,
     "archived": false,
     "pushed_at": "2026-11-27T16:20:40Z",
-    "open_issues": 7,
+    "open_issues": 6,
     "license": "GPL-3.0"
    }
   },
@@ -1414,7 +1454,7 @@
    "updaters": null,
    "github": {
     "description": "Analogue Pocket Neogeo Core compatible with openFPGA",
-    "stars": 257,
+    "stars": 258,
     "archived": false,
     "pushed_at": "2023-01-25T14:07:18Z",
     "open_issues": 17,
@@ -1979,7 +2019,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-27T16:22:50Z",
+    "pushed_at": "2026-11-28T05:14:52Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2560,7 +2600,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-27T16:24:40Z",
+    "pushed_at": "2026-11-28T08:43:19Z",
     "open_issues": 12,
     "license": "BSD-3-Clause"
    }
@@ -3947,7 +3987,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-27T00:01:34Z",
+    "pushed_at": "2026-11-28T00:01:34Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -5359,7 +5399,7 @@
    "updaters": null,
    "github": {
     "description": "Konami Pooyan Compatible Gateware IP Core",
-    "stars": 12,
+    "stars": 11,
     "archived": false,
     "pushed_at": "2022-10-06T21:26:09Z",
     "open_issues": 0,
@@ -7590,7 +7630,7 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.9/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.10-t1/defgenx.Saturn.zip",
    "platform_id": "saturn",
    "version": "0.1.9",
    "release_date": "2026-11-26",
@@ -7615,9 +7655,9 @@
    "updaters": null,
    "github": {
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
-    "stars": 13,
+    "stars": 14,
     "archived": false,
-    "pushed_at": "2026-11-26T09:50:33Z",
+    "pushed_at": "2026-11-28T02:18:38Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -8401,10 +8441,10 @@
     "owner": "finner",
     "name": "openFPGA-SEGASYS1"
    },
-   "download_url": "https://github.com/finner/openFPGA-SEGASYS1/releases/download/v0.40/finn2k1.SEGASYS1_0.40_2026-08-15.zip",
+   "download_url": "https://github.com/finner/openFPGA-SEGASYS1/releases/download/v0.41/finn2k1.SEGASYS1_0.41_2026-11-28.zip",
    "platform_id": "segasys1",
-   "version": "0.40",
-   "release_date": "2026-08-15",
+   "version": "0.41",
+   "release_date": "2026-11-28",
    "platform": {
     "category": "Arcade",
     "name": "Sega System 1/2",
@@ -8434,7 +8474,7 @@
     "description": "Sega System 1/2 arcade openFPGA core for Analogue Pocket (MiSTer/blackwine port)",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-08-16T05:32:15Z",
+    "pushed_at": "2026-11-28T13:35:55Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -8561,7 +8601,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Genesis / Mega Drive core with save states",
-    "stars": 12,
+    "stars": 13,
     "archived": false,
     "pushed_at": "2026-11-16T15:35:22Z",
     "open_issues": 0,
@@ -8963,7 +9003,7 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-24T21:10:56Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -9143,7 +9183,7 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 36,
+    "stars": 37,
     "archived": false,
     "pushed_at": "2026-11-05T12:19:01Z",
     "open_issues": 0,
@@ -14207,7 +14247,7 @@
     "description": "Gametank for the Analogue Pocket",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-16T04:52:14Z",
+    "pushed_at": "2026-11-28T02:33:50Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -14275,7 +14315,7 @@
    "updaters": null,
    "github": {
     "description": "A simple music player openFPGA core for the Analogue Pocket",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-09-01T23:01:55Z",
     "open_issues": 0,
@@ -14289,10 +14329,10 @@
     "owner": "mincer-ray",
     "name": "openfpga-GBA"
    },
-   "download_url": "https://github.com/mincer-ray/openfpga-GBA/releases/download/v1.0.1/mincer_ray.GBA_1.0.1.zip",
+   "download_url": "https://github.com/mincer-ray/openfpga-GBA/releases/download/v1.1.0/mincer_ray.GBA_1.1.0.zip",
    "platform_id": "gba",
-   "version": "1.0.1",
-   "release_date": "2026-10-25",
+   "version": "1.1.0",
+   "release_date": "2026-11-28",
    "platform": {
     "category": "Handheld",
     "name": "Game Boy Advance",
@@ -14316,8 +14356,8 @@
     "description": "",
     "stars": 106,
     "archived": false,
-    "pushed_at": "2026-11-21T01:51:29Z",
-    "open_issues": 7,
+    "pushed_at": "2026-11-28T08:29:49Z",
+    "open_issues": 5,
     "license": null
    }
   },
@@ -14558,7 +14598,7 @@
    },
    "github": {
     "description": "Sega System 32 core for the Analogue Pocket, ported from Arcade-SegaSystem32_MiSTer",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-27T12:29:49Z",
     "open_issues": 0,
@@ -17922,7 +17962,7 @@
    "updaters": null,
    "github": {
     "description": "Pro Action Replay MK3 openFPGA core integrated with a SNES core for the Analogue Pocket",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2026-06-30T06:13:02Z",
     "open_issues": 1,
@@ -18018,8 +18058,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 58,
     "archived": false,
-    "pushed_at": "2026-11-27T15:22:27Z",
-    "open_issues": 10,
+    "pushed_at": "2026-11-28T11:28:18Z",
+    "open_issues": 9,
     "license": "Apache-2.0"
    }
   },
@@ -18060,8 +18100,8 @@
     "description": "An N64 core for the Analogue Pocket",
     "stars": 58,
     "archived": false,
-    "pushed_at": "2026-11-27T15:22:27Z",
-    "open_issues": 10,
+    "pushed_at": "2026-11-28T11:28:18Z",
+    "open_issues": 9,
     "license": "Apache-2.0"
    }
   },
@@ -18302,8 +18342,8 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-24T20:24:27Z",
-    "open_issues": 8,
+    "pushed_at": "2026-11-28T01:48:56Z",
+    "open_issues": 10,
     "license": "AGPL-3.0"
    }
   },
@@ -18439,8 +18479,8 @@
     "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-24T20:32:19Z",
-    "open_issues": 8,
+    "pushed_at": "2026-11-28T01:45:38Z",
+    "open_issues": 11,
     "license": null
    }
   }
