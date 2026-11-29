@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T15:20:02.931Z",
+ "fetched_at": "2026-11-29T15:22:15.203Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -399,7 +399,7 @@
    "updaters": null,
    "github": {
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
-    "stars": 5,
+    "stars": 7,
     "archived": false,
     "pushed_at": "2026-11-27T19:38:05Z",
     "open_issues": 0,
@@ -631,10 +631,10 @@
    },
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 13,
+    "stars": 15,
     "archived": false,
     "pushed_at": "2026-11-27T16:20:40Z",
-    "open_issues": 6,
+    "open_issues": 7,
     "license": "GPL-3.0"
    }
   },
@@ -679,7 +679,7 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 79,
+    "stars": 80,
     "archived": false,
     "pushed_at": "2026-11-27T14:01:38Z",
     "open_issues": 5,
@@ -1989,8 +1989,8 @@
     "description": "An Analogue Pocket core that plays Namco's Rally-X & New Rally-X.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-24T21:13:52Z",
-    "open_issues": 1,
+    "pushed_at": "2026-11-28T21:39:18Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -2019,7 +2019,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-28T05:14:52Z",
+    "pushed_at": "2026-11-29T11:55:38Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2600,7 +2600,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-28T08:43:19Z",
+    "pushed_at": "2026-11-29T10:10:15Z",
     "open_issues": 12,
     "license": "BSD-3-Clause"
    }
@@ -3987,7 +3987,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 227,
     "archived": false,
-    "pushed_at": "2026-11-28T00:01:34Z",
+    "pushed_at": "2026-11-29T00:01:36Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -7331,7 +7331,7 @@
     "stars": 5,
     "archived": false,
     "pushed_at": "2026-11-18T02:02:53Z",
-    "open_issues": 2,
+    "open_issues": 3,
     "license": "GPL-3.0"
    }
   },
@@ -8693,7 +8693,7 @@
     "description": "PC Engine CD core for the Analogue Pocket with save states",
     "stars": 7,
     "archived": false,
-    "pushed_at": "2026-11-21T14:09:51Z",
+    "pushed_at": "2026-11-29T12:44:44Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -14357,7 +14357,7 @@
     "stars": 106,
     "archived": false,
     "pushed_at": "2026-11-28T08:29:49Z",
-    "open_issues": 5,
+    "open_issues": 6,
     "license": null
    }
   },
@@ -14598,9 +14598,9 @@
    },
    "github": {
     "description": "Sega System 32 core for the Analogue Pocket, ported from Arcade-SegaSystem32_MiSTer",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-27T12:29:49Z",
+    "pushed_at": "2026-11-29T04:45:13Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -18028,10 +18028,10 @@
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0.1/tortuga.Mirlo64_1.0.1.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0.2/tortuga.Mirlo64_1.0.2.zip",
    "platform_id": "n64",
-   "version": "1.0.1 Enhanced",
-   "release_date": "2026-11-27",
+   "version": "1.0.2 Enhanced",
+   "release_date": "2026-11-28",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -18056,10 +18056,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 58,
+    "stars": 59,
     "archived": false,
-    "pushed_at": "2026-11-28T11:28:18Z",
-    "open_issues": 9,
+    "pushed_at": "2026-11-28T19:38:10Z",
+    "open_issues": 7,
     "license": "Apache-2.0"
    }
   },
@@ -18070,10 +18070,10 @@
     "owner": "tortugaveloz",
     "name": "MIRLO64"
    },
-   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0.1/tortuga.Mirlo64_1.0.1.zip",
+   "download_url": "https://github.com/tortugaveloz/MIRLO64/releases/download/v1.0.2/tortuga.Mirlo64_1.0.2.zip",
    "platform_id": "n64",
-   "version": "1.0.1",
-   "release_date": "2026-11-27",
+   "version": "1.0.2",
+   "release_date": "2026-11-28",
    "platform": {
     "category": "Console",
     "name": "Nintendo 64",
@@ -18098,10 +18098,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 58,
+    "stars": 59,
     "archived": false,
-    "pushed_at": "2026-11-28T11:28:18Z",
-    "open_issues": 9,
+    "pushed_at": "2026-11-28T19:38:10Z",
+    "open_issues": 7,
     "license": "Apache-2.0"
    }
   },
