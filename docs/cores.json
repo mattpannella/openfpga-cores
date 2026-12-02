@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T18:52:50.437Z",
+ "fetched_at": "2026-12-02T01:51:29.009Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -620,10 +620,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-NintendoDS"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.4/GuardianSoul.NintendoDS_0.5.4_2026-11-27.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-NintendoDS/releases/download/v0.5.5/GuardianSoul.NintendoDS_0.5.5_2026-12-01.zip",
    "platform_id": "nds",
-   "version": "0.5.4",
-   "release_date": "2026-11-27",
+   "version": "0.5.5",
+   "release_date": "2026-12-01",
    "platform": {
     "category": "Handheld",
     "name": "Nintendo DS",
@@ -670,8 +670,8 @@
     "description": "A Nintendo DS core for the Analogue Pocket",
     "stars": 15,
     "archived": false,
-    "pushed_at": "2026-11-27T16:20:40Z",
-    "open_issues": 7,
+    "pushed_at": "2026-12-01T13:44:47Z",
+    "open_issues": 5,
     "license": "GPL-3.0"
    }
   },
@@ -718,8 +718,8 @@
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
     "stars": 80,
     "archived": false,
-    "pushed_at": "2026-11-27T14:01:38Z",
-    "open_issues": 5,
+    "pushed_at": "2026-12-01T13:23:12Z",
+    "open_issues": 6,
     "license": "GPL-2.0"
    }
   },
@@ -2056,7 +2056,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-30T15:37:34Z",
+    "pushed_at": "2026-12-02T00:15:00Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2637,8 +2637,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-11-30T18:44:04Z",
-    "open_issues": 13,
+    "pushed_at": "2026-12-01T19:44:49Z",
+    "open_issues": 11,
     "license": "BSD-3-Clause"
    }
   },
@@ -3038,7 +3038,7 @@
    "updaters": null,
    "github": {
     "description": "Game Boy Advance core for openFPGA on Analogue Pocket",
-    "stars": 688,
+    "stars": 689,
     "archived": false,
     "pushed_at": "2022-08-27T02:56:30Z",
     "open_issues": 64,
@@ -3349,7 +3349,7 @@
    "updaters": null,
    "github": {
     "description": "NES core for openFPGA on Analogue Pocket",
-    "stars": 200,
+    "stars": 201,
     "archived": false,
     "pushed_at": "2022-11-08T09:18:44Z",
     "open_issues": 16,
@@ -4022,9 +4022,9 @@
    "updaters": null,
    "github": {
     "description": "NES for the Analogue Pocket",
-    "stars": 227,
+    "stars": 228,
     "archived": false,
-    "pushed_at": "2026-11-30T00:01:57Z",
+    "pushed_at": "2026-12-02T00:01:53Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4225,7 +4225,7 @@
    "updaters": null,
    "github": {
     "description": "SNES for the Analogue Pocket",
-    "stars": 451,
+    "stars": 452,
     "archived": false,
     "pushed_at": "2026-11-14T14:05:46Z",
     "open_issues": 28,
@@ -7667,10 +7667,10 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.10-t2/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.11/defgenx.Saturn.zip",
    "platform_id": "saturn",
-   "version": "0.1.9",
-   "release_date": "2026-11-26",
+   "version": "0.1.11",
+   "release_date": "2026-12-01",
    "platform": {
     "category": "Console",
     "name": "Sega Saturn",
@@ -7694,8 +7694,8 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 14,
     "archived": false,
-    "pushed_at": "2026-11-30T07:52:16Z",
-    "open_issues": 1,
+    "pushed_at": "2026-12-01T19:47:03Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -8652,10 +8652,10 @@
     "owner": "Frazilpop",
     "name": "Great-1000-Miles-Rally-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.1.1/Great-1000-Miles-Rally-Pocket-1.1.1.zip",
+   "download_url": "https://github.com/Frazilpop/Great-1000-Miles-Rally-Pocket/releases/download/v1.1.2/Great-1000-Miles-Rally-Pocket-1.1.2.zip",
    "platform_id": "kaneko16",
-   "version": "1.1.1",
-   "release_date": "2026-11-17",
+   "version": "1.1.2",
+   "release_date": "2026-12-01",
    "platform": {
     "category": "Arcade",
     "name": "Great 1000 Miles Rally",
@@ -8684,7 +8684,7 @@
     "description": "Great 1000 Miles Rally (Mille Miglia) for the Analogue Pocket – Kaneko's gtmr board as an openFPGA core",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-17T09:09:04Z",
+    "pushed_at": "2026-12-01T17:04:08Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -9040,7 +9040,7 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-29T21:03:13Z",
-    "open_issues": 1,
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -16180,7 +16180,7 @@
     "stars": 5,
     "archived": false,
     "pushed_at": "2026-10-28T02:06:47Z",
-    "open_issues": 2,
+    "open_issues": 3,
     "license": "GPL-3.0"
    }
   },
@@ -17930,7 +17930,7 @@
     "description": "Gradius Pocket — the original Gradius (Nemesis, Konami GX400, 1985) for the Analogue Pocket. A Pocket build of the jtframe core by Andrea Bogazzi / GX400-Friends (Jotego). Beta. Built with an AI assistant — I'm not a developer, I just wanted to play Gradius on my Pocket.",
     "stars": 0,
     "archived": false,
-    "pushed_at": "2026-11-30T18:09:52Z",
+    "pushed_at": "2026-12-01T05:31:34Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17972,7 +17972,7 @@
    "updaters": null,
    "github": {
     "description": "Quarth Pocket — Block Hole / Quarth (Konami GX973, 1989) for the Analogue Pocket. A Pocket port of decoryah's MiSTer core, built on Jotego's jtframe framework. Beta. Assembled with an AI assistant — I'm not a developer.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-30T17:46:07Z",
     "open_issues": 0,
@@ -18189,10 +18189,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 59,
+    "stars": 61,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 7,
+    "open_issues": 8,
     "license": "Apache-2.0"
    }
   },
@@ -18231,10 +18231,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 59,
+    "stars": 61,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 7,
+    "open_issues": 8,
     "license": "Apache-2.0"
    }
   },
@@ -18475,7 +18475,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-30T16:40:13Z",
+    "pushed_at": "2026-12-02T01:22:08Z",
     "open_issues": 14,
     "license": "AGPL-3.0"
    }
@@ -18487,10 +18487,10 @@
     "owner": "zenibako",
     "name": "pico8pocket"
    },
-   "download_url": "https://github.com/zenibako/pico8pocket/releases/download/v0.1.1/pico8pocket-v0.1.1.zip",
+   "download_url": "https://github.com/zenibako/pico8pocket/releases/download/v0.1.2/pico8pocket-v0.1.2.zip",
    "platform_id": "pico8",
-   "version": "0.1.1",
-   "release_date": "2026-11-21",
+   "version": "0.1.2",
+   "release_date": "2026-12-01",
    "platform": {
     "category": "Computer",
     "name": "PICO-8",
@@ -18548,7 +18548,7 @@
     "description": "PICO-8-compatible player for Analogue Pocket",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-24T20:22:49Z",
+    "pushed_at": "2026-12-01T12:04:17Z",
     "open_issues": 6,
     "license": "MIT"
    }
@@ -18612,8 +18612,8 @@
     "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-30T14:06:53Z",
-    "open_issues": 11,
+    "pushed_at": "2026-11-30T18:58:54Z",
+    "open_issues": 9,
     "license": null
    }
   }
