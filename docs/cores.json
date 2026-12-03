@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T01:51:29.009Z",
+ "fetched_at": "2026-12-03T06:48:13.537Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -437,10 +437,10 @@
    "updaters": null,
    "github": {
     "description": "Lotus Turbo Challenge 2 (Acorn Archimedes) statically recompiled for the Analogue Pocket on openfpgaOS, with two-Pocket link cable play. Bring your own disks.",
-    "stars": 3,
+    "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-24T09:07:37Z",
-    "open_issues": 1,
+    "open_issues": 2,
     "license": "GPL-3.0"
    }
   },
@@ -606,9 +606,53 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-29T20:13:27Z",
+    "pushed_at": "2026-12-03T02:40:50Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "Gm0rk.AtariG42",
+   "repository": {
+    "platform": "github",
+    "owner": "Gm0rk",
+    "name": "arcade-atari-g42_pocket"
+   },
+   "download_url": "https://github.com/Gm0rk/arcade-atari-g42_pocket/releases/download/AtariG42_1.0.5/Gm0rk_AtariG42_1.0.5.zip",
+   "platform_id": "atari_g42",
+   "version": "1.0.5",
+   "release_date": "2026-12-01",
+   "platform": {
+    "category": "Arcade Multi",
+    "name": "Atari-G42",
+    "manufacturer": "Atari Games",
+    "year": 1991
+   },
+   "assets": [
+    {
+     "platform": "atari_g42",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "atari_g42",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-12-03T02:35:36Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1921,7 +1965,7 @@
    "updaters": null,
    "github": {
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
-    "stars": 5,
+    "stars": 6,
     "archived": false,
     "pushed_at": "2026-11-20T05:46:36Z",
     "open_issues": 1,
@@ -2038,10 +2082,10 @@
     "owner": "Newsdee",
     "name": "openfpga-apple2e"
    },
-   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.4.8/Apple2e_Pocket_0.4.8.zip",
+   "download_url": "https://github.com/Newsdee/openfpga-apple2e/releases/download/0.4.9/Apple2e_Pocket_0.4.9.zip",
    "platform_id": "apple2e",
-   "version": "0.4.8",
-   "release_date": "2026-11-29",
+   "version": "0.4.9",
+   "release_date": "2026-12-01",
    "platform": {
     "category": "Computer",
     "name": "Apple IIe",
@@ -2056,7 +2100,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-12-02T00:15:00Z",
+    "pushed_at": "2026-12-03T03:09:03Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2608,10 +2652,10 @@
     "owner": "picocomputer",
     "name": "rp6502"
    },
-   "download_url": "https://github.com/picocomputer/rp6502/releases/download/v0.44/rp6502-0.44-pocket.zip",
+   "download_url": "https://github.com/picocomputer/rp6502/releases/download/v0.45/rp6502-0.45-pocket.zip",
    "platform_id": "rp6502",
-   "version": "0.44",
-   "release_date": "2026-11-26",
+   "version": "0.45",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Picocomputer 6502",
@@ -2627,7 +2671,7 @@
     },
     {
      "platform": "rp6502",
-     "filename": "firmware.bin"
+     "filename": "boot.bin"
     }
    ],
    "requires_license": false,
@@ -2637,8 +2681,8 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-12-01T19:44:49Z",
-    "open_issues": 11,
+    "pushed_at": "2026-12-02T20:42:15Z",
+    "open_issues": 8,
     "license": "BSD-3-Clause"
    }
   },
@@ -3703,7 +3747,7 @@
     "description": "Doom for openfpgaOS",
     "stars": 13,
     "archived": false,
-    "pushed_at": "2026-11-21T02:45:04Z",
+    "pushed_at": "2026-12-03T01:46:14Z",
     "open_issues": 2,
     "license": null
    }
@@ -3741,7 +3785,7 @@
     "description": "Doom for openfpgaOS",
     "stars": 13,
     "archived": false,
-    "pushed_at": "2026-11-21T02:45:04Z",
+    "pushed_at": "2026-12-03T01:46:14Z",
     "open_issues": 2,
     "license": null
    }
@@ -3787,7 +3831,7 @@
     "description": "",
     "stars": 16,
     "archived": false,
-    "pushed_at": "2026-11-19T05:57:39Z",
+    "pushed_at": "2026-12-03T01:46:22Z",
     "open_issues": 1,
     "license": null
    }
@@ -3863,7 +3907,7 @@
     "description": "Doom for openfpgaOS",
     "stars": 13,
     "archived": false,
-    "pushed_at": "2026-11-21T02:45:04Z",
+    "pushed_at": "2026-12-03T01:46:14Z",
     "open_issues": 2,
     "license": null
    }
@@ -3901,7 +3945,7 @@
     "description": "",
     "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-19T05:58:31Z",
+    "pushed_at": "2026-12-03T01:46:27Z",
     "open_issues": 0,
     "license": null
    }
@@ -4024,7 +4068,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 228,
     "archived": false,
-    "pushed_at": "2026-12-02T00:01:53Z",
+    "pushed_at": "2026-12-03T00:02:24Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -4467,7 +4511,7 @@
    "updaters": null,
    "github": {
     "description": "A Sega Saturn core for Analogue Pocket",
-    "stars": 22,
+    "stars": 23,
     "archived": false,
     "pushed_at": "2026-11-30T00:01:16Z",
     "open_issues": 8,
@@ -5072,6 +5116,45 @@
     "stars": 1,
     "archived": false,
     "pushed_at": "2026-11-24T15:49:04Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "bertrandom.Traders",
+   "repository": {
+    "platform": "github",
+    "owner": "bertrandom",
+    "name": "traders-pocket"
+   },
+   "download_url": "https://github.com/bertrandom/traders-pocket/releases/download/v0.1.2/bertrandom.Traders_0.1.2_2026-12-01.zip",
+   "platform_id": "traders",
+   "version": "0.1.2",
+   "release_date": "2026-12-01",
+   "platform": {
+    "category": "Computer",
+    "name": "Traders",
+    "manufacturer": "Linel",
+    "year": 1992
+   },
+   "assets": [
+    {
+     "platform": "traders",
+     "filename": "traders_fw.bin"
+    },
+    {
+     "platform": "traders",
+     "filename": "traders_data.bin"
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-12-02T08:14:59Z",
     "open_issues": 0,
     "license": null
    }
@@ -7335,10 +7418,10 @@
     "owner": "DanimanX",
     "name": "TengaiPoketto"
    },
-   "download_url": "https://github.com/DanimanX/TengaiPoketto/releases/download/v1.0.0/TengaiPoketto_Pocket_v1.0.0.zip",
+   "download_url": "https://github.com/DanimanX/TengaiPoketto/releases/download/v1.0.1/TengaiPoketto_Pocket_v1.0.1.zip",
    "platform_id": "psikyo",
-   "version": "1.0.0",
-   "release_date": "2026-11-17",
+   "version": "1.0.1",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Arcade",
     "name": "Psikyo 68k",
@@ -7367,7 +7450,7 @@
     "description": "Psikyo 68k arcade (Tengai, Strikers 1945, Gunbird, Samurai Aces, Battle K-Road) openFPGA core for Analogue Pocket, ported from Arcade-Psikyo_MiSTer",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-18T02:02:53Z",
+    "pushed_at": "2026-12-02T23:19:42Z",
     "open_issues": 3,
     "license": "GPL-3.0"
    }
@@ -8602,7 +8685,7 @@
     "stars": 9,
     "archived": false,
     "pushed_at": "2026-11-05T17:03:13Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -9006,6 +9089,103 @@
    }
   },
   {
+   "identifier": "groucho.GB",
+   "repository": {
+    "platform": "github",
+    "owner": "GrouchoGlasses42",
+    "name": "openfpga-GBC"
+   },
+   "download_url": "https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.0/groucho.GB_1.6.0.zip",
+   "platform_id": "gb",
+   "version": "1.6.0",
+   "release_date": "2026-12-02",
+   "platform": {
+    "category": "Handheld",
+    "name": "Game Boy",
+    "manufacturer": "Nintendo",
+    "year": 1989
+   },
+   "assets": [
+    {
+     "platform": "gb",
+     "extensions": [
+      "gb",
+      "gbc"
+     ]
+    },
+    {
+     "platform": "gb",
+     "filename": "gb_bios.bin",
+     "extensions": [
+      "bin"
+     ]
+    },
+    {
+     "platform": "gb",
+     "filename": "sgb_boot.bin",
+     "extensions": [
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-12-02T22:29:29Z",
+    "open_issues": 2,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "groucho.GBC",
+   "repository": {
+    "platform": "github",
+    "owner": "GrouchoGlasses42",
+    "name": "openfpga-GBC"
+   },
+   "download_url": "https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.0/groucho.GBC_1.6.0.zip",
+   "platform_id": "gbc",
+   "version": "1.6.0",
+   "release_date": "2026-12-02",
+   "platform": {
+    "category": "Handheld",
+    "name": "Game Boy Color",
+    "manufacturer": "Nintendo",
+    "year": 1998
+   },
+   "assets": [
+    {
+     "platform": "gbc",
+     "extensions": [
+      "gbc",
+      "gb"
+     ]
+    },
+    {
+     "platform": "gbc",
+     "filename": "gbc_bios.bin",
+     "extensions": [
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-12-02T22:29:29Z",
+    "open_issues": 2,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "groucho.NES",
    "repository": {
     "platform": "github",
@@ -9037,7 +9217,7 @@
    "updaters": null,
    "github": {
     "description": "NES/Famicom for the Analogue Pocket with FDS, additional mappers, and composite blend",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-29T21:03:13Z",
     "open_issues": 0,
@@ -9051,10 +9231,10 @@
     "owner": "interface-2037",
     "name": "PocketAmbient"
    },
-   "download_url": "https://github.com/interface-2037/PocketAmbient/releases/download/v0.7.0/interface2037.AmbientPocket_0.7.0_2026-11-30.zip",
+   "download_url": "https://github.com/interface-2037/PocketAmbient/releases/download/v0.7.1/interface2037.AmbientPocket_0.7.1_2026-12-02.zip",
    "platform_id": "ambient",
-   "version": "0.7.0",
-   "release_date": "2026-11-30",
+   "version": "0.7.1",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Music",
     "name": "Ambient Pocket",
@@ -9069,7 +9249,7 @@
     "description": "Generative ambient music core for the Analogue Pocket (openFPGA): DRIFT, TIDES, HUSH and MOTHER",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-30T17:33:24Z",
+    "pushed_at": "2026-12-02T21:58:34Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -17928,7 +18108,7 @@
    "updaters": null,
    "github": {
     "description": "Gradius Pocket — the original Gradius (Nemesis, Konami GX400, 1985) for the Analogue Pocket. A Pocket build of the jtframe core by Andrea Bogazzi / GX400-Friends (Jotego). Beta. Built with an AI assistant — I'm not a developer, I just wanted to play Gradius on my Pocket.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-12-01T05:31:34Z",
     "open_issues": 0,
@@ -17972,7 +18152,7 @@
    "updaters": null,
    "github": {
     "description": "Quarth Pocket — Block Hole / Quarth (Konami GX973, 1989) for the Analogue Pocket. A Pocket port of decoryah's MiSTer core, built on Jotego's jtframe framework. Beta. Assembled with an AI assistant — I'm not a developer.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-30T17:46:07Z",
     "open_issues": 0,
@@ -18050,7 +18230,7 @@
     "description": "",
     "stars": 7,
     "archived": false,
-    "pushed_at": "2026-11-22T17:46:35Z",
+    "pushed_at": "2026-12-03T01:46:19Z",
     "open_issues": 2,
     "license": null
    }
@@ -18192,7 +18372,7 @@
     "stars": 61,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 8,
+    "open_issues": 9,
     "license": "Apache-2.0"
    }
   },
@@ -18234,7 +18414,7 @@
     "stars": 61,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 8,
+    "open_issues": 9,
     "license": "Apache-2.0"
    }
   },
@@ -18443,10 +18623,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.14/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.15/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.14",
-   "release_date": "2026-11-22",
+   "version": "0.7.15",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
@@ -18475,7 +18655,7 @@
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-02T01:22:08Z",
+    "pushed_at": "2026-12-03T02:56:44Z",
     "open_issues": 14,
     "license": "AGPL-3.0"
    }
@@ -18546,7 +18726,7 @@
    },
    "github": {
     "description": "PICO-8-compatible player for Analogue Pocket",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-12-01T12:04:17Z",
     "open_issues": 6,
