@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T06:48:13.537Z",
+ "fetched_at": "2026-12-04T14:36:49.542Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -367,10 +367,10 @@
     "owner": "kewalker",
     "name": "gba-core"
    },
-   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.3.1/BitBird.GBA_0.3.1.zip",
+   "download_url": "https://github.com/kewalker/gba-core/releases/download/v0.4.0/BitBird.GBA_0.4.0.zip",
    "platform_id": "gba",
-   "version": "0.3.1",
-   "release_date": "2026-11-27",
+   "version": "0.4.0",
+   "release_date": "2026-12-04",
    "platform": {
     "category": "Handheld",
     "name": "Game Boy Advance",
@@ -399,9 +399,9 @@
    "updaters": null,
    "github": {
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
-    "stars": 7,
+    "stars": 8,
     "archived": false,
-    "pushed_at": "2026-11-27T19:38:05Z",
+    "pushed_at": "2026-12-04T02:46:40Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -583,7 +583,7 @@
     "owner": "Gm0rk",
     "name": "arcade-atari-g1_pocket"
    },
-   "download_url": "https://github.com/Gm0rk/arcade-atari-g1_pocket/releases/download/AtariG1_PitFight_0.3.1/Gm0rk_AtariG1_PitFight_0.3.1.zip",
+   "download_url": "https://github.com/Gm0rk/Arcade-Atari-G1_Pocket/releases/download/AtariG1_PitFight_0.3.1/Gm0rk_AtariG1_PitFight_0.3.1.zip",
    "platform_id": "atari_g1",
    "version": "0.3.1",
    "release_date": "2026-11-29",
@@ -620,7 +620,7 @@
     "owner": "Gm0rk",
     "name": "arcade-atari-g42_pocket"
    },
-   "download_url": "https://github.com/Gm0rk/arcade-atari-g42_pocket/releases/download/AtariG42_1.0.5/Gm0rk_AtariG42_1.0.5.zip",
+   "download_url": "https://github.com/Gm0rk/Arcade-Atari-G42_Pocket/releases/download/AtariG42_1.0.5/Gm0rk_AtariG42_1.0.5.zip",
    "platform_id": "atari_g42",
    "version": "1.0.5",
    "release_date": "2026-12-01",
@@ -715,7 +715,7 @@
     "stars": 15,
     "archived": false,
     "pushed_at": "2026-12-01T13:44:47Z",
-    "open_issues": 5,
+    "open_issues": 6,
     "license": "GPL-3.0"
    }
   },
@@ -760,10 +760,10 @@
    },
    "github": {
     "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
-    "stars": 80,
+    "stars": 81,
     "archived": false,
-    "pushed_at": "2026-12-01T13:23:12Z",
-    "open_issues": 6,
+    "pushed_at": "2026-12-04T03:33:37Z",
+    "open_issues": 5,
     "license": "GPL-2.0"
    }
   },
@@ -1351,6 +1351,107 @@
     "archived": false,
     "pushed_at": "2026-11-13T22:44:13Z",
     "open_issues": 3,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "M4chanic.PocketVGM Arcade",
+   "repository": {
+    "platform": "github",
+    "owner": "M4chanic",
+    "name": "pocketvgm"
+   },
+   "download_url": null,
+   "platform_id": null,
+   "version": null,
+   "release_date": null,
+   "platform": null,
+   "assets": [],
+   "requires_license": null,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-12-02T20:59:30Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "M4chanic.PocketVGM",
+   "repository": {
+    "platform": "github",
+    "owner": "M4chanic",
+    "name": "pocketvgm"
+   },
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.40/pocketvgm-v0.2.40.zip",
+   "platform_id": "pocketvgm",
+   "version": "0.2.40",
+   "release_date": "2026-12-02",
+   "platform": {
+    "category": "Music",
+    "name": "PocketVGM",
+    "manufacturer": "M4chanic",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "pocketvgm",
+     "filename": "boot.bin",
+     "extensions": [
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-12-02T20:59:30Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "M4chanic.PocketVGMArcade",
+   "repository": {
+    "platform": "github",
+    "owner": "M4chanic",
+    "name": "pocketvgm"
+   },
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.40/pocketvgm-v0.2.40.zip",
+   "platform_id": "pocketvgm",
+   "version": "0.2.40",
+   "release_date": "2026-12-02",
+   "platform": {
+    "category": "Music",
+    "name": "PocketVGM",
+    "manufacturer": "M4chanic",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "pocketvgm",
+     "filename": "boot.bin",
+     "extensions": [
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-12-02T20:59:30Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -1967,7 +2068,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-11-20T05:46:36Z",
+    "pushed_at": "2026-12-03T15:24:20Z",
     "open_issues": 1,
     "license": null
    }
@@ -3721,10 +3822,10 @@
     "owner": "openfpgaOS",
     "name": "Doom"
    },
-   "download_url": "https://github.com/openfpgaOS/Doom/releases/download/heretic-v1.0.6/heretic-v1.0.6.zip",
+   "download_url": "https://github.com/openfpgaOS/Doom/releases/download/heretic-v1.0.7/heretic-v1.0.7.zip",
    "platform_id": "heretic",
-   "version": "1.0.6",
-   "release_date": "2026-11-20",
+   "version": "1.0.7",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Heretic",
@@ -3759,10 +3860,10 @@
     "owner": "openfpgaOS",
     "name": "Doom"
    },
-   "download_url": "https://github.com/openfpgaOS/Doom/releases/download/hexen-v1.0.6/hexen-v1.0.6.zip",
+   "download_url": "https://github.com/openfpgaOS/Doom/releases/download/hexen-v1.0.7/hexen-v1.0.7.zip",
    "platform_id": "hexen",
-   "version": "1.0.6",
-   "release_date": "2026-11-20",
+   "version": "1.0.7",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Hexen",
@@ -3797,10 +3898,10 @@
     "owner": "openfpgaOS",
     "name": "Duke3D"
    },
-   "download_url": "https://github.com/openfpgaOS/Duke3D/releases/download/duke3d-v1.0.6/duke3d-v1.0.6.zip",
+   "download_url": "https://github.com/openfpgaOS/Duke3D/releases/download/duke3d-v1.0.7/duke3d-v1.0.7.zip",
    "platform_id": "duke3d",
-   "version": "1.0.6",
-   "release_date": "2026-11-18",
+   "version": "1.0.7",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Duke Nukem 3D",
@@ -3881,10 +3982,10 @@
     "owner": "openfpgaOS",
     "name": "Doom"
    },
-   "download_url": "https://github.com/openfpgaOS/Doom/releases/download/doom-v1.2.3/doom-v1.2.3.zip",
+   "download_url": "https://github.com/openfpgaOS/Doom/releases/download/doom-v1.2.4/doom-v1.2.4.zip",
    "platform_id": "doom",
-   "version": "1.2.3",
-   "release_date": "2026-11-20",
+   "version": "1.2.4",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Doom",
@@ -3919,10 +4020,10 @@
     "owner": "openfpgaOS",
     "name": "Quake"
    },
-   "download_url": "https://github.com/openfpgaOS/Quake/releases/download/quake-v1.0.8/quake-v1.0.8.zip",
+   "download_url": "https://github.com/openfpgaOS/Quake/releases/download/quake-v1.0.9/quake-v1.0.9.zip",
    "platform_id": "quake",
-   "version": "1.0.8",
-   "release_date": "2026-11-18",
+   "version": "1.0.9",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Quake",
@@ -4068,7 +4169,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 228,
     "archived": false,
-    "pushed_at": "2026-12-03T00:02:24Z",
+    "pushed_at": "2026-12-04T00:02:13Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -7775,7 +7876,7 @@
    "updaters": null,
    "github": {
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
-    "stars": 14,
+    "stars": 15,
     "archived": false,
     "pushed_at": "2026-12-01T19:47:03Z",
     "open_issues": 0,
@@ -8779,10 +8880,10 @@
     "owner": "Frazilpop",
     "name": "PCEngineCD-Pocket"
    },
-   "download_url": "https://github.com/Frazilpop/PCEngineCD-Pocket/releases/download/v1.2.4/pcenginecd-1.2.4.zip",
+   "download_url": "https://github.com/Frazilpop/PCEngineCD-Pocket/releases/download/v1.2.5/pcenginecd-1.2.5.zip",
    "platform_id": "pcecd",
-   "version": "1.2.4",
-   "release_date": "2026-11-29",
+   "version": "1.2.5",
+   "release_date": "2026-12-01",
    "platform": {
     "category": "Console",
     "name": "PC Engine CD",
@@ -8813,7 +8914,7 @@
     "description": "PC Engine CD core for the Analogue Pocket with save states",
     "stars": 7,
     "archived": false,
-    "pushed_at": "2026-11-29T12:44:44Z",
+    "pushed_at": "2026-12-03T10:47:00Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -9095,10 +9196,10 @@
     "owner": "GrouchoGlasses42",
     "name": "openfpga-GBC"
    },
-   "download_url": "https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.0/groucho.GB_1.6.0.zip",
+   "download_url": "https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.2/groucho.GB_1.6.2.zip",
    "platform_id": "gb",
-   "version": "1.6.0",
-   "release_date": "2026-12-02",
+   "version": "1.6.2",
+   "release_date": "2026-12-03",
    "platform": {
     "category": "Handheld",
     "name": "Game Boy",
@@ -9132,11 +9233,11 @@
    "sponsor": null,
    "updaters": null,
    "github": {
-    "description": "",
+    "description": "OpenFPGA GB/GBC core with margins, audio fixes, and other enhancements",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-12-02T22:29:29Z",
-    "open_issues": 2,
+    "pushed_at": "2026-12-03T19:25:48Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -9147,10 +9248,10 @@
     "owner": "GrouchoGlasses42",
     "name": "openfpga-GBC"
    },
-   "download_url": "https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.0/groucho.GBC_1.6.0.zip",
+   "download_url": "https://github.com/GrouchoGlasses42/openfpga-GBC/releases/download/v1.6.2/groucho.GBC_1.6.2.zip",
    "platform_id": "gbc",
-   "version": "1.6.0",
-   "release_date": "2026-12-02",
+   "version": "1.6.2",
+   "release_date": "2026-12-03",
    "platform": {
     "category": "Handheld",
     "name": "Game Boy Color",
@@ -9177,11 +9278,11 @@
    "sponsor": null,
    "updaters": null,
    "github": {
-    "description": "",
+    "description": "OpenFPGA GB/GBC core with margins, audio fixes, and other enhancements",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-12-02T22:29:29Z",
-    "open_issues": 2,
+    "pushed_at": "2026-12-03T19:25:48Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -14237,10 +14338,10 @@
    "updaters": null,
    "github": {
     "description": "Cartridge utility for the Analogue Pocket: identifies and dumps Game Boy, Game Boy Color and Game Boy Advance cartridges over the Pocket's own connector",
-    "stars": 60,
+    "stars": 61,
     "archived": false,
     "pushed_at": "2026-11-30T03:41:51Z",
-    "open_issues": 1,
+    "open_issues": 2,
     "license": null
    }
   },
@@ -14571,10 +14672,10 @@
    "updaters": null,
    "github": {
     "description": "",
-    "stars": 106,
+    "stars": 107,
     "archived": false,
     "pushed_at": "2026-11-28T08:29:49Z",
-    "open_issues": 6,
+    "open_issues": 7,
     "license": null
    }
   },
@@ -18204,10 +18305,10 @@
     "owner": "openfpgaOS",
     "name": "Wolfenstein"
    },
-   "download_url": "https://github.com/openfpgaOS/Wolfenstein/releases/download/wolfenstein-v1.1.8/wolfenstein-v1.1.8.zip",
+   "download_url": "https://github.com/openfpgaOS/Wolfenstein/releases/download/wolfenstein-v1.1.9/wolfenstein-v1.1.9.zip",
    "platform_id": "wolfenstein",
-   "version": "1.1.8",
-   "release_date": "2026-11-22",
+   "version": "1.1.9",
+   "release_date": "2026-12-02",
    "platform": {
     "category": "Computer",
     "name": "Wolfenstein",
@@ -18372,7 +18473,7 @@
     "stars": 61,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 9,
+    "open_issues": 10,
     "license": "Apache-2.0"
    }
   },
@@ -18414,7 +18515,7 @@
     "stars": 61,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 9,
+    "open_issues": 10,
     "license": "Apache-2.0"
    }
   },
@@ -18653,9 +18754,9 @@
    },
    "github": {
     "description": "🥧 An open source re-implementation of GameMaker: Studio's runner (YoYo Runner)",
-    "stars": 2,
+    "stars": 3,
     "archived": false,
-    "pushed_at": "2026-12-03T02:56:44Z",
+    "pushed_at": "2026-12-04T14:34:51Z",
     "open_issues": 14,
     "license": "AGPL-3.0"
    }
