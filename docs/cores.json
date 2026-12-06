@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T15:26:57.682Z",
+ "fetched_at": "2026-12-06T15:28:48.279Z",
  "data": [
   {
    "identifier": "Alius.ChisKit",
@@ -399,7 +399,7 @@
    "updaters": null,
    "github": {
     "description": "GBA by BitBird: Game Boy Advance compatible openFPGA core for Analogue Pocket.",
-    "stars": 11,
+    "stars": 13,
     "archived": false,
     "pushed_at": "2026-12-04T02:46:40Z",
     "open_issues": 0,
@@ -441,6 +441,56 @@
     "archived": false,
     "pushed_at": "2026-11-24T09:07:37Z",
     "open_issues": 2,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "Chainy.Model1",
+   "repository": {
+    "platform": "github",
+    "owner": "dennisbohn",
+    "name": "openfpga-model1"
+   },
+   "download_url": "https://github.com/dennisbohn/openfpga-model1/releases/download/v1.0.0/Chainy.Model1_1.0.0.zip",
+   "platform_id": "segamodel1",
+   "version": "1.0.0",
+   "release_date": "2026-12-06",
+   "platform": {
+    "category": "Arcade",
+    "name": "Sega Model 1",
+    "manufacturer": "Sega",
+    "year": 1992
+   },
+   "assets": [
+    {
+     "platform": "segamodel1",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "segamodel1",
+     "extensions": [
+      "m1g"
+     ]
+    },
+    {
+     "platform": "segamodel1",
+     "extensions": [
+      "bin"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Sega Model 1 arcade core for the Analogue Pocket: Virtua Racing, Virtua Formula, Virtua Fighter, Star Wars Arcade and Wing War.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-06T12:10:03Z",
+    "open_issues": 0,
     "license": "GPL-3.0"
    }
   },
@@ -534,6 +584,229 @@
     "stars": 2,
     "archived": false,
     "pushed_at": "2026-11-14T16:42:57Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "EmDav.MK2",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-MortalKombat2"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-MortalKombat2/releases/download/v0.1.0/Mortal.Kombat.II.Pocket.core.v0.1.0.zip",
+   "platform_id": "mk2",
+   "version": "0.1.0",
+   "release_date": "2026-12-04",
+   "platform": {
+    "category": "Arcade",
+    "name": "Mortal Kombat II",
+    "manufacturer": "Midway",
+    "year": 1993
+   },
+   "assets": [
+    {
+     "platform": "mk2",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "mk2",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Mortal Kombat II (Midway T-Unit) core for Analogue Pocket. Derived from Gm0rk's Wolf Unit MiSTer core. GPL-3.0. No ROMs included.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-05T21:28:58Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "EmDav.NBAHangtime",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-NBAHangtime"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-NBAHangtime/releases/download/v0.1.1/NBA.Hangtime.Pocket.core.v0.1.1.zip",
+   "platform_id": "nbahangt",
+   "version": "0.1.1",
+   "release_date": "2026-12-05",
+   "platform": {
+    "category": "Arcade",
+    "name": "NBA Hangtime",
+    "manufacturer": "Midway",
+    "year": 1996
+   },
+   "assets": [
+    {
+     "platform": "nbahangt",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "nbahangt",
+     "filename": "nbahangt.rom",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "NBA Hangtime and NBA Maximum Hangtime (Midway Wolf Unit) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-05T23:55:24Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "EmDav.RampageWT",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-RampageWorldTour"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-RampageWorldTour/releases/download/v0.1.0/Rampage.World.Tour.Pocket.core.v0.1.0.zip",
+   "platform_id": "rmpgwt",
+   "version": "0.1.0",
+   "release_date": "2026-12-05",
+   "platform": {
+    "category": "Arcade",
+    "name": "Rampage World Tour",
+    "manufacturer": "Midway",
+    "year": 1997
+   },
+   "assets": [
+    {
+     "platform": "rmpgwt",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "rmpgwt",
+     "filename": "rmpgwt.rom",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Rampage World Tour (Midway Wolf Unit, 1997) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-05T23:33:27Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "EmDav.WWFMania",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-WWFWrestleMania"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-WWFWrestleMania/releases/download/v0.1.0/WWF.WrestleMania.Pocket.core.v0.1.0.zip",
+   "platform_id": "wwfmania",
+   "version": "0.1.0",
+   "release_date": "2026-12-05",
+   "platform": {
+    "category": "Arcade",
+    "name": "WWF WrestleMania",
+    "manufacturer": "Midway",
+    "year": 1995
+   },
+   "assets": [
+    {
+     "platform": "wwfmania",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "wwfmania",
+     "filename": "wwfmania.rom",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "WWF WrestleMania (Midway Wolf Unit, 1995) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-05T23:33:25Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "EmDav.WolfUnit",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-MortalKombat3"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-MortalKombat3/releases/download/v0.1.0/Mortal.Kombat.3.Pocket.core.v0.1.0.zip",
+   "platform_id": "wolfunit",
+   "version": "0.1.0",
+   "release_date": "2026-12-04",
+   "platform": {
+    "category": "Arcade",
+    "name": "Mortal Kombat 3",
+    "manufacturer": "Midway",
+    "year": 1995
+   },
+   "assets": [
+    {
+     "platform": "wolfunit",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "wolfunit",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Mortal Kombat 3 / Ultimate Mortal Kombat 3 (Midway Wolf Unit) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-05T21:27:58Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -712,7 +985,7 @@
    },
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 15,
+    "stars": 16,
     "archived": false,
     "pushed_at": "2026-12-01T13:44:47Z",
     "open_issues": 6,
@@ -726,10 +999,10 @@
     "owner": "GuardianSoul",
     "name": "openfpga-PlayStation"
    },
-   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.6.1/GuardianSoul.PlayStation_0.6.1_2026-11-27.zip",
+   "download_url": "https://github.com/GuardianSoul/openfpga-PlayStation/releases/download/v0.6.2/GuardianSoul.PlayStation_0.6.2_2026-12-05.zip",
    "platform_id": "playstation",
-   "version": "0.6.1",
-   "release_date": "2026-11-27",
+   "version": "0.6.2",
+   "release_date": "2026-12-05",
    "platform": {
     "category": "Console",
     "name": "PlayStation",
@@ -759,10 +1032,10 @@
     ]
    },
    "github": {
-    "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core",
+    "description": "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core. Supports save states and Analogizer.",
     "stars": 81,
     "archived": false,
-    "pushed_at": "2026-12-05T13:44:39Z",
+    "pushed_at": "2026-12-05T20:08:28Z",
     "open_issues": 5,
     "license": "GPL-2.0"
    }
@@ -1374,7 +1647,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-02T20:59:30Z",
+    "pushed_at": "2026-12-06T08:07:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1386,10 +1659,10 @@
     "owner": "M4chanic",
     "name": "pocketvgm"
    },
-   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.40/pocketvgm-v0.2.40.zip",
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.42/pocketvgm-v0.2.42.zip",
    "platform_id": "pocketvgm",
-   "version": "0.2.40",
-   "release_date": "2026-12-02",
+   "version": "0.2.42",
+   "release_date": "2026-12-06",
    "platform": {
     "category": "Music",
     "name": "PocketVGM",
@@ -1412,7 +1685,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-02T20:59:30Z",
+    "pushed_at": "2026-12-06T08:07:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1424,10 +1697,10 @@
     "owner": "M4chanic",
     "name": "pocketvgm"
    },
-   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.40/pocketvgm-v0.2.40.zip",
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.42/pocketvgm-v0.2.42.zip",
    "platform_id": "pocketvgm",
-   "version": "0.2.40",
-   "release_date": "2026-12-02",
+   "version": "0.2.42",
+   "release_date": "2026-12-06",
    "platform": {
     "category": "Music",
     "name": "PocketVGM",
@@ -1450,7 +1723,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-02T20:59:30Z",
+    "pushed_at": "2026-12-06T08:07:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2029,7 +2302,7 @@
     "description": "Atari 2600 core for openFPGA on Analogue Pocket",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-11-17T02:44:26Z",
+    "pushed_at": "2026-12-06T06:46:19Z",
     "open_issues": 0,
     "license": null
    }
@@ -2782,7 +3055,7 @@
     "description": "Emulator, Firmware, and Bitstream",
     "stars": 131,
     "archived": false,
-    "pushed_at": "2026-12-05T01:46:15Z",
+    "pushed_at": "2026-12-05T17:52:46Z",
     "open_issues": 7,
     "license": "BSD-3-Clause"
    }
@@ -4169,7 +4442,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 228,
     "archived": false,
-    "pushed_at": "2026-12-05T00:01:32Z",
+    "pushed_at": "2026-12-06T00:01:24Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -7851,7 +8124,7 @@
     "owner": "defgenx",
     "name": "openfpga-Saturn"
    },
-   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.11/defgenx.Saturn.zip",
+   "download_url": "https://github.com/defgenx/openfpga-Saturn/releases/download/v0.1.12-t1/defgenx.Saturn.zip",
    "platform_id": "saturn",
    "version": "0.1.11",
    "release_date": "2026-12-01",
@@ -7878,8 +8151,8 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 15,
     "archived": false,
-    "pushed_at": "2026-12-01T19:47:03Z",
-    "open_issues": 0,
+    "pushed_at": "2026-12-05T18:34:26Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -9350,7 +9623,7 @@
     "description": "Generative ambient music core for the Analogue Pocket (openFPGA): DRIFT, TIDES, HUSH and MOTHER",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-12-02T21:58:34Z",
+    "pushed_at": "2026-12-05T23:31:57Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -9380,7 +9653,7 @@
     "description": "Universal TV/AV IR remote core for the Analogue Pocket (openFPGA)",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-10-12T00:37:30Z",
+    "pushed_at": "2026-12-05T21:20:18Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -12385,6 +12658,64 @@
    }
   },
   {
+   "identifier": "jotego.jtpole",
+   "repository": {
+    "platform": "github",
+    "owner": "jotego",
+    "name": "jtbin"
+   },
+   "download_url": "https://raw.githubusercontent.com/jotego/jtbin/31e2c28b8b1c29ccd524d2debe6cf4445f598a1f/pocket/zips/jotego.jtpole.zip",
+   "platform_id": "jtpole",
+   "version": "e379464",
+   "release_date": "2026-12-04",
+   "platform": {
+    "category": "Arcade",
+    "name": "jtpole",
+    "manufacturer": "JT FPGA",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "jtpole",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "jtpole",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": true,
+   "sponsor": {
+    "github": [
+     "https://github.com/sponsors/jotego"
+    ],
+    "patreon": "https://www.patreon.com/jotego",
+    "custom": [
+     "https://www.paypal.me/topapate"
+    ]
+   },
+   "updaters": {
+    "license": {
+     "filename": "beta.bin"
+    },
+    "previous": [],
+    "declare_ai": []
+   },
+   "github": {
+    "description": "Binary files for MiSTerFPGA, Pocket and other platforms",
+    "stars": 311,
+    "archived": false,
+    "pushed_at": "2026-12-04T17:02:52Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
    "identifier": "jotego.jtprmr",
    "repository": {
     "platform": "github",
@@ -14802,13 +15133,15 @@
     }
    ],
    "requires_license": false,
-   "sponsor": null,
+   "sponsor": {
+    "ko_fi": "https://ko-fi.com/mmnbass"
+   },
    "updaters": null,
    "github": {
     "description": "Atari Jaguar (cartridge) core for the Analogue Pocket, ported from Jaguar_MiSTer",
     "stars": 9,
     "archived": false,
-    "pushed_at": "2026-11-11T01:36:15Z",
+    "pushed_at": "2026-12-06T14:52:00Z",
     "open_issues": 1,
     "license": "GPL-2.0"
    }
@@ -14820,10 +15153,10 @@
     "owner": "mmnbass",
     "name": "openfpga-System32"
    },
-   "download_url": "https://github.com/mmnbass/openfpga-System32/releases/download/v0.2.0/mmnbass.System32_0.2.0.zip",
+   "download_url": "https://github.com/mmnbass/openfpga-System32/releases/download/v0.3.0/mmnbass.System32_0.3.0.zip",
    "platform_id": "segas32",
-   "version": "0.2.0",
-   "release_date": "2026-11-24",
+   "version": "0.3.0",
+   "release_date": "2026-12-05",
    "platform": {
     "category": "Arcade",
     "name": "Sega System 32",
@@ -14870,7 +15203,9 @@
     }
    ],
    "requires_license": false,
-   "sponsor": null,
+   "sponsor": {
+    "ko_fi": "https://ko-fi.com/mmnbass"
+   },
    "updaters": {
     "previous": [],
     "declare_ai": [
@@ -14882,7 +15217,7 @@
     "description": "Sega System 32 core for the Analogue Pocket, ported from Arcade-SegaSystem32_MiSTer",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-11-29T04:45:13Z",
+    "pushed_at": "2026-12-06T14:51:58Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -14921,6 +15256,44 @@
     "stars": 8,
     "archived": false,
     "pushed_at": "2026-09-12T15:05:47Z",
+    "open_issues": 0,
+    "license": "Apache-2.0"
+   }
+  },
+  {
+   "identifier": "negenii.Prehistorik2",
+   "repository": {
+    "platform": "github",
+    "owner": "Negenii",
+    "name": "prehistorik2-pocket"
+   },
+   "download_url": "https://github.com/Negenii/prehistorik2-pocket/releases/download/v1.0.0/prehistorik2-v1.0.0.zip",
+   "platform_id": "prehistorik2",
+   "version": "1.0.0",
+   "release_date": "2026-12-06",
+   "platform": {
+    "category": "Computer",
+    "name": "Prehistorik 2",
+    "manufacturer": "negenii",
+    "year": 2026
+   },
+   "assets": [
+    {
+     "platform": "prehistorik2",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Prehistorik 2 on the Analogue Pocket through the openfpgaOS runtime. Ships the core, not the game data.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-06T15:13:49Z",
     "open_issues": 0,
     "license": "Apache-2.0"
    }
@@ -18527,10 +18900,10 @@
     "owner": "uniplexed",
     "name": "neomillie"
    },
-   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.6.0/uniplexed.NeoMillie_0.6.0.zip",
+   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.6.1/uniplexed.NeoMillie_0.6.1.zip",
    "platform_id": "ng",
-   "version": "0.6.0",
-   "release_date": "2026-11-15",
+   "version": "0.6.1",
+   "release_date": "2026-12-06",
    "platform": {
     "category": "Console",
     "name": "Neo Geo",
@@ -18620,7 +18993,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-11-22T15:54:30Z",
+    "pushed_at": "2026-12-06T15:23:18Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -18632,10 +19005,10 @@
     "owner": "uniplexed",
     "name": "neomillie"
    },
-   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.6.0/uniplexed.NeoMillieCD_0.6.0.zip",
+   "download_url": "https://github.com/uniplexed/neomillie/releases/download/v0.6.1/uniplexed.NeoMillieCD_0.6.1.zip",
    "platform_id": "ngcd",
-   "version": "0.6.0",
-   "release_date": "2026-11-15",
+   "version": "0.6.1",
+   "release_date": "2026-12-06",
    "platform": {
     "category": "Console",
     "name": "Neo Geo CD",
@@ -18676,7 +19049,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-11-22T15:54:30Z",
+    "pushed_at": "2026-12-06T15:23:18Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -18688,10 +19061,10 @@
     "owner": "zenibako",
     "name": "butterscotch-pocket"
    },
-   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.15/butterscotch-pocket.zip",
+   "download_url": "https://github.com/zenibako/butterscotch-pocket/releases/download/v0.7.16/butterscotch-pocket.zip",
    "platform_id": "butterscotch",
-   "version": "0.7.15",
-   "release_date": "2026-12-02",
+   "version": "0.7.16",
+   "release_date": "2026-12-04",
    "platform": {
     "category": "Computer",
     "name": "Butterscotch",
