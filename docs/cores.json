@@ -1,6 +1,43 @@
 {
- "fetched_at": "2026-12-06T15:28:48.279Z",
+ "fetched_at": "2026-12-07T18:55:44.278Z",
  "data": [
+  {
+   "identifier": "AR.Alpha96V",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Alpha96V"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Alpha96V/releases/download/v0.2.1/AR.Alpha96V-v0.2.1.zip",
+   "platform_id": "alpha96v",
+   "version": "0.2.1",
+   "release_date": "2026-12-05",
+   "platform": {
+    "category": "Arcade Multi",
+    "name": "Alpha Denshi 68K96V",
+    "manufacturer": "Alpha Denshi",
+    "year": 1989
+   },
+   "assets": [
+    {
+     "platform": "alpha96v",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Alpha Denshi 68K96V arcade core for Analogue Pocket. Supports Gang Wars, Sky Adventure and Super Champion Baseball.",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-12-07T02:47:55Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
   {
    "identifier": "Alius.ChisKit",
    "repository": {
@@ -402,7 +439,7 @@
     "stars": 13,
     "archived": false,
     "pushed_at": "2026-12-04T02:46:40Z",
-    "open_issues": 0,
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -439,8 +476,8 @@
     "description": "Lotus Turbo Challenge 2 (Acorn Archimedes) statically recompiled for the Analogue Pocket on openfpgaOS, with two-Pocket link cable play. Bring your own disks.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-24T09:07:37Z",
-    "open_issues": 2,
+    "pushed_at": "2026-12-07T15:11:46Z",
+    "open_issues": 1,
     "license": "GPL-3.0"
    }
   },
@@ -487,9 +524,9 @@
    "updaters": null,
    "github": {
     "description": "Sega Model 1 arcade core for the Analogue Pocket: Virtua Racing, Virtua Formula, Virtua Fighter, Star Wars Arcade and Wing War.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
-    "pushed_at": "2026-12-06T12:10:03Z",
+    "pushed_at": "2026-12-07T13:55:38Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -589,6 +626,43 @@
    }
   },
   {
+   "identifier": "EmDav.Alpha96V",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Alpha96V"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Alpha96V/releases/download/v0.2.2/AR.Alpha96V-v0.2.2.zip",
+   "platform_id": "alpha96v",
+   "version": "0.2.2",
+   "release_date": "2026-12-06",
+   "platform": {
+    "category": "Arcade Multi",
+    "name": "Alpha Denshi 68K96V",
+    "manufacturer": "Alpha Denshi",
+    "year": 1989
+   },
+   "assets": [
+    {
+     "platform": "alpha96v",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Alpha Denshi 68K96V arcade core for Analogue Pocket. Supports Gang Wars, Sky Adventure and Super Champion Baseball.",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-12-07T02:47:55Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
    "identifier": "EmDav.MK2",
    "repository": {
     "platform": "github",
@@ -625,7 +699,7 @@
    "updaters": null,
    "github": {
     "description": "Mortal Kombat II (Midway T-Unit) core for Analogue Pocket. Derived from Gm0rk's Wolf Unit MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-12-05T21:28:58Z",
     "open_issues": 0,
@@ -670,9 +744,53 @@
    "updaters": null,
    "github": {
     "description": "NBA Hangtime and NBA Maximum Hangtime (Midway Wolf Unit) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-12-05T23:55:24Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "EmDav.NamcoS2",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-NamcoS2"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-NamcoS2/releases/download/v0.1.1/EmDav.NamcoS2-v0.1.1.zip",
+   "platform_id": "namcos2",
+   "version": "0.1.1",
+   "release_date": "2026-12-06",
+   "platform": {
+    "category": "Arcade Multi",
+    "name": "Namco System 2",
+    "manufacturer": "Namco",
+    "year": 1988
+   },
+   "assets": [
+    {
+     "platform": "namcos2",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "namcos2",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Namco System 2 arcade core for Analogue Pocket with 19 game entries.",
+    "stars": 1,
+    "archived": false,
+    "pushed_at": "2026-12-07T02:47:19Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -715,7 +833,7 @@
    "updaters": null,
    "github": {
     "description": "Rampage World Tour (Midway Wolf Unit, 1997) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-12-05T23:33:27Z",
     "open_issues": 0,
@@ -760,7 +878,7 @@
    "updaters": null,
    "github": {
     "description": "WWF WrestleMania (Midway Wolf Unit, 1995) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-12-05T23:33:25Z",
     "open_issues": 0,
@@ -804,7 +922,7 @@
    "updaters": null,
    "github": {
     "description": "Mortal Kombat 3 / Ultimate Mortal Kombat 3 (Midway Wolf Unit) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "pushed_at": "2026-12-05T21:27:58Z",
     "open_issues": 0,
@@ -985,7 +1103,7 @@
    },
    "github": {
     "description": "A Nintendo DS core for the Analogue Pocket",
-    "stars": 16,
+    "stars": 17,
     "archived": false,
     "pushed_at": "2026-12-01T13:44:47Z",
     "open_issues": 6,
@@ -1647,7 +1765,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-06T08:07:14Z",
+    "pushed_at": "2026-12-07T17:23:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1659,10 +1777,10 @@
     "owner": "M4chanic",
     "name": "pocketvgm"
    },
-   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.42/pocketvgm-v0.2.42.zip",
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.43/pocketvgm-v0.2.43.zip",
    "platform_id": "pocketvgm",
-   "version": "0.2.42",
-   "release_date": "2026-12-06",
+   "version": "0.2.43",
+   "release_date": "2026-12-07",
    "platform": {
     "category": "Music",
     "name": "PocketVGM",
@@ -1685,7 +1803,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-06T08:07:14Z",
+    "pushed_at": "2026-12-07T17:23:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1697,10 +1815,10 @@
     "owner": "M4chanic",
     "name": "pocketvgm"
    },
-   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.42/pocketvgm-v0.2.42.zip",
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.43/pocketvgm-v0.2.43.zip",
    "platform_id": "pocketvgm",
-   "version": "0.2.42",
-   "release_date": "2026-12-06",
+   "version": "0.2.43",
+   "release_date": "2026-12-07",
    "platform": {
     "category": "Music",
     "name": "PocketVGM",
@@ -1723,7 +1841,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-06T08:07:14Z",
+    "pushed_at": "2026-12-07T17:23:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2302,7 +2420,7 @@
     "description": "Atari 2600 core for openFPGA on Analogue Pocket",
     "stars": 5,
     "archived": false,
-    "pushed_at": "2026-12-06T06:46:19Z",
+    "pushed_at": "2026-12-07T09:00:01Z",
     "open_issues": 0,
     "license": null
    }
@@ -2341,7 +2459,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-12-03T15:24:20Z",
+    "pushed_at": "2026-12-07T06:34:59Z",
     "open_issues": 1,
     "license": null
    }
@@ -2444,7 +2562,7 @@
     "description": "An Analogue Pocket core that plays Namco's Rally-X & New Rally-X.",
     "stars": 4,
     "archived": false,
-    "pushed_at": "2026-11-28T21:39:18Z",
+    "pushed_at": "2026-12-07T17:51:43Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2474,7 +2592,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-12-03T03:09:03Z",
+    "pushed_at": "2026-12-07T17:03:57Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -4442,7 +4560,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 228,
     "archived": false,
-    "pushed_at": "2026-12-06T00:01:24Z",
+    "pushed_at": "2026-12-07T00:01:37Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -7742,6 +7860,56 @@
    }
   },
   {
+   "identifier": "danimanx.KillerInstinct",
+   "repository": {
+    "platform": "github",
+    "owner": "DanimanX",
+    "name": "LittleInstinct"
+   },
+   "download_url": "https://github.com/DanimanX/LittleInstinct/releases/download/v1.2.2/LittleInstinct_Pocket_v1.2.2.zip",
+   "platform_id": "killerinstinct",
+   "version": "1.2.2",
+   "release_date": "2026-12-06",
+   "platform": {
+    "category": "Arcade",
+    "name": "Killer Instinct",
+    "manufacturer": "Rare / Midway",
+    "year": 1994
+   },
+   "assets": [
+    {
+     "platform": "killerinstinct",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "killerinstinct",
+     "extensions": [
+      "rom"
+     ]
+    },
+    {
+     "platform": "killerinstinct",
+     "extensions": [
+      "img"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Analogue Pocket port of the Killer Instinct arcade core (MiSTer Arcade-KillerInstinct). Scoped, measured feasibility work; not a working core yet.",
+    "stars": 3,
+    "archived": false,
+    "pushed_at": "2026-12-06T20:26:39Z",
+    "open_issues": 1,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "danimanx.SpaceFish",
    "repository": {
     "platform": "github",
@@ -7781,7 +7949,7 @@
     "stars": 4,
     "archived": false,
     "pushed_at": "2026-11-17T12:32:49Z",
-    "open_issues": 6,
+    "open_issues": 5,
     "license": "GPL-3.0"
    }
   },
@@ -8151,7 +8319,7 @@
     "description": "Sega Saturn for Analogue Pocket (openFPGA port of Saturn_MiSTer) - work in progress",
     "stars": 15,
     "archived": false,
-    "pushed_at": "2026-12-05T18:34:26Z",
+    "pushed_at": "2026-12-07T12:58:51Z",
     "open_issues": 1,
     "license": "GPL-3.0"
    }
@@ -14641,6 +14809,56 @@
    }
   },
   {
+   "identifier": "littleinstinct.KillerInstinct",
+   "repository": {
+    "platform": "github",
+    "owner": "DanimanX",
+    "name": "LittleInstinct"
+   },
+   "download_url": "https://github.com/DanimanX/LittleInstinct/releases/download/v1.1.1/LittleInstinct_Pocket_v1.1.1.zip",
+   "platform_id": "killerinstinct",
+   "version": "1.1.1",
+   "release_date": "2026-11-17",
+   "platform": {
+    "category": "Arcade",
+    "name": "Killer Instinct",
+    "manufacturer": "Rare / Midway",
+    "year": 1994
+   },
+   "assets": [
+    {
+     "platform": "killerinstinct",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "killerinstinct",
+     "extensions": [
+      "rom"
+     ]
+    },
+    {
+     "platform": "killerinstinct",
+     "extensions": [
+      "img"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Analogue Pocket port of the Killer Instinct arcade core (MiSTer Arcade-KillerInstinct). Scoped, measured feasibility work; not a working core yet.",
+    "stars": 3,
+    "archived": false,
+    "pushed_at": "2026-12-06T20:26:39Z",
+    "open_issues": 1,
+    "license": "GPL-3.0"
+   }
+  },
+  {
    "identifier": "markus-zzz.MyC64",
    "repository": {
     "platform": "github",
@@ -15217,7 +15435,7 @@
     "description": "Sega System 32 core for the Analogue Pocket, ported from Arcade-SegaSystem32_MiSTer",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-12-06T14:51:58Z",
+    "pushed_at": "2026-12-07T02:43:40Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -15291,11 +15509,11 @@
    "updaters": null,
    "github": {
     "description": "Prehistorik 2 on the Analogue Pocket through the openfpgaOS runtime. Ships the core, not the game data.",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
-    "pushed_at": "2026-12-06T15:13:49Z",
-    "open_issues": 0,
-    "license": "Apache-2.0"
+    "pushed_at": "2026-12-06T15:44:57Z",
+    "open_issues": 1,
+    "license": null
    }
   },
   {
@@ -18508,10 +18726,10 @@
     "owner": "syltendo",
     "name": "openfpga-gradius"
    },
-   "download_url": "https://github.com/syltendo/openfpga-gradius/releases/download/v0.2.0/gradius-pocket-v0.2.0.zip",
+   "download_url": "https://github.com/syltendo/openfpga-gradius/releases/download/v0.2.1/gradius-pocket-v0.2.1.zip",
    "platform_id": "gradius",
-   "version": "0.2.0",
-   "release_date": "2026-11-29",
+   "version": "0.2.1",
+   "release_date": "2026-12-06",
    "platform": {
     "category": "Arcade",
     "name": "Gradius",
@@ -18546,9 +18764,9 @@
    "updaters": null,
    "github": {
     "description": "Gradius Pocket — the original Gradius (Nemesis, Konami GX400, 1985) for the Analogue Pocket. A Pocket build of the jtframe core by Andrea Bogazzi / GX400-Friends (Jotego). Beta. Built with an AI assistant — I'm not a developer, I just wanted to play Gradius on my Pocket.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-01T05:31:34Z",
+    "pushed_at": "2026-12-07T03:02:14Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -18560,10 +18778,10 @@
     "owner": "syltendo",
     "name": "openfpga-quarth"
    },
-   "download_url": "https://github.com/syltendo/openfpga-quarth/releases/download/v0.1.1/quarth-pocket-v0.1.1.zip",
+   "download_url": "https://github.com/syltendo/openfpga-quarth/releases/download/v0.1.2/quarth-pocket-v0.1.2.zip",
    "platform_id": "quarth",
-   "version": "0.1.1",
-   "release_date": "2026-11-30",
+   "version": "0.1.2",
+   "release_date": "2026-12-06",
    "platform": {
     "category": "Arcade",
     "name": "Quarth",
@@ -18592,7 +18810,7 @@
     "description": "Quarth Pocket — Block Hole / Quarth (Konami GX973, 1989) for the Analogue Pocket. A Pocket port of decoryah's MiSTer core, built on Jotego's jtframe framework. Beta. Assembled with an AI assistant — I'm not a developer.",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-11-30T17:46:07Z",
+    "pushed_at": "2026-12-07T03:02:14Z",
     "open_issues": 0,
     "license": null
    }
@@ -18807,7 +19025,7 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 61,
+    "stars": 62,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
     "open_issues": 10,
@@ -18849,7 +19067,7 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 61,
+    "stars": 62,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
     "open_issues": 10,
@@ -18891,6 +19109,53 @@
     "pushed_at": "2026-09-06T20:38:34Z",
     "open_issues": 6,
     "license": "MIT"
+   }
+  },
+  {
+   "identifier": "uniplexed.MillieX68000",
+   "repository": {
+    "platform": "github",
+    "owner": "uniplexed",
+    "name": "milliex68000"
+   },
+   "download_url": "https://github.com/uniplexed/milliex68000/releases/download/v0.5.0/uniplexed.MillieX68000_0.5.0.zip",
+   "platform_id": "x68000",
+   "version": "0.5.0",
+   "release_date": "2026-12-06",
+   "platform": {
+    "category": "Computer",
+    "name": "X68000",
+    "manufacturer": "Sharp",
+    "year": 1987
+   },
+   "assets": [
+    {
+     "platform": "x68000",
+     "filename": "boot.rom",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": {
+    "custom": [
+     "https://www.paypal.com/donate/?hosted_button_id=A72RAVHX98628"
+    ]
+   },
+   "updaters": {
+    "previous": [],
+    "declare_ai": [
+     "Claude Code"
+    ]
+   },
+   "github": {
+    "description": "MillieX68000: Sharp X68000 computer core for the Analogue Pocket, from the MiSTer X68000 RTL. Floppy and hard disk images, mouse, keyboard and turbo CPU",
+    "stars": 2,
+    "archived": false,
+    "pushed_at": "2026-12-06T22:54:53Z",
+    "open_issues": 0,
+    "license": "GPL-3.0"
    }
   },
   {
@@ -18993,7 +19258,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-12-06T15:23:18Z",
+    "pushed_at": "2026-12-06T22:45:18Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -19049,7 +19314,7 @@
     "description": "NeoMillie: Neo Geo cartridge and CD cores for the Analogue Pocket, from the MiSTer Neo Geo RTL",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-12-06T15:23:18Z",
+    "pushed_at": "2026-12-06T22:45:18Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
