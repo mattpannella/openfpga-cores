@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T16:48:32.367Z",
+ "fetched_at": "2026-12-08T17:58:48.350Z",
  "data": [
   {
    "identifier": "AR.Alpha96V",
@@ -4476,7 +4476,7 @@
    "updaters": null,
    "github": {
     "description": "Super Gameboy core for openFPGA on Analogue Pocket",
-    "stars": 80,
+    "stars": 81,
     "archived": false,
     "pushed_at": "2022-11-08T08:55:53Z",
     "open_issues": 12,
