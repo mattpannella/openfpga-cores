@@ -2,9 +2,9 @@
 import { scoreAll } from '../docs/lib/score.js';
 
 export const CORES_URL = 'https://mattpannella.github.io/openfpga-cores/cores.json';
+const INVENTORY_URL = 'https://openfpga-library.github.io/analogue-pocket/api/v2/cores.json';   // same identifiers, if ours is down
 export const ALLOWED_ORIGINS = ['https://mattpannella.github.io', 'https://openfpga-library.github.io'];
 export const HOURLY_LIMIT = 45;
-const CORE_ID = /^[A-Za-z0-9._ -]{1,80}$/;   // fallback while cores.json is unreachable
 const READ_CACHE = 30, QUESTIONS_CACHE = 300;
 const CORES_TTL = 600000, CORES_RETRY = 30000;
 
@@ -30,9 +30,11 @@ export function voterAddress(address) {
   return groups.slice(0, 4).map((g) => g.replace(/^0+(?=.)/, '')).join(':') + '::/64';
 }
 
+// null without a SALT: an unsalted hash of an address is reversible.
 async function voterOf(request, env) {
+  if (!env.SALT) return null;
   const address = voterAddress(request.headers.get('CF-Connecting-IP') || '');
-  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${env.SALT || ''}|${address}`));
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${env.SALT}|${address}`));
   return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
@@ -40,13 +42,15 @@ let cores = { at: 0, byId: null };
 async function knownCores(fetchImpl, now, wanted = '') {
   const unknown = cores.byId && wanted && !cores.byId.has(wanted);
   if (now - cores.at < (unknown ? CORES_RETRY : cores.byId ? CORES_TTL : CORES_RETRY)) return cores.byId;
-  try {
-    const response = await fetchImpl(CORES_URL, { headers: { 'User-Agent': 'openfpga-cores-votes' } });
-    if (response.ok) {
+  for (const source of [CORES_URL, INVENTORY_URL]) {
+    try {
+      const response = await fetchImpl(source, { headers: { 'User-Agent': 'openfpga-cores-votes' } });
+      if (!response.ok) continue;
       const { data } = await response.json();
       cores.byId = new Map(data.map((c) => [c.identifier, String(c.version || '')]));
-    }
-  } catch (e) { /* keep the last list */ }
+      break;
+    } catch (e) { /* try the next source, else keep the last list */ }
+  }
   cores.at = now;
   return cores.byId;
 }
@@ -99,6 +103,7 @@ async function mine(env, voter) {
 async function vote(request, env, voter, fetchImpl, now) {
   let body;
   try { body = await request.json(); } catch (e) { return 'bad request'; }
+  if (!body || typeof body !== 'object') return 'bad request';
   const coreId = String(body.core_id || ''), question = String(body.question || ''), choice = String(body.choice ?? '');
   if (!coreId || !question) return 'core_id and question are required';
 
@@ -112,13 +117,17 @@ async function vote(request, env, voter, fetchImpl, now) {
   }
 
   const known = await knownCores(fetchImpl, now, coreId);
-  if (known ? !known.has(coreId) : !CORE_ID.test(coreId)) return 'unknown core';
-  const version = known?.get(coreId) || '';
+  if (!known) return { error: 'The core list is unavailable; try again shortly.', status: 503 };
+  if (!known.has(coreId)) return 'unknown core';
+  const version = known.get(coreId);
 
   const seconds = Math.floor(now / 1000), hourAgo = seconds - 3600;
-  const recent = await env.DB.prepare('SELECT COUNT(*) AS n FROM vote_events WHERE voter = ? AND created_at > ?')
-    .bind(voter, hourAgo).first();
-  if (recent && recent.n >= HOURLY_LIMIT) return { error: 'Too many votes in an hour; try again later.', status: 429 };
+  // Count and record in one statement, so parallel requests can't all pass the same count.
+  const event = await env.DB.prepare(
+    `INSERT INTO vote_events (voter, created_at)
+     SELECT ?, ? WHERE (SELECT COUNT(*) FROM vote_events WHERE voter = ? AND created_at > ?) < ?`)
+    .bind(voter, seconds, voter, hourAgo, HOURLY_LIMIT).run();
+  if (!event.meta.changes) return { error: 'Too many votes in an hour; try again later.', status: 429 };
 
   const write = c
     ? env.DB.prepare(
@@ -130,8 +139,7 @@ async function vote(request, env, voter, fetchImpl, now) {
     : env.DB.prepare('DELETE FROM votes WHERE voter = ? AND core_id = ? AND question_id = ?').bind(voter, coreId, q.id);
   await env.DB.batch([
     write,
-    env.DB.prepare('INSERT INTO vote_events (voter, created_at) VALUES (?, ?)').bind(voter, seconds),
-    env.DB.prepare('DELETE FROM vote_events WHERE voter = ? AND created_at <= ?').bind(voter, hourAgo),
+    env.DB.prepare('DELETE FROM vote_events WHERE created_at <= ?').bind(hourAgo),   // everyone's, so one-time voters don't linger
   ]);
   return null;
 }
@@ -165,13 +173,17 @@ export default {
       if (path === '/mine') {
         const cors = corsFor(request, env, true);
         if (!cors) return fail('origin not allowed', 403, read);
-        return json({ data: await mine(env, await voterOf(request, env)) }, 200, { ...cors, 'Cache-Control': 'no-store' });
+        const voter = await voterOf(request, env);
+        if (!voter) return fail('voting is not configured', 503, cors);
+        return json({ data: await mine(env, voter) }, 200, { ...cors, 'Cache-Control': 'no-store' });
       }
     }
     if (request.method === 'POST' && path === '/vote') {
       const cors = corsFor(request, env, true);
       if (!cors) return fail('origin not allowed', 403, read);
-      const problem = await vote(request, env, await voterOf(request, env), fetchImpl, now);
+      const voter = await voterOf(request, env);
+      if (!voter) return fail('voting is not configured', 503, cors);
+      const problem = await vote(request, env, voter, fetchImpl, now);
       if (problem) return typeof problem === 'string' ? fail(problem, 400, cors) : fail(problem.error, problem.status, cors);
       const cache = globalThis.caches?.default;
       if (cache) for (const p of ['/votes', '/scores']) await cache.delete(cacheKey(new URL(p, url)));

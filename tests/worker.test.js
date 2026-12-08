@@ -166,6 +166,60 @@ test('an IPv6 /64 is one voter; IPv4 addresses stay whole', async () => {
   assert.deepEqual((await data(await call(e, '/votes')))['agg23.SNES'], { n: 2, tally: { rating: { 1: 1, 4: 1 } } });
 });
 
+test('a null or non-object body is a 400, not a crash', async () => {
+  for (const raw of ['null', '5', '"x"']) {
+    const r = await worker.fetch(new Request(BASE + '/vote', { method: 'POST', headers: { Origin: ORIGIN, 'CF-Connecting-IP': '1.1.1.1' }, body: raw }), env, ctx, deps);
+    assert.equal(r.status, 400, raw);
+  }
+});
+
+test('without a SALT, voting fails closed', async () => {
+  const { env: e } = fresh();
+  delete e.SALT;
+  assert.equal((await post(e, { core_id: 'agg23.SNES', question: 'rating', choice: '5' })).status, 503);
+  assert.equal((await call(e, '/mine')).status, 503);
+  assert.equal(e.DB.prepare('SELECT COUNT(*) AS n FROM votes').first().n, 0);
+});
+
+test('parallel votes cannot get past the hourly limit', async () => {
+  const { env: e } = fresh();
+  // Real D1 answers over the network; yield on every query so parallel requests interleave.
+  const tick = () => new Promise((r) => setTimeout(r, 1));
+  const db = e.DB, slow = (st) => ({
+    bind: (...a) => slow(st.bind(...a)),
+    first: async () => (await tick(), st.first()), all: async () => (await tick(), st.all()), run: async () => (await tick(), st.run()),
+  });
+  e.DB = { prepare: (sql) => slow(db.prepare(sql)), batch: async (list) => { await tick(); return Promise.all(list.map((st) => st.all())); } };
+  const results = await Promise.all(Array.from({ length: HOURLY_LIMIT + 15 }, (_, i) =>
+    post(e, { core_id: 'agg23.SNES', question: 'rating', choice: String((i % 5) + 1) }, { ip: '6.6.6.6' })));
+  assert.equal(results.filter((r) => r.status === 200).length, HOURLY_LIMIT);
+  assert.equal(results.filter((r) => r.status === 429).length, 15);
+});
+
+test("old vote_events are cleared for every voter, not just the one voting", async () => {
+  const { env: e, db } = fresh();
+  db.exec(`INSERT INTO vote_events (voter, created_at) VALUES ('gone', ${Math.floor(clock / 1000) - 7200})`);
+  await post(e, { core_id: 'agg23.SNES', question: 'rating', choice: '5' }, { ip: '4.4.4.4' });
+  assert.equal(db.prepare("SELECT COUNT(*) AS n FROM vote_events WHERE voter = 'gone'").get().n, 0);
+});
+
+test('core list: falls back to the inventory, refuses votes when neither loads', async () => {
+  // A fresh module copy, so the core list cache starts empty.
+  const { default: fresh_worker } = await import('../worker/vote.js?core-list');
+  const { env: e } = fresh();
+  const send = (fetchImpl, ip) => fresh_worker.fetch(new Request(BASE + '/vote', {
+    method: 'POST', headers: { Origin: ORIGIN, 'CF-Connecting-IP': ip, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ core_id: 'agg23.SNES', question: 'rating', choice: '5' }),
+  }), e, ctx, { fetchImpl, now: () => clock });
+  const down = async () => new Response('', { status: 404 });
+  assert.equal((await send(down, '1.0.0.1')).status, 503);
+  const seen = [];
+  const inventoryOnly = async (url) => { seen.push(url); return url.includes('openfpga-library') ? new Response(JSON.stringify(coresJson)) : new Response('', { status: 404 }); };
+  clock += 31000;   // past the retry window
+  assert.equal((await send(inventoryOnly, '1.0.0.2')).status, 200);
+  assert.equal(seen.length, 2);
+});
+
 test('unknown paths and preflight', async () => {
   assert.equal((await call(env, '/nope')).status, 404);
   const preflight = await call(env, '/vote', { method: 'OPTIONS' });

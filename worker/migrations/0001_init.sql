@@ -17,7 +17,7 @@ CREATE TABLE question_choices (
   question_id INTEGER NOT NULL REFERENCES questions(id),
   key         TEXT    NOT NULL,
   label       TEXT    NOT NULL,
-  score       REAL,                               -- 0..1; NULL = unscored
+  score       REAL,                               -- on the question's own scale (rating: 1..5); NULL = unscored
   sort_order  INTEGER NOT NULL DEFAULT 0,
   is_active   INTEGER NOT NULL DEFAULT 1,
   created_at  INTEGER NOT NULL,

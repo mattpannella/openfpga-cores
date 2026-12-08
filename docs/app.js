@@ -9,6 +9,8 @@ const INVENTORY = 'https://openfpga-library.github.io/analogue-pocket';
 
 const $ = (id) => document.getElementById(id);
 const escape = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Links from the core data: http(s) only, so a javascript: URL can't run here.
+const isWeb = (u) => /^https?:\/\//i.test(String(u || ''));
 const dateText = (iso) => (iso ? new Date(iso).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }) : '');
 
 const state = { cores: [], questions: [], votes: {}, scores: {}, mine: {}, messages: new Map(), voting: Boolean(VOTES) };
@@ -123,8 +125,9 @@ function sponsorMenu(core) {
   if (s.ko_fi) items.push(['Ko-fi', s.ko_fi]);
   if (s.patreon) items.push(['Patreon', s.patreon]);
   for (const u of s.custom || []) items.push(['Sponsor', u]);
-  if (!items.length) return '';
-  return `<div class="btn-group"><button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Sponsor"><i class="bi bi-heart-fill"></i></button><ul class="dropdown-menu">${items.map(([label, url]) => `<li><a class="dropdown-item" href="${escape(url)}" target="_blank" rel="noopener">${escape(label)}</a></li>`).join('')}</ul></div>`;
+  const links = items.filter(([, url]) => isWeb(url));
+  if (!links.length) return '';
+  return `<div class="btn-group"><button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Sponsor"><i class="bi bi-heart-fill"></i></button><ul class="dropdown-menu">${links.map(([label, url]) => `<li><a class="dropdown-item" href="${escape(url)}" target="_blank" rel="noopener">${escape(label)}</a></li>`).join('')}</ul></div>`;
 }
 
 function card(core) {
@@ -152,7 +155,7 @@ function card(core) {
       <div class="btn-group">
         <a href="${escape(repoUrl)}" class="btn btn-sm btn-outline-secondary" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
         ${sponsorMenu(core)}
-        ${core.download_url ? `<a href="${escape(core.download_url)}" class="btn btn-sm btn-outline-secondary" aria-label="Download"><i class="bi bi-download"></i></a>` : ''}
+        ${isWeb(core.download_url) ? `<a href="${escape(core.download_url)}" class="btn btn-sm btn-outline-secondary" aria-label="Download"><i class="bi bi-download"></i></a>` : ''}
       </div>
       <span class="small text-body-secondary">${escape(core.version || '')}${core.release_date ? ` · ${dateText(core.release_date)}` : ''}</span>
     </div></div>
