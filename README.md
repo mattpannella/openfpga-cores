@@ -1,6 +1,6 @@
 # openFPGA Core Ratings
 
-Community ratings for Analogue Pocket openFPGA cores: which are maintained, which players recommend, and which look AI-generated. Every core comes from the [openFPGA Library inventory](https://openfpga-library.github.io/analogue-pocket/); the votes come from players, no account needed.
+Community 1–5 star ratings for Analogue Pocket openFPGA cores. Every core comes from the [openFPGA Library inventory](https://openfpga-library.github.io/analogue-pocket/); the votes come from players, no account needed.
 
 - **Page:** `docs/`, static, published by GitHub Pages.
 - **Vote service:** `worker/`, a Cloudflare Worker over a D1 (SQLite) database on the free plan.
@@ -8,19 +8,15 @@ Community ratings for Analogue Pocket openFPGA cores: which are maintained, whic
 
 ## How votes work
 
-A voter is the salted SHA-256 of their network address; the address itself is never stored. Each voter has one answer per core and question, re-voting replaces it, and voting the same answer again withdraws it. A voter gets 45 writes an hour.
+A voter is the salted SHA-256 of their network address, or of its /64 prefix for IPv6 (one connection usually owns the whole block); the address itself is never stored. Each voter has one answer per core and question, re-voting replaces it, and voting the same answer again withdraws it. A voter gets 45 writes an hour.
 
 Questions and their choices live in the database (`worker/migrations/`) and drive the page, validation and scoring. To change them, write a migration. Never delete a question or choice with votes: set `is_active = 0` to retire it.
 
 ### Score
 
-Each scored choice carries a value from 0 to 1 and each question a weight. A core's raw score is the weighted mean of its questions' means, scaled to 0–100, then pulled toward a prior of 60 by five pseudo-voters, so a handful of votes can't swing it:
+Players answer one question, `rating`, with a choice from `1` to `5`. A core's score is the average rating, rounded to one decimal, and `null` until it has a rating. `n` is the number of ratings. `docs/lib/score.js` is the single implementation, used by the page and the worker.
 
-```
-score = round((n · raw + 5 · 60) / (n + 5))      n = distinct voters; null below 3 voters
-```
-
-`docs/lib/score.js` is the single implementation, used by the page and the worker.
+The earlier questions (`maintenance`, `recommend`, `ai_generated`) are retired by `0003_star_rating.sql`; their votes stay in the database but are not counted.
 
 ## API
 
@@ -30,9 +26,9 @@ Read endpoints are open to any origin and cached at the edge for 30 seconds.
 |---|---|
 | `GET /questions` | `{ data: [{ key, label, prompt, weight, choices: [{ key, label, score }] }] }` |
 | `GET /votes` | `{ data: { "<core_id>": { n, tally: { "<question>": { "<choice>": count } } } } }` |
-| `GET /scores` | `{ data: { "<core_id>": { n, score, questions: { "<question>": { "<choice>": count, total } } } } }` |
+| `GET /scores` | `{ data: { "<core_id>": { n, score, questions: { rating: { "1": count, …, "5": count, total } } } } }`; `score` is 1–5 |
 | `GET /mine` | this address's answers, `{ data: { "<core_id>|<question>": "<choice>" } }` (page origins only) |
-| `POST /vote` | `{ core_id, question, choice }`; `choice: ""` withdraws (page origins only) |
+| `POST /vote` | `{ core_id, question: "rating", choice: "1"…"5" }`; `choice: ""` withdraws (page origins only) |
 
 `core_id` is the inventory's `identifier` (for example `agg23.SNES`), case-sensitive. The core list with GitHub facts is at `https://mattpannella.github.io/openfpga-cores/cores.json`.
 

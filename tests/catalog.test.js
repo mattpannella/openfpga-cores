@@ -19,9 +19,9 @@ const CORES = [
   core('new.Thing', { release_date: '2026-10-20' }),
 ];
 const SCORES = {
-  'agg23.SNES': scoreCore(QUESTIONS, { maintenance: { active: 3 }, recommend: { yes: 3 } }, 3),
-  'jotego.jt1942': scoreCore(QUESTIONS, { recommend: { yes: 1 } }, 1),
-  'old.Thing': scoreCore(QUESTIONS, { maintenance: { abandoned: 3 }, ai_generated: { yes: 3 } }, 3),
+  'agg23.SNES': scoreCore(QUESTIONS, { rating: { 5: 3 } }, 3),
+  'jotego.jt1942': scoreCore(QUESTIONS, { rating: { 4: 1 } }, 1),
+  'old.Thing': scoreCore(QUESTIONS, { rating: { 1: 2 } }, 2),
 };
 
 test('activity: days since release, archived, stale', () => {
@@ -46,17 +46,25 @@ test('filters by words, category, platform, author and flags', () => {
   assert.deepEqual(ids({ author: 'new' }), ['new.Thing']);
   assert.deepEqual(ids({ voted: true }), ['agg23.SNES', 'jotego.jt1942', 'old.Thing']);
   assert.deepEqual(ids({ archived: true }), ['old.Thing']);
-  assert.deepEqual(ids({ abandoned: true }), ['old.Thing']);
-  assert.deepEqual(ids({ ai: true }), ['old.Thing']);
   assert.deepEqual(ids({}), CORES.map((c) => c.identifier));
 });
 
 test('sorts with missing values last in either direction', () => {
   const ids = (key, dir) => sortCores(CORES, SCORES, key, dir).map((c) => c.identifier);
-  assert.deepEqual(ids('score', 'desc'), ['agg23.SNES', 'old.Thing', 'jotego.jt1942', 'new.Thing']);
-  assert.deepEqual(ids('score', 'asc'), ['old.Thing', 'agg23.SNES', 'jotego.jt1942', 'new.Thing']);
+  assert.deepEqual(ids('score', 'desc'), ['agg23.SNES', 'jotego.jt1942', 'old.Thing', 'new.Thing']);
+  assert.deepEqual(ids('score', 'asc'), ['old.Thing', 'jotego.jt1942', 'agg23.SNES', 'new.Thing']);
   assert.deepEqual(ids('votes', 'desc'), ['agg23.SNES', 'old.Thing', 'jotego.jt1942', 'new.Thing']);
   assert.deepEqual(ids('release', 'desc'), ['new.Thing', 'agg23.SNES', 'jotego.jt1942', 'old.Thing']);
   assert.deepEqual(ids('release', 'asc'), ['jotego.jt1942', 'agg23.SNES', 'new.Thing', 'old.Thing']);
   assert.deepEqual(ids('author', 'asc'), ['agg23.SNES', 'jotego.jt1942', 'new.Thing', 'old.Thing']);
+  assert.deepEqual(ids('name', 'desc'), ['old.Thing', 'new.Thing', 'jotego.jt1942', 'agg23.SNES']);
+});
+
+test('platform sort ranks by rating within each platform, unrated last', () => {
+  const scores = { ...SCORES, 'agg23.SNES': scoreCore(QUESTIONS, { rating: { 2: 1 } }, 1), 'new.Thing': scoreCore(QUESTIONS, { rating: { 4: 1 } }, 1) };
+  const ids = (dir) => sortCores(CORES, scores, 'platform', dir).map((c) => c.identifier);
+  assert.deepEqual(ids('asc'), ['jotego.jt1942', 'old.Thing', 'new.Thing', 'agg23.SNES']);
+  assert.deepEqual(ids('desc'), ['new.Thing', 'agg23.SNES', 'old.Thing', 'jotego.jt1942']);
+  const unrated = sortCores(CORES, { ...SCORES, 'agg23.SNES': undefined }, 'platform', 'asc').map((c) => c.identifier);
+  assert.deepEqual(unrated.slice(2), ['agg23.SNES', 'new.Thing']);   // both unrated: by core id
 });

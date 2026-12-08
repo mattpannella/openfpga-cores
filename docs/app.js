@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import { scoreCore, majority, MIN_VOTERS } from './lib/score.js';
+import { scoreCore } from './lib/score.js';
 import { activity, facets, filterCores, sortCores, author, platformName, category, CATEGORIES } from './lib/catalog.js';
 
 // ?votes=local targets `wrangler dev`; ?votes=<url> any other instance.
@@ -85,37 +85,32 @@ function filters() {
     categories: [...document.querySelectorAll('input[name=category]:checked')].map((i) => i.value),
     platform: $('platform').value, author: $('author').value,
     voted: $('flag-voted').checked, archived: $('flag-archived').checked,
-    ai: $('flag-ai').checked, abandoned: $('flag-abandoned').checked,
   };
 }
 
 function scoreBadge(coreId) {
   const s = state.scores[coreId];
   if (!state.voting) return '';
-  if (!s || !s.n) return '<span class="badge text-bg-light score-badge" title="No votes yet">—</span>';
-  if (s.score == null) return `<span class="badge text-bg-secondary score-badge" title="Needs ${MIN_VOTERS} voters for a score">${s.n} vote${s.n === 1 ? '' : 's'}</span>`;
-  const tone = s.score >= 75 ? 'success' : s.score >= 50 ? 'warning' : 'danger';
-  return `<span class="badge text-bg-${tone} score-badge" title="${s.n} voters">${s.score}</span>`;
+  if (s?.score == null) return '<span class="badge text-bg-light score-badge" title="No ratings yet">—</span>';
+  return `<span class="badge text-bg-warning score-badge" title="Average of ${s.n} rating${s.n === 1 ? '' : 's'}"><i class="bi bi-star-fill"></i> ${s.score.toFixed(1)} <span class="fw-normal">(${s.n})</span></span>`;
 }
 
 function flagBadges(core) {
-  const s = state.scores[core.identifier], a = activity(core), out = [];
+  const a = activity(core), out = [];
   if (a.archived) out.push('<span class="badge text-bg-dark">Archived</span>');
   else if (a.stale) out.push('<span class="badge text-bg-secondary" title="No release in over two years">Stale</span>');
-  if (majority(s, 'maintenance', 'abandoned')) out.push('<span class="badge text-bg-danger">Abandoned</span>');
-  if (majority(s, 'ai_generated', 'yes')) out.push('<span class="badge text-bg-warning">AI-flagged</span>');
   if (core.requires_license) out.push('<span class="badge text-bg-light" title="License required"><i class="bi bi-lock-fill"></i></span>');
   return out.join(' ');
 }
 
 function voteBlock(core) {
   if (!state.voting) return '';
-  const s = state.scores[core.identifier];
+  // Every choice is a star; stars up to the voter's choice are lit.
   const rows = state.questions.map((q) => {
     const chosen = state.mine[`${core.identifier}|${q.key}`];
-    const counts = s?.questions?.[q.key] || {};
-    const buttons = q.choices.map((c) => `<button type="button" class="btn btn-outline-secondary vote" data-core="${escape(core.identifier)}" data-question="${escape(q.key)}" data-choice="${escape(c.key)}" aria-pressed="${chosen === c.key}" ${chosen === c.key ? 'data-active' : ''}>${escape(c.label)}<span class="count">${counts[c.key] || 0}</span></button>`).join('');
-    return `<div class="vote-row mb-2"><div class="small text-body-secondary" title="${escape(q.prompt)}">${escape(q.label)}</div><div class="btn-group btn-group-sm flex-wrap" role="group" aria-label="${escape(q.prompt)}">${buttons}</div></div>`;
+    const upTo = q.choices.findIndex((c) => c.key === chosen);
+    const stars = q.choices.map((c, i) => `<button type="button" class="btn star vote${i <= upTo ? ' on' : ''}" data-core="${escape(core.identifier)}" data-question="${escape(q.key)}" data-choice="${escape(c.key)}" aria-pressed="${chosen === c.key}" aria-label="${escape(c.label)}" title="${escape(c.label)}"><i class="bi bi-star-fill"></i></button>`).join('');
+    return `<div class="vote-row mb-2 d-flex align-items-center gap-2"><span class="small text-body-secondary" title="${escape(q.prompt)}">${escape(q.label)}</span><div class="stars d-inline-flex" role="group" aria-label="${escape(q.prompt)}">${stars}</div></div>`;
   }).join('');
   const message = state.messages.get(core.identifier);
   return `<div class="vote-block mt-2">${rows}${message ? `<div class="small text-danger">${escape(message)}</div>` : ''}</div>`;
@@ -171,7 +166,7 @@ function row(core) {
     <td>${escape(platformName(core))}</td>
     <td><a href="https://github.com/${escape(repo.owner)}/${escape(repo.name)}" target="_blank" rel="noopener">${escape(core.identifier)}</a></td>
     <td>${escape(author(core))}</td>
-    <td class="text-end">${s?.score ?? ''}</td>
+    <td class="text-end">${s?.score?.toFixed(1) ?? ''}</td>
     <td class="text-end">${s?.n || ''}</td>
     <td class="text-end">${escape(core.version || '')} ${dateText(core.release_date)}</td>
     <td>${flagBadges(core)}${a.days_since_release != null ? `<span class="small text-body-secondary ms-1">${a.days_since_release}d</span>` : ''}</td>
@@ -187,7 +182,7 @@ function render() {
   if (gallery) $('gallery').innerHTML = shown.map(card).join('');
   else $('list').querySelector('tbody').innerHTML = shown.map(row).join('');
   const voters = Object.values(state.votes).reduce((sum, v) => sum + (v.n || 0), 0);
-  $('summary').textContent = `${shown.length} of ${state.cores.length} cores` + (state.voting && voters ? ` · ${voters} voter${voters === 1 ? '' : 's'} so far` : '');
+  $('summary').textContent = `${shown.length} of ${state.cores.length} cores` + (state.voting && voters ? ` · ${voters} rating${voters === 1 ? '' : 's'} so far` : '');
 }
 
 function rerenderCard(coreId) {
@@ -219,7 +214,7 @@ async function castVote(button) {
   rerenderCard(coreId);
 }
 
-for (const id of ['search', 'platform', 'author', 'sort', 'flag-voted', 'flag-archived', 'flag-ai', 'flag-abandoned']) $(id).addEventListener('input', render);
+for (const id of ['search', 'platform', 'author', 'sort', 'flag-voted', 'flag-archived']) $(id).addEventListener('input', render);
 $('categories').addEventListener('change', render);
 document.querySelectorAll('input[name=view]').forEach((i) => i.addEventListener('change', render));
 $('sort-dir').addEventListener('click', (e) => {

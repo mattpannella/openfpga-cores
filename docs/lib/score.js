@@ -1,10 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Shared by the page and the worker so both show the same number.
 
-export const MIN_VOTERS = 3;
-export const PRIOR = 60;
-export const K = 5;   // pseudo-voters pulling a score toward PRIOR
-
+// Mean of a question's scored answers.
 export function questionMean(question, counts = {}) {
   let sum = 0, total = 0;
   for (const choice of question.choices) {
@@ -16,6 +13,7 @@ export function questionMean(question, counts = {}) {
   return total ? sum / total : null;
 }
 
+// Weighted mean of the scored questions' means; with only the star rating, the average rating.
 export function rawScore(questions, tally = {}) {
   let sum = 0, weights = 0;
   for (const question of questions) {
@@ -25,11 +23,7 @@ export function rawScore(questions, tally = {}) {
     sum += question.weight * mean;
     weights += question.weight;
   }
-  return weights ? (100 * sum) / weights : null;
-}
-
-export function shrink(raw, n) {
-  return Math.round((n * raw + K * PRIOR) / (n + K));
+  return weights ? sum / weights : null;
 }
 
 export function scoreCore(questions, tally = {}, n = 0) {
@@ -44,7 +38,8 @@ export function scoreCore(questions, tally = {}, n = 0) {
     }
     breakdown[question.key] = entry;
   }
-  const score = raw == null || n < MIN_VOTERS ? null : shrink(raw, n);
+  // ponytail: a plain average, so one 5-star rating tops the score sort; add a minimum count or a prior if that gets gamed.
+  const score = raw == null ? null : Math.round(raw * 10) / 10;
   return { n, score, questions: breakdown };
 }
 
@@ -54,11 +49,4 @@ export function scoreAll(questions, votes = {}) {
     out[coreId] = scoreCore(questions, entry.tally, entry.n);
   }
   return out;
-}
-
-export function majority(scored, questionKey, choiceKey) {
-  const entry = scored?.questions?.[questionKey];
-  if (!entry || entry.total < MIN_VOTERS) return false;
-  const top = Math.max(...Object.entries(entry).filter(([k]) => k !== 'total').map(([, v]) => v));
-  return entry[choiceKey] === top && top > 0;
 }

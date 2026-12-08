@@ -1,6 +1,4 @@
 // SPDX-License-Identifier: MIT
-import { majority } from './score.js';
-
 export const STALE_DAYS = 730;
 export const CATEGORIES = ['Arcade', 'Arcade Multi', 'Computer', 'Console', 'Handheld', 'Others'];
 
@@ -40,8 +38,6 @@ export function filterCores(cores, scores = {}, f = {}) {
     if (f.author && author(core) !== f.author) return false;
     if (f.voted && !(s?.n > 0)) return false;
     if (f.archived && !core.github?.archived) return false;
-    if (f.ai && !majority(s, 'ai_generated', 'yes')) return false;
-    if (f.abandoned && !majority(s, 'maintenance', 'abandoned')) return false;
     return true;
   });
 }
@@ -49,7 +45,7 @@ export function filterCores(cores, scores = {}, f = {}) {
 const collate = (a, b) => String(a).localeCompare(String(b), undefined, { sensitivity: 'base' });
 
 // Missing values sort last in either direction.
-export function sortCores(cores, scores = {}, key = 'score', dir = 'desc') {
+export function sortCores(cores, scores = {}, key = 'platform', dir = 'asc') {
   const sign = dir === 'asc' ? 1 : -1;
   const num = (v) => (v == null ? null : Number(v));
   const by = {
@@ -60,12 +56,10 @@ export function sortCores(cores, scores = {}, key = 'score', dir = 'desc') {
     author: (c) => author(c),
     name: (c) => c.identifier,
   }[key] || ((c) => c.identifier);
-  return cores.slice().sort((a, b) => {
-    const x = by(a), y = by(b);
-    if (x == null && y == null) return collate(a.identifier, b.identifier);
-    if (x == null) return 1;
-    if (y == null) return -1;
-    const d = typeof x === 'number' ? x - y : collate(x, y);
-    return d ? sign * d : collate(a.identifier, b.identifier);
-  });
+  const cmp = (x, y, s) => (x == null || y == null ? (x == null) - (y == null) : s * (typeof x === 'number' ? x - y : collate(x, y)));
+  // Within a platform, best rated first whichever way the platforms run.
+  const rating = (c) => num(scores[c.identifier]?.score);
+  return cores.slice().sort((a, b) => cmp(by(a), by(b), sign)
+    || (key === 'platform' ? cmp(rating(a), rating(b), -1) : 0)
+    || collate(a.identifier, b.identifier));
 }

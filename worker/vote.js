@@ -21,8 +21,17 @@ function corsFor(request, env, write) {
   return { ...base, 'Access-Control-Allow-Origin': origin, Vary: 'Origin' };
 }
 
+// One voter per IPv6 /64: a single connection is usually handed the whole block.
+export function voterAddress(address) {
+  if (!address.includes(':') || address.includes('.')) return address;   // IPv4, or IPv4-mapped IPv6
+  const [head, tail] = address.toLowerCase().split('::');
+  const h = head ? head.split(':') : [], t = tail ? tail.split(':') : [];
+  const groups = [...h, ...Array(Math.max(0, 8 - h.length - t.length)).fill('0'), ...t];
+  return groups.slice(0, 4).map((g) => g.replace(/^0+(?=.)/, '')).join(':') + '::/64';
+}
+
 async function voterOf(request, env) {
-  const address = request.headers.get('CF-Connecting-IP') || '';
+  const address = voterAddress(request.headers.get('CF-Connecting-IP') || '');
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${env.SALT || ''}|${address}`));
   return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }

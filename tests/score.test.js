@@ -1,53 +1,34 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { scoreCore, scoreAll, rawScore, majority, MIN_VOTERS } from '../docs/lib/score.js';
+import { scoreCore, scoreAll, rawScore } from '../docs/lib/score.js';
 import { QUESTIONS } from './fixtures.js';
 
-const unanimous = (n) => ({ maintenance: { active: n }, recommend: { yes: n } });
-
-test('no score below MIN_VOTERS', () => {
-  assert.equal(scoreCore(QUESTIONS, unanimous(1), 1).score, null);
-  assert.equal(scoreCore(QUESTIONS, unanimous(2), 2).score, null);
-  assert.equal(MIN_VOTERS, 3);
+test('score is the average rating, one decimal', () => {
+  assert.equal(scoreCore(QUESTIONS, { rating: { 5: 1 } }, 1).score, 5);
+  assert.equal(scoreCore(QUESTIONS, { rating: { 5: 2, 4: 1 } }, 3).score, 4.7);
+  assert.equal(scoreCore(QUESTIONS, { rating: { 1: 1, 2: 1 } }, 2).score, 1.5);
 });
 
-test('shrinks toward the prior with few voters', () => {
-  assert.equal(scoreCore(QUESTIONS, unanimous(3), 3).score, 75);
-  assert.equal(scoreCore(QUESTIONS, unanimous(10), 10).score, 87);
-  assert.equal(scoreCore(QUESTIONS, { maintenance: { abandoned: 3 }, recommend: { no: 3 } }, 3).score, 38);
-});
-
-test('weights renormalise when a scored question has no votes', () => {
-  assert.equal(rawScore(QUESTIONS, { recommend: { yes: 2, no: 2 } }), 50);
-  assert.equal(rawScore(QUESTIONS, { maintenance: { occasional: 4 } }), 50);
-  assert.equal(rawScore(QUESTIONS, { maintenance: { active: 1 }, recommend: { no: 1 } }), 40);
+test('no ratings, no score', () => {
+  assert.equal(scoreCore(QUESTIONS, {}, 0).score, null);
+  assert.equal(rawScore(QUESTIONS, { rating: {} }), null);
 });
 
 test('unscored questions and choices never move the score', () => {
-  assert.equal(rawScore(QUESTIONS, { ai_generated: { yes: 50 } }), null);
-  const s = scoreCore(QUESTIONS, { ...unanimous(3), ai_generated: { yes: 3 } }, 3);
-  assert.equal(s.score, 75);
-  assert.deepEqual(s.questions.ai_generated, { yes: 3, no: 0, total: 3 });
+  const questions = [...QUESTIONS, { key: 'flag', weight: 0, choices: [{ key: 'yes', score: null }] }];
+  const s = scoreCore(questions, { rating: { 3: 2 }, flag: { yes: 9 } }, 2);
+  assert.equal(s.score, 3);
+  assert.deepEqual(s.questions.flag, { yes: 9, total: 9 });
 });
 
-test('breakdown lists every active choice with a count', () => {
-  const s = scoreCore(QUESTIONS, { recommend: { yes: 1 } }, 1);
-  assert.deepEqual(s.questions.maintenance, { active: 0, occasional: 0, abandoned: 0, total: 0 });
-  assert.deepEqual(s.questions.recommend, { yes: 1, no: 0, total: 1 });
-  assert.equal(s.n, 1);
+test('breakdown lists every star with a count', () => {
+  const s = scoreCore(QUESTIONS, { rating: { 4: 2 } }, 2);
+  assert.deepEqual(s.questions.rating, { 1: 0, 2: 0, 3: 0, 4: 2, 5: 0, total: 2 });
+  assert.equal(s.n, 2);
 });
 
 test('scoreAll maps the /votes shape', () => {
-  const out = scoreAll(QUESTIONS, { 'a.B': { n: 3, tally: unanimous(3) }, 'c.D': { n: 0, tally: {} } });
-  assert.equal(out['a.B'].score, 75);
+  const out = scoreAll(QUESTIONS, { 'a.B': { n: 2, tally: { rating: { 5: 1, 4: 1 } } }, 'c.D': { n: 0, tally: {} } });
+  assert.equal(out['a.B'].score, 4.5);
   assert.equal(out['c.D'].score, null);
-});
-
-test('majority needs MIN_VOTERS answers and a plurality', () => {
-  const two = scoreCore(QUESTIONS, { ai_generated: { yes: 2 } }, 2);
-  assert.equal(majority(two, 'ai_generated', 'yes'), false);
-  const split = scoreCore(QUESTIONS, { ai_generated: { yes: 2, no: 3 } }, 5);
-  assert.equal(majority(split, 'ai_generated', 'yes'), false);
-  assert.equal(majority(split, 'ai_generated', 'no'), true);
-  assert.equal(majority(undefined, 'ai_generated', 'yes'), false);
 });
