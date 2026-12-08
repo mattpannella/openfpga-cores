@@ -9,11 +9,11 @@ const INVENTORY = 'https://openfpga-library.github.io/analogue-pocket';
 
 const $ = (id) => document.getElementById(id);
 const escape = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-// Links from the core data: http(s) only, so a javascript: URL can't run here.
+// http(s) only, so core data can't slip in a javascript: link.
 const isWeb = (u) => /^https?:\/\//i.test(String(u || ''));
 const dateText = (iso) => (iso ? new Date(iso).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }) : '');
 
-const state = { cores: [], questions: [], votes: {}, scores: {}, mine: {}, messages: new Map(), voting: Boolean(VOTES) };
+const state = { cores: [], questions: [], votes: {}, scores: {}, mine: {}, messages: new Map(), voting: Boolean(VOTES), popularity: {} };
 
 async function getJson(url, init) {
   const response = await fetch(url, init);
@@ -46,6 +46,7 @@ async function load() {
       return;
     }
   }
+  const popularity = VOTES ? getJson(`${VOTES}/popularity`).then((r) => r.data, () => ({})) : Promise.resolve({});
   if (state.voting) {
     try {
       const [questions, votes] = await Promise.all([
@@ -59,6 +60,7 @@ async function load() {
       warn(`Voting is unavailable right now (${e.message}). Showing the core list only.`);
     }
   }
+  state.popularity = await popularity;
   rescoreAll();
   fillControls();
   render();
@@ -78,7 +80,7 @@ function fillControls() {
     const id = 'cat-' + c.toLowerCase().replace(/\W+/g, '-');
     return `<input id="${id}" type="checkbox" class="btn-check" name="category" value="${escape(c)}" autocomplete="off"><label class="btn btn-outline-secondary" for="${id}">${escape(c)}</label>`;
   }).join('');
-  for (const code of ['questions', 'votes', 'scores']) $(`api-${code}`).textContent = `${VOTES || '(vote service not configured)'}/${code}`;
+  for (const code of ['questions', 'votes', 'scores', 'popularity', 'games']) $(`api-${code}`).textContent = `${VOTES || '(vote service not configured)'}/${code}`;
 }
 
 function filters() {
@@ -139,6 +141,8 @@ function card(core) {
     if (g.pushed_at) facts.push(`<span title="Last push to the repository"><i class="bi bi-git"></i>${dateText(g.pushed_at)}</span>`);
     if (g.license) facts.push(`<span title="License"><i class="bi bi-file-earmark-text"></i>${escape(g.license)}</span>`);
   }
+  const p = state.popularity[core.identifier];
+  if (p) facts.push(`<span title="${Math.round(p.share * 100)}% of ${escape(platformName(core))} players last used this core (past 90 days)"><i class="bi bi-people"></i>${p.players}</span>`);
   if (a.days_since_release != null) facts.push(`<span title="Days since the latest release"><i class="bi bi-clock-history"></i>${a.days_since_release}d</span>`);
   return `<div class="col d-block"><div class="card h-100" data-card="${escape(core.identifier)}">
     <a href="${escape(repoUrl)}" target="_blank" rel="noopener"><img src="${INVENTORY}/assets/images/platforms/${escape(core.platform_id)}.png" class="card-img-top" alt="${escape(platformName(core))}" loading="lazy" onerror="this.removeAttribute('src')"></a>
@@ -171,6 +175,7 @@ function row(core) {
     <td>${escape(author(core))}</td>
     <td class="text-end">${s?.score?.toFixed(1) ?? ''}</td>
     <td class="text-end">${s?.n || ''}</td>
+    <td class="text-end">${state.popularity[core.identifier]?.players || ''}</td>
     <td class="text-end">${escape(core.version || '')} ${dateText(core.release_date)}</td>
     <td>${flagBadges(core)}${a.days_since_release != null ? `<span class="small text-body-secondary ms-1">${a.days_since_release}d</span>` : ''}</td>
   </tr>`;
@@ -178,7 +183,7 @@ function row(core) {
 
 function render() {
   const f = filters();
-  const shown = sortCores(filterCores(state.cores, state.scores, f), state.scores, $('sort').value, $('sort-dir').dataset.dir);
+  const shown = sortCores(filterCores(state.cores, state.scores, f), state.scores, $('sort').value, $('sort-dir').dataset.dir, state.popularity);
   const gallery = document.querySelector('input[name=view]:checked').value === 'gallery';
   $('gallery').classList.toggle('d-none', !gallery);
   $('list').classList.toggle('d-none', gallery);

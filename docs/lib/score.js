@@ -13,7 +13,7 @@ export function questionMean(question, counts = {}) {
   return total ? sum / total : null;
 }
 
-// Weighted mean of the scored questions' means; with only the star rating, the average rating.
+// Weighted mean of question means; today that's just the average star rating.
 export function rawScore(questions, tally = {}) {
   let sum = 0, weights = 0;
   for (const question of questions) {
@@ -38,7 +38,7 @@ export function scoreCore(questions, tally = {}, n = 0) {
     }
     breakdown[question.key] = entry;
   }
-  // ponytail: a plain average, so one 5-star rating tops the score sort; add a minimum count or a prior if that gets gamed.
+  // ponytail: plain average, so one 5-star rating tops the sort; add a minimum count if gamed.
   const score = raw == null ? null : Math.round(raw * 10) / 10;
   return { n, score, questions: breakdown };
 }

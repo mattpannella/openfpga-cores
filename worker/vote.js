@@ -2,10 +2,12 @@
 import { scoreAll } from '../docs/lib/score.js';
 
 export const CORES_URL = 'https://mattpannella.github.io/openfpga-cores/cores.json';
-const INVENTORY_URL = 'https://openfpga-library.github.io/analogue-pocket/api/v2/cores.json';   // same identifiers, if ours is down
+const INVENTORY_URL = 'https://openfpga-library.github.io/analogue-pocket/api/v2/cores.json';   // fallback
 export const ALLOWED_ORIGINS = ['https://mattpannella.github.io', 'https://openfpga-library.github.io'];
 export const HOURLY_LIMIT = 45;
-const READ_CACHE = 30, QUESTIONS_CACHE = 300;
+const READ_CACHE = 30, QUESTIONS_CACHE = 300, POPULARITY_CACHE = 600;
+export const MAX_PLAYS = 200, GAME_LENGTH = 120, ACTIVE_DAYS = 90;
+export const MIN_GAME_PLAYERS = 3, TOP_GAMES = 20;
 const CORES_TTL = 600000, CORES_RETRY = 30000;
 
 const json = (body, status = 200, headers = {}) =>
@@ -47,7 +49,7 @@ async function knownCores(fetchImpl, now, wanted = '') {
       const response = await fetchImpl(source, { headers: { 'User-Agent': 'openfpga-cores-votes' } });
       if (!response.ok) continue;
       const { data } = await response.json();
-      cores.byId = new Map(data.map((c) => [c.identifier, String(c.version || '')]));
+      cores.byId = new Map(data.map((c) => [c.identifier, { version: String(c.version || ''), platform_id: String(c.platform_id || '') }]));
       break;
     } catch (e) { /* try the next source, else keep the last list */ }
   }
@@ -119,10 +121,10 @@ async function vote(request, env, voter, fetchImpl, now) {
   const known = await knownCores(fetchImpl, now, coreId);
   if (!known) return { error: 'The core list is unavailable; try again shortly.', status: 503 };
   if (!known.has(coreId)) return 'unknown core';
-  const version = known.get(coreId);
+  const { version } = known.get(coreId);
 
   const seconds = Math.floor(now / 1000), hourAgo = seconds - 3600;
-  // Count and record in one statement, so parallel requests can't all pass the same count.
+  // One statement, so parallel votes can't all pass the check.
   const event = await env.DB.prepare(
     `INSERT INTO vote_events (voter, created_at)
      SELECT ?, ? WHERE (SELECT COUNT(*) FROM vote_events WHERE voter = ? AND created_at > ?) < ?`)
@@ -144,11 +146,87 @@ async function vote(request, env, voter, fetchImpl, now) {
   return null;
 }
 
+// Body: { plays: [{ core_id, game?, played_at? }] }; latest played_at per platform wins.
+const gameName = (g) => g.split(/[\\/]/).pop().replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, GAME_LENGTH);
+
+async function report(request, env, reporter, fetchImpl, now) {
+  let body;
+  try { body = await request.json(); } catch (e) { return 'bad request'; }
+  const list = body && typeof body === 'object' ? body.plays : null;
+  if (!Array.isArray(list) || !list.length) return 'plays must be a non-empty list';
+  if (list.length > MAX_PLAYS) return `at most ${MAX_PLAYS} plays`;
+
+  const known = await knownCores(fetchImpl, now);
+  if (!known) return { error: 'The core list is unavailable; try again shortly.', status: 503 };
+  const seconds = Math.floor(now / 1000), byPlatform = new Map(), ignored = [];
+  for (const p of list) {
+    if (!p || typeof p !== 'object' || typeof p.core_id !== 'string') return 'each play needs a core_id';
+    if (p.game != null && typeof p.game !== 'string') return 'game must be a string';
+    const core = known.get(p.core_id);
+    if (!core?.platform_id) { ignored.push(p.core_id); continue; }   // sideloaded or renamed cores
+    const at = typeof p.played_at === 'string' ? Math.floor(Date.parse(p.played_at) / 1000) : NaN;
+    const play = { ...core, core_id: p.core_id, game: gameName(p.game || ''), played_at: Number.isFinite(at) && at <= seconds + 60 ? at : null };
+    const kept = byPlatform.get(core.platform_id);
+    if (!kept || (play.played_at ?? -Infinity) >= (kept.played_at ?? -Infinity)) byPlatform.set(core.platform_id, play);
+  }
+  if (!byPlatform.size) return 'none of these cores are in the inventory';
+
+  // One statement, so parallel reports can't both pass.
+  const claim = await env.DB.prepare(
+    `INSERT INTO reporters (reporter, reported_at, created_at) VALUES (?, ?, ?)
+     ON CONFLICT (reporter) DO UPDATE SET reported_at = excluded.reported_at WHERE reporters.reported_at <= ?`)
+    .bind(reporter, seconds, seconds, seconds - 3600).run();
+  if (!claim.meta.changes) return { error: 'One report an hour; try again later.', status: 429 };
+
+  // Skip unchanged rows to save writes.
+  await env.DB.batch([...byPlatform.values()].map((p) => env.DB.prepare(
+    `INSERT INTO plays (reporter, platform_id, core_id, core_version, game, played_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)
+     ON CONFLICT (reporter, platform_id) DO UPDATE SET core_id = excluded.core_id, core_version = excluded.core_version,
+       game = excluded.game, played_at = excluded.played_at, updated_at = excluded.updated_at
+     WHERE plays.core_id IS NOT excluded.core_id OR plays.core_version IS NOT excluded.core_version
+        OR plays.game IS NOT excluded.game OR plays.played_at IS NOT excluded.played_at`)
+    .bind(reporter, p.platform_id, p.core_id, p.version, p.game, p.played_at, seconds)));
+  return { ignored };
+}
+
+// Active players whose latest core for the platform is this one, and their share.
+async function popularity(env, now) {
+  const { results } = await env.DB.prepare(
+    `SELECT p.platform_id, p.core_id, COUNT(*) AS players
+     FROM plays p JOIN reporters r ON r.reporter = p.reporter
+     WHERE r.reported_at > ?
+     GROUP BY p.platform_id, p.core_id`).bind(Math.floor(now / 1000) - ACTIVE_DAYS * 86400).all();
+  const totals = {};
+  for (const r of results) totals[r.platform_id] = (totals[r.platform_id] || 0) + r.players;
+  return Object.fromEntries(results.map((r) => [r.core_id, { players: r.players, share: Math.round((1000 * r.players) / totals[r.platform_id]) / 1000 }]));
+}
+
+// Top games per platform; a game with fewer than MIN_GAME_PLAYERS players stays private.
+async function games(env, now) {
+  const { results } = await env.DB.prepare(
+    `SELECT p.platform_id, p.game, COUNT(*) AS players
+     FROM plays p JOIN reporters r ON r.reporter = p.reporter
+     WHERE r.reported_at > ? AND p.game != ''
+     GROUP BY p.platform_id, p.game`).bind(Math.floor(now / 1000) - ACTIVE_DAYS * 86400).all();
+  // Merge case and extension variants under the commonest spelling.
+  const merged = new Map();
+  for (const r of results) {
+    const name = r.game.replace(/\.[A-Za-z0-9]{1,5}$/, '');
+    const key = `${r.platform_id}|${name.toLowerCase()}`;
+    const m = merged.get(key) || merged.set(key, { platform_id: r.platform_id, game: name, players: 0, best: 0 }).get(key);
+    m.players += r.players;   // one game per reporter and platform, so players are distinct
+    if (r.players > m.best) Object.assign(m, { game: name, best: r.players });
+  }
+  const out = {};
+  for (const m of merged.values()) if (m.players >= MIN_GAME_PLAYERS) (out[m.platform_id] ||= []).push({ game: m.game, players: m.players });
+  for (const list of Object.values(out)) list.sort((a, b) => b.players - a.players || a.game.localeCompare(b.game)).splice(TOP_GAMES);
+  return out;
+}
+
 // Origin + path only, so a query string can't bypass the cache.
 const cacheKey = (url) => new Request(new URL(url).origin + new URL(url).pathname);
 
-// The Cache API does nothing on *.workers.dev, so each instance also keeps reads in memory.
-// Keyed by database binding; each entry holds a promise, so concurrent misses share one query.
+// Cache API does nothing on workers.dev, so cache in memory too; concurrent misses share one query.
 const memory = new WeakMap();   // env.DB -> Map(url -> { until, data })
 const remembered = (env) => memory.get(env.DB) || memory.set(env.DB, new Map()).get(env.DB);
 
@@ -183,6 +261,8 @@ export default {
       if (path === '/questions') return cached(ctx, env, url.toString(), QUESTIONS_CACHE, () => questions(env), read, now);
       if (path === '/votes') return cached(ctx, env, url.toString(), READ_CACHE, () => votes(env), read, now);
       if (path === '/scores') return cached(ctx, env, url.toString(), READ_CACHE, async () => scoreAll(await questions(env), await votes(env)), read, now);
+      if (path === '/games') return cached(ctx, env, url.toString(), POPULARITY_CACHE, () => games(env, now), read, now);
+      if (path === '/popularity') return cached(ctx, env, url.toString(), POPULARITY_CACHE, () => popularity(env, now), read, now);
       if (path === '/mine') {
         const cors = corsFor(request, env, true);
         if (!cors) return fail('origin not allowed', 403, read);
@@ -201,10 +281,27 @@ export default {
       const cache = globalThis.caches?.default;
       for (const p of ['/votes', '/scores']) {
         const key = cacheKey(new URL(p, url));
-        remembered(env).delete(key.url);   // this instance only; others catch up within READ_CACHE
+        remembered(env).delete(key.url);   // this instance only
         if (cache) await cache.delete(key);
       }
       return json({ ok: true }, 200, { ...cors, 'Cache-Control': 'no-store' });
+    }
+    if (path === '/plays' && (request.method === 'POST' || request.method === 'DELETE')) {
+      const noStore = { 'Cache-Control': 'no-store' };
+      if (request.headers.get('Origin')) return fail('play reports come from updaters, not browsers', 403, noStore);
+      const reporter = await voterOf(request, env);
+      if (!reporter) return fail('reporting is not configured', 503, noStore);
+      if (request.method === 'DELETE') {
+        await env.DB.batch([
+          env.DB.prepare('DELETE FROM plays WHERE reporter = ?').bind(reporter),
+          env.DB.prepare('DELETE FROM reporters WHERE reporter = ?').bind(reporter),
+        ]);
+        return json({ ok: true }, 200, noStore);
+      }
+      const result = await report(request, env, reporter, fetchImpl, now);
+      if (typeof result === 'string') return fail(result, 400, noStore);
+      if (result.error) return fail(result.error, result.status, noStore);
+      return json({ ok: true, ignored: result.ignored }, 200, noStore);
     }
     return fail('not found', 404, read);
   },

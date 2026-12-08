@@ -1,5 +1,5 @@
 -- Migration number: 0003 	 2026-12-08
--- One 1-5 star rating replaces the three questions; their votes stay, unscored and hidden.
+-- A 1-5 star rating replaces the three old questions; their votes stay but stop counting.
 
 UPDATE questions SET is_active = 0, updated_at = unixepoch() WHERE key IN ('maintenance', 'recommend', 'ai_generated');
 

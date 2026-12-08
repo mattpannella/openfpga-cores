@@ -83,6 +83,7 @@
               <option value="platform" selected>Platform, then rating</option>
               <option value="score">Rating</option>
               <option value="votes">Number of ratings</option>
+              <option value="players">Most played</option>
               <option value="release">Latest release</option>
               <option value="name">Core ID</option>
               <option value="author">Author</option>
@@ -101,19 +102,21 @@
     <div id="gallery" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xxl-4 g-3"></div>
     <div id="list" class="table-responsive d-none">
       <table class="table table-hover align-middle">
-        <thead><tr><th>Platform</th><th>Core</th><th>Author</th><th class="text-end">Rating</th><th class="text-end">Ratings</th><th class="text-end">Latest release</th><th>Activity</th></tr></thead>
+        <thead><tr><th>Platform</th><th>Core</th><th>Author</th><th class="text-end">Rating</th><th class="text-end">Ratings</th><th class="text-end">Players</th><th class="text-end">Latest release</th><th>Activity</th></tr></thead>
         <tbody></tbody>
       </table>
     </div>
 
     <section id="api" class="mt-5">
       <h2 class="h4">API</h2>
-      <p class="text-body-secondary">Read endpoints are open to any origin, cached for 30 seconds, and JSON.</p>
+      <p class="text-body-secondary">Anyone can read these. They return JSON and can be a few minutes old.</p>
       <ul class="small">
-        <li><code id="api-questions">/questions</code> — the questions and choices players answer.</li>
+        <li><code id="api-questions">/questions</code> — the rating question and its five choices.</li>
         <li><code id="api-votes">/votes</code> — how many of each star rating per core.</li>
         <li><code id="api-scores">/scores</code> — the average rating and count per core.</li>
-        <li><code>cores.json</code> — the inventory's core list with GitHub facts, refreshed daily.</li>
+        <li><code id="api-popularity">/popularity</code> — how many Pocket owners last played each platform on each core.</li>
+        <li><code id="api-games">/games</code> — the most played games per platform.</li>
+        <li><code>cores.json</code> — the inventory's core list plus GitHub details, rebuilt daily.</li>
       </ul>
     </section>
   </main>

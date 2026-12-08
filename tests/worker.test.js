@@ -2,7 +2,7 @@ import { test, before } from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, readdirSync } from 'node:fs';
-import worker, { HOURLY_LIMIT, voterAddress } from '../worker/vote.js';
+import worker, { HOURLY_LIMIT, voterAddress, GAME_LENGTH, MIN_GAME_PLAYERS, TOP_GAMES } from '../worker/vote.js';
 
 const MIGRATIONS = new URL('../worker/migrations/', import.meta.url);
 const ORIGIN = 'https://mattpannella.github.io';
@@ -24,7 +24,12 @@ function fresh() {
   return { env: { DB: d1(db), SALT: 'test' }, db };
 }
 
-const coresJson = { data: [{ identifier: 'agg23.SNES', version: '0.4.4' }, { identifier: 'with space.Core', version: '1' }] };
+const coresJson = { data: [
+  { identifier: 'agg23.SNES', version: '0.4.4', platform_id: 'snes' },
+  { identifier: 'other.SNES', version: '2.0', platform_id: 'snes' },
+  { identifier: 'agg23.GB', version: '1.1', platform_id: 'gb' },
+  { identifier: 'with space.Core', version: '1', platform_id: 'misc' },
+] };
 const fetchImpl = async () => new Response(JSON.stringify(coresJson), { status: 200 });
 let clock = Date.parse('2026-10-29T12:00:00Z');
 const deps = { fetchImpl, now: () => clock };
@@ -231,6 +236,88 @@ test('reads are kept in memory for 30 seconds, and a vote refreshes them', async
   db.exec("DELETE FROM votes WHERE voter = 'x'");
   await post(e, { core_id: 'agg23.SNES', question: 'rating', choice: '4' }, { ip: '1.0.0.8' });
   assert.equal((await data(await call(e, '/votes')))['agg23.SNES'].n, 2, 'a vote clears it');
+});
+
+const plays = (env, list, opts = {}) => call(env, '/plays', { method: 'POST', body: { plays: list }, origin: '', ...opts });
+const forget = (env, opts = {}) => call(env, '/plays', { method: 'DELETE', origin: '', ...opts });
+const rows = (db) => db.prepare('SELECT platform_id, core_id, core_version, game, played_at FROM plays ORDER BY platform_id').all();
+
+test('POST /plays keeps the latest core and game per platform, taking the platform from the core list', async () => {
+  const { env: e, db } = fresh();
+  const r = await plays(e, [
+    { core_id: 'agg23.SNES', game: 'C:\\Users\\alice\\roms\\Super Metroid.sfc', played_at: '2026-10-28T10:00:00Z' },
+    { core_id: 'other.SNES', game: 'F-Zero.sfc', played_at: '2026-10-29T09:00:00Z' },   // same platform, later: wins
+    { core_id: 'agg23.GB', game: '/home/bob/Tetris\u0007.gb', played_at: '2030-01-01T00:00:00Z' },   // future: dropped
+    { core_id: 'sideloaded.Thing' },
+  ]);
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), { ok: true, ignored: ['sideloaded.Thing'] });
+  assert.deepEqual(rows(db).map((x) => ({ ...x })), [
+    { platform_id: 'gb', core_id: 'agg23.GB', core_version: '1.1', game: 'Tetris.gb', played_at: null },
+    { platform_id: 'snes', core_id: 'other.SNES', core_version: '2.0', game: 'F-Zero.sfc', played_at: Date.parse('2026-10-29T09:00:00Z') / 1000 },
+  ]);
+
+  assert.equal((await plays(e, [{ core_id: 'agg23.SNES' }])).status, 429, 'one report an hour');
+  clock += 3601 * 1000;
+  assert.equal((await plays(e, [{ core_id: 'agg23.SNES', game: 'x'.repeat(500) }])).status, 200);
+  const snes = rows(db).find((x) => x.platform_id === 'snes');
+  assert.equal(snes.core_id, 'agg23.SNES');
+  assert.equal(snes.game.length, GAME_LENGTH);
+  assert.equal(rows(db).find((x) => x.platform_id === 'gb').core_id, 'agg23.GB', 'platforms left out are kept');
+});
+
+test('POST /plays refuses browsers and bad input', async () => {
+  const { env: e } = fresh();
+  assert.equal((await plays(e, [{ core_id: 'agg23.SNES' }], { origin: 'https://evil.example' })).status, 403);
+  assert.equal((await plays(e, [{ core_id: 'agg23.SNES' }], { origin: ORIGIN })).status, 403);
+  assert.equal((await plays(e, [])).status, 400);
+  assert.equal((await plays(e, [{ game: 'x' }])).status, 400);
+  assert.equal((await plays(e, [{ core_id: 'agg23.SNES', game: 5 }])).status, 400);
+  assert.equal((await plays(e, [{ core_id: 'nobody.Nothing' }])).status, 400);
+  assert.equal((await plays(e, Array(201).fill({ core_id: 'agg23.SNES' }))).status, 400);
+  assert.equal((await call(e, '/plays', { method: 'POST', body: { other: 1 }, origin: '' })).status, 400);
+  delete e.SALT;
+  assert.equal((await plays(e, [{ core_id: 'agg23.SNES' }])).status, 503);
+});
+
+test('DELETE /plays forgets this reporter only', async () => {
+  const { env: e, db } = fresh();
+  await plays(e, [{ core_id: 'agg23.SNES' }], { ip: '10.0.0.1' });
+  await plays(e, [{ core_id: 'agg23.GB' }], { ip: '10.0.0.2' });
+  assert.equal((await forget(e, { origin: 'https://evil.example', ip: '10.0.0.1' })).status, 403);
+  assert.equal((await forget(e, { ip: '10.0.0.1' })).status, 200);
+  assert.deepEqual(rows(db).map((x) => x.core_id), ['agg23.GB']);
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM reporters').get().n, 1);
+});
+
+test('/popularity counts active players per core and their share of the platform', async () => {
+  const { env: e, db } = fresh();
+  await plays(e, [{ core_id: 'agg23.SNES' }, { core_id: 'agg23.GB' }], { ip: '10.0.1.1' });
+  await plays(e, [{ core_id: 'agg23.SNES' }], { ip: '10.0.1.2' });
+  await plays(e, [{ core_id: 'other.SNES' }], { ip: '10.0.1.3' });
+  await plays(e, [{ core_id: 'other.SNES' }], { ip: '10.0.1.4' });
+  db.exec(`UPDATE reporters SET reported_at = ${Math.floor(clock / 1000) - 91 * 86400} WHERE rowid = (SELECT MAX(rowid) FROM reporters)`);   // gone quiet
+  const response = await call(e, '/popularity');
+  assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
+  assert.deepEqual(await data(response), {
+    'agg23.SNES': { players: 2, share: 0.667 },
+    'other.SNES': { players: 1, share: 0.333 },
+    'agg23.GB': { players: 1, share: 1 },
+  });
+});
+
+test('/games lists the most played games per platform and hides rare ones', async () => {
+  const { env: e, db } = fresh();
+  const snes = ['Super Metroid.sfc', 'super metroid.smc', 'Super Metroid.sfc', 'F-Zero.sfc', 'F-Zero.sfc', 'F-Zero.sfc', 'F-Zero.sfc', 'My Homebrew.sfc'];
+  for (const [i, game] of snes.entries()) await plays(e, [{ core_id: 'agg23.SNES', game }], { ip: `10.0.2.${i}` });
+  await plays(e, [{ core_id: 'agg23.GB', game: 'Tetris.gb' }], { ip: '10.0.2.50' });
+  await plays(e, [{ core_id: 'agg23.SNES', game: 'Super Metroid.sfc' }], { ip: '10.0.2.60' });
+  db.exec(`UPDATE reporters SET reported_at = 0 WHERE rowid = (SELECT MAX(rowid) FROM reporters)`);   // inactive: not counted
+  assert.deepEqual(await data(await call(e, '/games')), {
+    snes: [{ game: 'F-Zero', players: 4 }, { game: 'Super Metroid', players: 3 }],
+  });
+  assert.equal(MIN_GAME_PLAYERS, 3);
+  assert.equal(TOP_GAMES, 20);
 });
 
 test('unknown paths and preflight', async () => {

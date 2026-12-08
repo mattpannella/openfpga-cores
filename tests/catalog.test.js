@@ -60,6 +60,12 @@ test('sorts with missing values last in either direction', () => {
   assert.deepEqual(ids('name', 'desc'), ['old.Thing', 'new.Thing', 'jotego.jt1942', 'agg23.SNES']);
 });
 
+test('players sort uses popularity, cores without reports last', () => {
+  const popularity = { 'old.Thing': { players: 9, share: 1 }, 'agg23.SNES': { players: 3, share: 0.5 } };
+  const ids = sortCores(CORES, SCORES, 'players', 'desc', popularity).map((c) => c.identifier);
+  assert.deepEqual(ids.slice(0, 2), ['old.Thing', 'agg23.SNES']);
+});
+
 test('platform sort ranks by rating within each platform, unrated last', () => {
   const scores = { ...SCORES, 'agg23.SNES': scoreCore(QUESTIONS, { rating: { 2: 1 } }, 1), 'new.Thing': scoreCore(QUESTIONS, { rating: { 4: 1 } }, 1) };
   const ids = (dir) => sortCores(CORES, scores, 'platform', dir).map((c) => c.identifier);

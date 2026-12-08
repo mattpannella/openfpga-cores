@@ -45,12 +45,13 @@ export function filterCores(cores, scores = {}, f = {}) {
 const collate = (a, b) => String(a).localeCompare(String(b), undefined, { sensitivity: 'base' });
 
 // Missing values sort last in either direction.
-export function sortCores(cores, scores = {}, key = 'platform', dir = 'asc') {
+export function sortCores(cores, scores = {}, key = 'platform', dir = 'asc', popularity = {}) {
   const sign = dir === 'asc' ? 1 : -1;
   const num = (v) => (v == null ? null : Number(v));
   const by = {
     score: (c) => num(scores[c.identifier]?.score),
     votes: (c) => scores[c.identifier]?.n || 0,
+    players: (c) => popularity[c.identifier]?.players || 0,
     release: (c) => (c.release_date ? Date.parse(c.release_date) : null),
     platform: (c) => platformName(c),
     author: (c) => author(c),
