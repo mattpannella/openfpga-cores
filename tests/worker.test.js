@@ -220,6 +220,19 @@ test('core list: falls back to the inventory, refuses votes when neither loads',
   assert.equal(seen.length, 2);
 });
 
+test('reads are kept in memory for 30 seconds, and a vote refreshes them', async () => {
+  const { env: e, db } = fresh();
+  await post(e, { core_id: 'agg23.SNES', question: 'rating', choice: '5' }, { ip: '1.0.0.9' });
+  assert.equal((await data(await call(e, '/votes')))['agg23.SNES'].n, 1);
+  db.exec("INSERT INTO votes (voter, core_id, question_id, choice_id, created_at, updated_at) SELECT 'x', 'agg23.SNES', 4, id, 0, 0 FROM question_choices WHERE question_id = 4 AND key = '3'");
+  assert.equal((await data(await call(e, '/votes')))['agg23.SNES'].n, 1, 'served from memory');
+  clock += 31000;
+  assert.equal((await data(await call(e, '/votes')))['agg23.SNES'].n, 2, 'expired');
+  db.exec("DELETE FROM votes WHERE voter = 'x'");
+  await post(e, { core_id: 'agg23.SNES', question: 'rating', choice: '4' }, { ip: '1.0.0.8' });
+  assert.equal((await data(await call(e, '/votes')))['agg23.SNES'].n, 2, 'a vote clears it');
+});
+
 test('unknown paths and preflight', async () => {
   assert.equal((await call(env, '/nope')).status, 404);
   const preflight = await call(env, '/vote', { method: 'OPTIONS' });

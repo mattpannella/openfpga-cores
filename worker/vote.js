@@ -146,12 +146,25 @@ async function vote(request, env, voter, fetchImpl, now) {
 
 // Origin + path only, so a query string can't bypass the cache.
 const cacheKey = (url) => new Request(new URL(url).origin + new URL(url).pathname);
-async function cached(ctx, url, seconds, produce, cors) {
+
+// The Cache API does nothing on *.workers.dev, so each instance also keeps reads in memory.
+// Keyed by database binding; each entry holds a promise, so concurrent misses share one query.
+const memory = new WeakMap();   // env.DB -> Map(url -> { until, data })
+const remembered = (env) => memory.get(env.DB) || memory.set(env.DB, new Map()).get(env.DB);
+
+async function cached(ctx, env, url, seconds, produce, cors, now) {
   const cache = globalThis.caches?.default;
   const key = cacheKey(url);
   const hit = cache && await cache.match(key);
   if (hit) return hit;
-  const response = json({ data: await produce() }, 200, { ...cors, 'Cache-Control': `public, max-age=${seconds}` });
+  const mem = remembered(env);
+  let entry = mem.get(key.url);
+  if (!entry || entry.until <= now) {
+    entry = { until: now + seconds * 1000, data: produce() };
+    mem.set(key.url, entry);
+    entry.data.catch(() => { if (mem.get(key.url) === entry) mem.delete(key.url); });
+  }
+  const response = json({ data: await entry.data }, 200, { ...cors, 'Cache-Control': `public, max-age=${seconds}` });
   if (cache) ctx.waitUntil(cache.put(key, response.clone()));
   return response;
 }
@@ -167,9 +180,9 @@ export default {
       return new Response(null, { status: 204, headers: corsFor(request, env, true) || read });
     }
     if (request.method === 'GET') {
-      if (path === '/questions') return cached(ctx, url.toString(), QUESTIONS_CACHE, () => questions(env), read);
-      if (path === '/votes') return cached(ctx, url.toString(), READ_CACHE, () => votes(env), read);
-      if (path === '/scores') return cached(ctx, url.toString(), READ_CACHE, async () => scoreAll(await questions(env), await votes(env)), read);
+      if (path === '/questions') return cached(ctx, env, url.toString(), QUESTIONS_CACHE, () => questions(env), read, now);
+      if (path === '/votes') return cached(ctx, env, url.toString(), READ_CACHE, () => votes(env), read, now);
+      if (path === '/scores') return cached(ctx, env, url.toString(), READ_CACHE, async () => scoreAll(await questions(env), await votes(env)), read, now);
       if (path === '/mine') {
         const cors = corsFor(request, env, true);
         if (!cors) return fail('origin not allowed', 403, read);
@@ -186,7 +199,11 @@ export default {
       const problem = await vote(request, env, voter, fetchImpl, now);
       if (problem) return typeof problem === 'string' ? fail(problem, 400, cors) : fail(problem.error, problem.status, cors);
       const cache = globalThis.caches?.default;
-      if (cache) for (const p of ['/votes', '/scores']) await cache.delete(cacheKey(new URL(p, url)));
+      for (const p of ['/votes', '/scores']) {
+        const key = cacheKey(new URL(p, url));
+        remembered(env).delete(key.url);   // this instance only; others catch up within READ_CACHE
+        if (cache) await cache.delete(key);
+      }
       return json({ ok: true }, 200, { ...cors, 'Cache-Control': 'no-store' });
     }
     return fail('not found', 404, read);
