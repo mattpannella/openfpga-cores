@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T18:55:44.278Z",
+ "fetched_at": "2026-12-08T16:48:32.367Z",
  "data": [
   {
    "identifier": "AR.Alpha96V",
@@ -699,7 +699,7 @@
    "updaters": null,
    "github": {
     "description": "Mortal Kombat II (Midway T-Unit) core for Analogue Pocket. Derived from Gm0rk's Wolf Unit MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-12-05T21:28:58Z",
     "open_issues": 0,
@@ -744,7 +744,7 @@
    "updaters": null,
    "github": {
     "description": "NBA Hangtime and NBA Maximum Hangtime (Midway Wolf Unit) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-12-05T23:55:24Z",
     "open_issues": 0,
@@ -841,6 +841,50 @@
    }
   },
   {
+   "identifier": "EmDav.TUnit",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-TUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-TUnit/releases/download/v1.0.1/tunit-Pocket.zip",
+   "platform_id": "tunit",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade Multi",
+    "name": "Midway T-Unit",
+    "manufacturer": "Midway",
+    "year": 1992
+   },
+   "assets": [
+    {
+     "platform": "tunit",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "tunit",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway T-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:11Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
    "identifier": "EmDav.WWFMania",
    "repository": {
     "platform": "github",
@@ -922,11 +966,363 @@
    "updaters": null,
    "github": {
     "description": "Mortal Kombat 3 / Ultimate Mortal Kombat 3 (Midway Wolf Unit) core for Analogue Pocket. Based on Gm0rk's MiSTer core. GPL-3.0. No ROMs included.",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "pushed_at": "2026-12-05T21:27:58Z",
     "open_issues": 0,
     "license": "GPL-3.0"
+   }
+  },
+  {
+   "identifier": "EmDav.YUnit",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-YUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-YUnit/releases/download/v1.0.1/yunit-Pocket.zip",
+   "platform_id": "yunit",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade Multi",
+    "name": "Midway Y-Unit",
+    "manufacturer": "Midway",
+    "year": 1990
+   },
+   "assets": [
+    {
+     "platform": "yunit",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "yunit",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway Y-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:12Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "EmDav.mk",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-TUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-TUnit/releases/download/v1.0.1/mk-Pocket.zip",
+   "platform_id": "mk",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade",
+    "name": "Mortal Kombat",
+    "manufacturer": "Midway",
+    "year": 1992
+   },
+   "assets": [
+    {
+     "platform": "mk",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "mk",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway T-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:11Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "EmDav.nbajam",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-TUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-TUnit/releases/download/v1.0.1/nbajam-Pocket.zip",
+   "platform_id": "nbajam",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade",
+    "name": "NBA Jam",
+    "manufacturer": "Midway",
+    "year": 1993
+   },
+   "assets": [
+    {
+     "platform": "nbajam",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "nbajam",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway T-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:11Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "EmDav.nbajamte",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-TUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-TUnit/releases/download/v1.0.1/nbajamte-Pocket.zip",
+   "platform_id": "nbajamte",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade",
+    "name": "NBA Jam Tournament Edition",
+    "manufacturer": "Midway",
+    "year": 1994
+   },
+   "assets": [
+    {
+     "platform": "nbajamte",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "nbajamte",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway T-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:11Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "EmDav.smashtv",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-YUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-YUnit/releases/download/v1.0.1/smashtv-Pocket.zip",
+   "platform_id": "smashtv",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade",
+    "name": "Smash T.V.",
+    "manufacturer": "Midway",
+    "year": 1990
+   },
+   "assets": [
+    {
+     "platform": "smashtv",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "smashtv",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway Y-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:12Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "EmDav.term2",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-YUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-YUnit/releases/download/v1.0.1/term2-Pocket.zip",
+   "platform_id": "term2",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade",
+    "name": "Terminator 2",
+    "manufacturer": "Midway",
+    "year": 1991
+   },
+   "assets": [
+    {
+     "platform": "term2",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "term2",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway Y-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:12Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "EmDav.totcarn",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-YUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-YUnit/releases/download/v1.0.1/totcarn-Pocket.zip",
+   "platform_id": "totcarn",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade",
+    "name": "Total Carnage",
+    "manufacturer": "Midway",
+    "year": 1992
+   },
+   "assets": [
+    {
+     "platform": "totcarn",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "totcarn",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway Y-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:12Z",
+    "open_issues": 0,
+    "license": null
+   }
+  },
+  {
+   "identifier": "EmDav.trog",
+   "repository": {
+    "platform": "github",
+    "owner": "emdavfpga-code",
+    "name": "openFPGA-Midway-YUnit"
+   },
+   "download_url": "https://github.com/emdavfpga-code/openFPGA-Midway-YUnit/releases/download/v1.0.1/trog-Pocket.zip",
+   "platform_id": "trog",
+   "version": "1.0.1",
+   "release_date": "2026-12-08",
+   "platform": {
+    "category": "Arcade",
+    "name": "Trog",
+    "manufacturer": "Midway",
+    "year": 1990
+   },
+   "assets": [
+    {
+     "platform": "trog",
+     "extensions": [
+      "json"
+     ],
+     "core_specific": true
+    },
+    {
+     "platform": "trog",
+     "extensions": [
+      "rom"
+     ]
+    }
+   ],
+   "requires_license": false,
+   "sponsor": null,
+   "updaters": null,
+   "github": {
+    "description": "Midway Y-Unit arcade games. Analogue Pocket port by EmDav. Based on Gm0rk’s upstream MiSTer work.",
+    "stars": 0,
+    "archived": false,
+    "pushed_at": "2026-12-08T07:27:12Z",
+    "open_issues": 0,
+    "license": null
    }
   },
   {
@@ -1765,7 +2161,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-07T17:23:14Z",
+    "pushed_at": "2026-12-07T23:06:13Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1777,10 +2173,10 @@
     "owner": "M4chanic",
     "name": "pocketvgm"
    },
-   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.43/pocketvgm-v0.2.43.zip",
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.45/pocketvgm-v0.2.45.zip",
    "platform_id": "pocketvgm",
-   "version": "0.2.43",
-   "release_date": "2026-12-07",
+   "version": "0.2.45",
+   "release_date": "2026-12-08",
    "platform": {
     "category": "Music",
     "name": "PocketVGM",
@@ -1803,7 +2199,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-07T17:23:14Z",
+    "pushed_at": "2026-12-07T23:06:13Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -1815,10 +2211,10 @@
     "owner": "M4chanic",
     "name": "pocketvgm"
    },
-   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.43/pocketvgm-v0.2.43.zip",
+   "download_url": "https://github.com/M4chanic/pocketvgm/releases/download/v0.2.45/pocketvgm-v0.2.45.zip",
    "platform_id": "pocketvgm",
-   "version": "0.2.43",
-   "release_date": "2026-12-07",
+   "version": "0.2.45",
+   "release_date": "2026-12-08",
    "platform": {
     "category": "Music",
     "name": "PocketVGM",
@@ -1841,7 +2237,7 @@
     "description": "Chiptune player core for Analogue Pocket (openFPGA): VGM, GYM, NSF, GBS, SID and MIDI on FPGA-simulated sound chips",
     "stars": 2,
     "archived": false,
-    "pushed_at": "2026-12-07T17:23:14Z",
+    "pushed_at": "2026-12-07T23:06:13Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -2339,10 +2735,10 @@
     "owner": "McNast13",
     "name": "Tekken3-Pocket-Core"
    },
-   "download_url": "https://github.com/McNast13/Tekken3-Pocket-Core/releases/download/v0.0.1/Tekken3-pocket-core-v0.0.1.zip",
+   "download_url": "https://github.com/McNast13/Tekken3-Pocket-Core/releases/download/v0.0.2/Tekken3-pocket-core-v0.0.2.zip",
    "platform_id": "tekken3",
-   "version": "0.0.1",
-   "release_date": "2026-11-21",
+   "version": "0.0.2",
+   "release_date": "2026-12-08",
    "platform": {
     "category": "Arcade",
     "name": "Tekken 3",
@@ -2382,7 +2778,7 @@
     "description": "Tekken 3 (Namco System 12) arcade core for the Analogue Pocket - work in progress",
     "stars": 1,
     "archived": false,
-    "pushed_at": "2026-11-21T01:45:50Z",
+    "pushed_at": "2026-12-08T01:39:52Z",
     "open_issues": 0,
     "license": "GPL-2.0"
    }
@@ -2459,7 +2855,7 @@
     "description": "Atari 7800 core for openFPGA on Analogue Pocket",
     "stars": 6,
     "archived": false,
-    "pushed_at": "2026-12-07T06:34:59Z",
+    "pushed_at": "2026-12-08T02:39:52Z",
     "open_issues": 1,
     "license": null
    }
@@ -2592,7 +2988,7 @@
     "description": "Apple //e Core for the openFPGA on Analogue Pocket",
     "stars": 3,
     "archived": false,
-    "pushed_at": "2026-12-07T17:03:57Z",
+    "pushed_at": "2026-12-07T23:24:52Z",
     "open_issues": 0,
     "license": "GPL-3.0"
    }
@@ -4560,7 +4956,7 @@
     "description": "NES for the Analogue Pocket",
     "stars": 228,
     "archived": false,
-    "pushed_at": "2026-12-07T00:01:37Z",
+    "pushed_at": "2026-12-08T00:01:34Z",
     "open_issues": 16,
     "license": "GPL-3.0"
    }
@@ -5005,8 +5401,8 @@
     "description": "A Sega Saturn core for Analogue Pocket",
     "stars": 23,
     "archived": false,
-    "pushed_at": "2026-11-30T00:01:16Z",
-    "open_issues": 8,
+    "pushed_at": "2026-12-08T16:17:57Z",
+    "open_issues": 7,
     "license": "GPL-3.0"
    }
   },
@@ -7993,7 +8389,7 @@
     "stars": 6,
     "archived": false,
     "pushed_at": "2026-12-02T23:19:42Z",
-    "open_issues": 3,
+    "open_issues": 4,
     "license": "GPL-3.0"
    }
   },
@@ -9224,7 +9620,7 @@
    "updaters": null,
    "github": {
     "description": "Cave's 68000 shoot-'em-ups – DoDonPachi, ESP Ra.De., Guwange and the rest of the board's games – on the Analogue Pocket.",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "pushed_at": "2026-11-05T17:03:13Z",
     "open_issues": 1,
@@ -9574,7 +9970,7 @@
    "updaters": null,
    "github": {
     "description": "Sharp X68000 home computer on the Analogue Pocket",
-    "stars": 4,
+    "stars": 5,
     "archived": false,
     "pushed_at": "2026-11-25T14:49:42Z",
     "open_issues": 2,
@@ -14801,7 +15197,7 @@
    "updaters": null,
    "github": {
     "description": "Cartridge utility for the Analogue Pocket: identifies and dumps Game Boy, Game Boy Color and Game Boy Advance cartridges over the Pocket's own connector",
-    "stars": 61,
+    "stars": 62,
     "archived": false,
     "pushed_at": "2026-11-30T03:41:51Z",
     "open_issues": 2,
@@ -17305,9 +17701,9 @@
    "release_date": "2026-10-13",
    "platform": {
     "category": "Arcade",
-    "name": "Smash TV",
-    "manufacturer": "pram0d",
-    "year": 2024
+    "name": "Smash T.V.",
+    "manufacturer": "Midway",
+    "year": 1990
    },
    "assets": [
     {
@@ -17924,9 +18320,9 @@
    "release_date": "2024-09-22",
    "platform": {
     "category": "Arcade",
-    "name": "Smash TV",
-    "manufacturer": "pram0d",
-    "year": 2024
+    "name": "Smash T.V.",
+    "manufacturer": "Midway",
+    "year": 1990
    },
    "assets": [
     {
@@ -18342,8 +18738,8 @@
    "platform": {
     "category": "Arcade",
     "name": "Trog",
-    "manufacturer": "pram0d",
-    "year": 2024
+    "manufacturer": "Midway",
+    "year": 1990
    },
    "assets": [
     {
@@ -19025,10 +19421,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 62,
+    "stars": 63,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 10,
+    "open_issues": 9,
     "license": "Apache-2.0"
    }
   },
@@ -19067,10 +19463,10 @@
    "updaters": null,
    "github": {
     "description": "An N64 core for the Analogue Pocket",
-    "stars": 62,
+    "stars": 63,
     "archived": false,
     "pushed_at": "2026-11-28T19:38:10Z",
-    "open_issues": 10,
+    "open_issues": 9,
     "license": "Apache-2.0"
    }
   },
