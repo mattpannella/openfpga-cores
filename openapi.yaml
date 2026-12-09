@@ -1,0 +1,357 @@
+openapi: 3.1.0
+info:
+  title: openFPGA cores API
+  version: 1.0.0
+  description: |
+    Community star ratings and usage stats for Analogue Pocket openFPGA cores.
+
+    `core_id` is the openFPGA inventory's `identifier`, for example `agg23.SNES`.
+    `platform_id` is the inventory's platform, for example `snes`.
+
+    GET endpoints are open to any origin (`Access-Control-Allow-Origin: *`) and are cached,
+    so their data can be a few minutes old. Every error is `{ "error": "<message>" }`.
+
+    Ratings and usage reports are tied to the caller's IP address, which is stored only as a
+    salted hash. An IPv6 /64 counts as one address.
+  license:
+    name: MIT
+security: []   # no authentication; writes are limited by origin and by rate
+servers:
+  - url: https://openfpga-cores.mattpannella.workers.dev
+tags:
+  - name: ratings
+    description: Star ratings (1–5) per core, submitted from the website.
+  - name: usage
+    description: Which cores and games people use, reported by updaters from the Pocket's `recent.bin`.
+
+paths:
+  /ratings/questions:
+    get:
+      operationId: listQuestions
+      tags: [ratings]
+      summary: The rating question and its choices
+      description: Cached 5 minutes.
+      responses:
+        '200':
+          description: Active questions, in display order.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/Question' }
+
+  /ratings:
+    get:
+      operationId: listRatings
+      tags: [ratings]
+      summary: Star counts per core
+      description: Cached 30 seconds.
+      responses:
+        '200':
+          description: Counts per core.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    additionalProperties: { $ref: '#/components/schemas/Tally' }
+              example:
+                data:
+                  agg23.SNES: { n: 4, tally: { rating: { '5': 4 } } }
+    post:
+      tags: [ratings]
+      operationId: rate
+      summary: Rate a core, change a rating, or withdraw it
+      description: |
+        Accepted only from the website (checked by `Origin`). Each IP address has one rating per
+        core: rating again replaces it, and `choice: ""` withdraws it. Up to 45 changes an hour.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [core_id, question]
+              properties:
+                core_id: { type: string, example: agg23.SNES }
+                question: { type: string, enum: [rating] }
+                choice: { type: string, enum: ['1', '2', '3', '4', '5', ''], description: '`""` withdraws the rating.' }
+      responses:
+        '200': { $ref: '#/components/responses/Ok' }
+        '400': { $ref: '#/components/responses/Error' }
+        '403': { description: Not sent from the website., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '429': { description: More than 45 changes in the last hour., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '503': { description: Voting or the core list is unavailable., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+
+  /ratings/scores:
+    get:
+      operationId: listScores
+      tags: [ratings]
+      summary: Average rating and counts per core
+      description: Cached 30 seconds. `score` is the plain average star rating to one decimal.
+      responses:
+        '200':
+          description: Scores per core.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    additionalProperties: { $ref: '#/components/schemas/Score' }
+              example:
+                data:
+                  agg23.NES: { n: 3, score: 4.7, questions: { rating: { '1': 0, '2': 0, '3': 0, '4': 1, '5': 2, total: 3 } } }
+
+  /ratings/mine:
+    get:
+      operationId: listMyRatings
+      tags: [ratings]
+      summary: The caller's own ratings
+      description: Answered only for the website (checked by `Origin`). Not cached.
+      responses:
+        '200':
+          description: Keys are `<core_id>|<question>`; values are the chosen choice.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    additionalProperties: { type: string }
+              example:
+                data: { 'agg23.SNES|rating': '5' }
+        '403': { description: Not sent from the website., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '503': { description: Voting is not configured., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+
+  /usage:
+    post:
+      operationId: reportUsage
+      tags: [usage]
+      summary: Report the Pocket's recently played list
+      description: |
+        For updaters, not browsers: a request with an `Origin` header is refused. The body is the
+        Pocket's `recent.bin`, unmodified (the format is in the README). Each IP address can report
+        once an hour.
+
+        Only the newest record for each platform is stored, and only the game's file name is kept.
+        The file has no timestamps, so most dates are approximate. The newest record is dated with
+        `played_at`. Other records are dated with the report's time when they are new or changed, and
+        keep their first date while unchanged. Cores that aren't in the inventory are skipped and
+        listed in `ignored`.
+      parameters:
+        - name: played_at
+          in: query
+          required: false
+          description: |
+            When the newest play happened: an ISO 8601 time with a zone. Send the file's modified time.
+            Defaults to now, and a future time is treated as now.
+          schema: { type: string, format: date-time, example: '2026-12-08T20:00:00Z' }
+      requestBody:
+        required: true
+        content:
+          application/octet-stream:
+            schema: { type: string, format: binary, description: '`recent.bin`: whole 340-byte records, up to 32 of them.' }
+      responses:
+        '200':
+          description: Report stored.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, ignored]
+                properties:
+                  ok: { type: boolean, const: true }
+                  ignored: { type: array, items: { type: string }, description: Core ids skipped because they aren't in the inventory. }
+              example: { ok: true, ignored: [wintermute.SNES] }
+        '400': { $ref: '#/components/responses/Error' }
+        '403': { description: 'Has an `Origin` header, so it came from a browser.', content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '429': { description: Already reported in the last hour., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '503': { description: Reporting or the core list is unavailable., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+    delete:
+      tags: [usage]
+      operationId: forgetUsage
+      summary: Delete the caller's usage data
+      description: Deletes the caller's plays. The time of their last report is kept, so deleting doesn't reset the hourly limit. A request with an `Origin` header is refused.
+      responses:
+        '200': { $ref: '#/components/responses/Ok' }
+        '403': { description: 'Has an `Origin` header, so it came from a browser.', content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '503': { description: Reporting is not configured., content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+
+  /usage/cores:
+    get:
+      operationId: listCoreUsage
+      tags: [usage]
+      summary: Players per core
+      description: |
+        Cached 10 minutes. For each core, the number of active players (newest play within 90 days)
+        whose latest core for that platform is this one. `share` is the core's fraction of the
+        platform's active players, from 0 to 1.
+      responses:
+        '200':
+          description: Per core.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    additionalProperties:
+                      type: object
+                      required: [players, share]
+                      properties:
+                        players: { type: integer, minimum: 1 }
+                        share: { type: number, minimum: 0, maximum: 1 }
+              example:
+                data:
+                  agg23.SNES: { players: 2, share: 0.667 }
+
+  /usage/games:
+    get:
+      operationId: listTopGames
+      tags: [usage]
+      summary: Most played games per platform
+      description: |
+        Cached 10 minutes. Up to 20 games per platform among active players. A game appears only once
+        3 players have it. Names that differ only in case or file extension count as one game.
+      responses:
+        '200':
+          description: Per platform, most played first.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    additionalProperties:
+                      type: array
+                      items:
+                        type: object
+                        required: [game, players]
+                        properties:
+                          game: { type: string }
+                          players: { type: integer, minimum: 3 }
+              example:
+                data:
+                  snes: [{ game: F-Zero, players: 4 }]
+
+  /usage/plays:
+    get:
+      operationId: listPlays
+      tags: [usage]
+      summary: Every stored play, without who played it
+      description: |
+        The newest play for each player and platform. Rows have no player id, so they can't be grouped
+        by person. Sorted by platform, core, day, game and version, 1000 rows per page. All pages come
+        from one snapshot, rebuilt every 10 minutes and identified by `as_of`. If `as_of` changes
+        between pages, the list was rebuilt while you were paging.
+      parameters:
+        - name: page
+          in: query
+          required: false
+          schema: { type: integer, minimum: 1, maximum: 999999, default: 1 }
+      responses:
+        '200':
+          description: One page.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, page, pages, total, next, as_of]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/Play' }
+                  page: { type: integer }
+                  pages: { type: integer }
+                  total: { type: integer }
+                  next: { type: [integer, 'null'], description: 'The next page number, or null on the last page.' }
+                  as_of: { type: string, format: date-time }
+        '400': { $ref: '#/components/responses/Error' }
+
+components:
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error: { type: string }
+    Question:
+      type: object
+      required: [key, label, prompt, weight, choices]
+      properties:
+        key: { type: string, example: rating }
+        label: { type: string }
+        prompt: { type: string }
+        weight: { type: number }
+        choices:
+          type: array
+          items:
+            type: object
+            required: [key, label, score]
+            properties:
+              key: { type: string, example: '5' }
+              label: { type: string }
+              score: { type: [number, 'null'] }
+    Tally:
+      type: object
+      required: [n, tally]
+      properties:
+        n: { type: integer, description: Number of people who rated the core. }
+        tally:
+          type: object
+          description: Question key → choice key → count.
+          additionalProperties:
+            type: object
+            additionalProperties: { type: integer }
+    Score:
+      type: object
+      required: [n, score, questions]
+      properties:
+        n: { type: integer }
+        score: { type: [number, 'null'], minimum: 1, maximum: 5 }
+        questions:
+          type: object
+          description: Question key → count per choice key, plus `total`.
+          additionalProperties:
+            type: object
+            additionalProperties: { type: integer }
+    Play:
+      type: object
+      required: [platform_id, core_id, core_version, game, played_on]
+      properties:
+        platform_id: { type: string }
+        core_id: { type: string }
+        core_version: { type: string, description: The inventory's version when reported. }
+        game: { type: string, description: 'File name, or `""` until 3 players have the game.' }
+        played_on: { type: [string, 'null'], format: date, description: 'UTC date, usually approximate (see POST /usage).' }
+  responses:
+    Ok:
+      description: Done.
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [ok]
+            properties:
+              ok: { type: boolean, const: true }
+    Error:
+      description: Bad request.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
