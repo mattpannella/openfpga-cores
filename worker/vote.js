@@ -276,17 +276,13 @@ const byFields = (...keys) => (a, b) => {
   return 0;
 };
 
-// Every stored play, unlinkable: no reporter, the day only, and a game only once MIN_GAME_PLAYERS players have it.
+// Every stored play as stored, except the reporter (rows can't be grouped by person) and the time (day only).
 // Sorted by content, never by row order, which would put one reporter's plays next to each other.
 async function plays(env) {
   const { results } = await env.DB.prepare(
-    `SELECT reporter, platform_id, core_id, core_version, game, played_at FROM plays`).all();
-  const gameKey = (r) => `${r.platform_id}|${r.game.replace(/\.[A-Za-z0-9]{1,5}$/, '').toLowerCase()}`;
-  const players = new Map();
-  for (const r of results) if (r.game) (players.get(gameKey(r)) || players.set(gameKey(r), new Set()).get(gameKey(r))).add(r.reporter);
+    `SELECT platform_id, core_id, core_version, game, played_at FROM plays`).all();
   return results.map((r) => ({
-    platform_id: r.platform_id, core_id: r.core_id, core_version: r.core_version,
-    game: r.game && players.get(gameKey(r)).size >= MIN_GAME_PLAYERS ? r.game : '',
+    platform_id: r.platform_id, core_id: r.core_id, core_version: r.core_version, game: r.game,
     played_on: r.played_at == null ? null : new Date(r.played_at * 1000).toISOString().slice(0, 10),
   })).sort(byFields('platform_id', 'core_id', 'played_on', 'game', 'core_version'));
 }

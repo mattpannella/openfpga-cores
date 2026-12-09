@@ -339,7 +339,7 @@ components:
         platform_id: { type: string }
         core_id: { type: string }
         core_version: { type: string, description: The inventory's version when reported. }
-        game: { type: string, description: 'File name, or `""` until 3 players have the game.' }
+        game: { type: string, description: 'File name as reported; `""` when the record had no game.' }
         played_on: { type: [string, 'null'], format: date, description: 'UTC date, usually approximate (see POST /usage).' }
   responses:
     Ok:
