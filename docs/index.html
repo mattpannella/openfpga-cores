@@ -46,9 +46,14 @@
     <h1 class="mb-1">Analogue Pocket</h1>
     <p class="text-body-secondary">
       Every core from the <a href="https://openfpga-library.github.io/analogue-pocket/" target="_blank" rel="noopener">openFPGA inventory</a>.
-      Tap a star to rate a core; tap the same star again to take it back. No account needed. One rating per core per network address.
+      Tap a star to rate a core
     </p>
     <div id="alert" class="alert alert-warning d-none" role="alert"></div>
+
+    <section id="stats" class="mb-4 d-none">
+      <h2 class="h4">Popular cores</h2>
+      <ol id="top-cores" class="mb-0"></ol>
+    </section>
 
     <div class="row g-3 mb-3">
       <div class="col-md-6">
@@ -110,11 +115,11 @@
       <h2 class="h4">API</h2>
       <p class="text-body-secondary">Anyone can read these. They return JSON and can be a few minutes old.</p>
       <ul class="small">
-        <li><code id="api-questions">/ratings/questions</code> — the rating question and its five choices.</li>
-        <li><code id="api-votes">/ratings</code> — how many of each star rating per core.</li>
-        <li><code id="api-scores">/ratings/scores</code> — the average rating and count per core.</li>
-        <li><code id="api-popularity">/usage/cores</code> — how many Pocket owners last played each platform on each core.</li>
-        <li><code id="api-games">/usage/games</code> — the most played games per platform.</li>
+        <li><code id="api-questions">/ratings/questions</code>: the rating question and its five choices.</li>
+        <li><code id="api-votes">/ratings</code>: how many of each star rating per core.</li>
+        <li><code id="api-scores">/ratings/scores</code>: the average rating and count per core.</li>
+        <li><code id="api-popularity">/usage/cores</code>: how many Pocket owners last played each platform on each core.</li>
+        <li><code id="api-games">/usage/games</code>: the most played games per platform.</li>
       </ul>
     </section>
   </main>

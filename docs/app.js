@@ -60,6 +60,21 @@ async function load() {
   rescoreAll();
   fillControls();
   render();
+  renderTopCores();
+}
+
+// Demo of the usage data: the cores with the most active players.
+function renderTopCores() {
+  const byId = new Map(state.cores.map((c) => [c.identifier, c]));
+  const top = Object.entries(state.popularity)
+    .sort(([a, x], [b, y]) => y.players - x.players || a.localeCompare(b))
+    .slice(0, 10);
+  if (!top.length) return;
+  $('top-cores').innerHTML = top.map(([id, p]) => {
+    const core = byId.get(id);
+    return `<li>${escape(core ? platformName(core) : p.platform_id)} <span class="text-body-secondary">${escape(id)}</span>: ${p.players} player${p.players === 1 ? '' : 's'}</li>`;
+  }).join('');
+  $('stats').classList.remove('d-none');
 }
 
 function rescoreAll() {
@@ -92,7 +107,7 @@ function filters() {
 function scoreBadge(coreId) {
   const s = state.scores[coreId];
   if (!state.voting) return '';
-  if (s?.score == null) return '<span class="badge text-bg-light score-badge" title="No ratings yet">—</span>';
+  if (s?.score == null) return '<span class="badge text-bg-light score-badge" title="No ratings yet">-</span>';
   return `<span class="badge text-bg-warning score-badge" title="Average of ${s.n} rating${s.n === 1 ? '' : 's'}"><i class="bi bi-star-fill"></i> ${s.score.toFixed(1)} <span class="fw-normal">(${s.n})</span></span>`;
 }
 
