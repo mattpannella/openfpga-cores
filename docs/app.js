@@ -22,7 +22,7 @@ async function getJson(url, init) {
 }
 
 async function sendVote(coreId, question, choice) {
-  const response = await fetch(`${VOTES}/vote`, {
+  const response = await fetch(`${VOTES}/ratings`, {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ core_id: coreId, question, choice }),
   });
@@ -46,15 +46,15 @@ async function load() {
       return;
     }
   }
-  const popularity = VOTES ? getJson(`${VOTES}/popularity`).then((r) => r.data, () => ({})) : Promise.resolve({});
+  const popularity = VOTES ? getJson(`${VOTES}/usage/cores`).then((r) => r.data, () => ({})) : Promise.resolve({});
   if (state.voting) {
     try {
       const [questions, votes] = await Promise.all([
-        getJson(`${VOTES}/questions`), getJson(`${VOTES}/votes`, { cache: 'no-cache' }),
+        getJson(`${VOTES}/ratings/questions`), getJson(`${VOTES}/ratings`, { cache: 'no-cache' }),
       ]);
       state.questions = questions.data;
       state.votes = votes.data;
-      state.mine = (await getJson(`${VOTES}/mine`, { cache: 'no-store' }).catch(() => ({ data: {} }))).data;
+      state.mine = (await getJson(`${VOTES}/ratings/mine`, { cache: 'no-store' }).catch(() => ({ data: {} }))).data;
     } catch (e) {
       state.voting = false;
       warn(`Voting is unavailable right now (${e.message}). Showing the core list only.`);
@@ -80,7 +80,8 @@ function fillControls() {
     const id = 'cat-' + c.toLowerCase().replace(/\W+/g, '-');
     return `<input id="${id}" type="checkbox" class="btn-check" name="category" value="${escape(c)}" autocomplete="off"><label class="btn btn-outline-secondary" for="${id}">${escape(c)}</label>`;
   }).join('');
-  for (const code of ['questions', 'votes', 'scores', 'popularity', 'games']) $(`api-${code}`).textContent = `${VOTES || '(vote service not configured)'}/${code}`;
+  const paths = { questions: 'ratings/questions', votes: 'ratings', scores: 'ratings/scores', popularity: 'usage/cores', games: 'usage/games' };
+  for (const [code, path] of Object.entries(paths)) $(`api-${code}`).textContent = `${VOTES || '(vote service not configured)'}/${path}`;
 }
 
 function filters() {

@@ -6,8 +6,8 @@ const INVENTORY_URL = 'https://openfpga-library.github.io/analogue-pocket/api/v2
 export const ALLOWED_ORIGINS = ['https://mattpannella.github.io', 'https://openfpga-library.github.io'];
 export const HOURLY_LIMIT = 45;
 const READ_CACHE = 30, QUESTIONS_CACHE = 300, POPULARITY_CACHE = 600;
-export const MAX_PLAYS = 200, GAME_LENGTH = 120, ACTIVE_DAYS = 90;
-export const MIN_GAME_PLAYERS = 3, TOP_GAMES = 20;
+export const GAME_LENGTH = 120, ACTIVE_DAYS = 90;
+export const MIN_GAME_PLAYERS = 3, TOP_GAMES = 20, PLAYS_PAGE = 1000;
 const CORES_TTL = 600000, CORES_RETRY = 30000;
 
 const json = (body, status = 200, headers = {}) =>
@@ -146,67 +146,114 @@ async function vote(request, env, voter, fetchImpl, now) {
   return null;
 }
 
-// Body: { plays: [{ core_id, game?, played_at? }] }; latest played_at per platform wins.
-const gameName = (g) => g.split(/[\\/]/).pop().replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, GAME_LENGTH);
+// The Pocket's recent.bin: fixed 340-byte records, newest first, no timestamps.
+// Each is four NUL-padded strings: platform folder, core author, core name, game path.
+export const RECORD_SIZE = 340, MAX_RECORDS = 32;
+const FIELDS = [['platform', 0, 16], ['author', 16, 32], ['name', 48, 32], ['path', 80, 260]];
+const utf8 = new TextDecoder('utf-8', { fatal: true });
 
-async function report(request, env, reporter, fetchImpl, now) {
-  let body;
-  try { body = await request.json(); } catch (e) { return 'bad request'; }
-  const list = body && typeof body === 'object' ? body.plays : null;
-  if (!Array.isArray(list) || !list.length) return 'plays must be a non-empty list';
-  if (list.length > MAX_PLAYS) return `at most ${MAX_PLAYS} plays`;
+// Records in file order, empty slots skipped; a string for anything malformed.
+export function parseRecent(bytes) {
+  if (!bytes.length || bytes.length % RECORD_SIZE) return `the file must be whole ${RECORD_SIZE}-byte records`;
+  if (bytes.length > RECORD_SIZE * MAX_RECORDS) return `at most ${MAX_RECORDS} records`;
+  const records = [];
+  for (let at = 0; at < bytes.length; at += RECORD_SIZE) {
+    const record = {};
+    for (const [key, offset, size] of FIELDS) {
+      const field = bytes.subarray(at + offset, at + offset + size);
+      const end = field.indexOf(0) < 0 ? size : field.indexOf(0);
+      if (field.subarray(end).some((b) => b)) return 'unexpected bytes after a string';
+      try { record[key] = utf8.decode(field.subarray(0, end)); } catch (e) { return 'a string is not UTF-8'; }
+    }
+    if (!record.author && !record.name && !record.path) continue;   // unused slot
+    if (!record.author || !record.name) return 'a record has no core';
+    records.push({ core_id: `${record.author}.${record.name}`, game: record.path });
+  }
+  return records.length ? records : 'the file lists no games';
+}
+
+const clip = (text, n) => [...text].slice(0, n).join('');   // code points, so a character is never split
+const gameName = (g) => clip(g.split(/[\\/]/).pop().replace(/[\u0000-\u001f\u007f]/g, '').trim(), GAME_LENGTH);
+const ISO_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})$/;
+
+// Body: recent.bin as is. ?played_at=<ISO 8601 with zone> dates the newest play; defaults to now.
+async function report(request, url, env, reporter, fetchImpl, now) {
+  const seconds = Math.floor(now / 1000);
+  let playedAt = seconds;
+  const stamp = url.searchParams.get('played_at');
+  if (stamp != null) {
+    const at = ISO_TIME.test(stamp) ? Math.floor(Date.parse(stamp) / 1000) : NaN;
+    if (!Number.isFinite(at)) return 'played_at must be an ISO 8601 time with a zone, like 2026-12-08T20:00:00Z';
+    playedAt = Math.min(at, seconds);   // a fast clock can't date plays in the future
+  }
+  if (Number(request.headers.get('Content-Length')) > RECORD_SIZE * MAX_RECORDS) return `at most ${MAX_RECORDS} records`;
+  const records = parseRecent(new Uint8Array(await request.arrayBuffer()));
+  if (typeof records === 'string') return records;
 
   const known = await knownCores(fetchImpl, now);
   if (!known) return { error: 'The core list is unavailable; try again shortly.', status: 503 };
-  const seconds = Math.floor(now / 1000), byPlatform = new Map(), ignored = [];
-  for (const p of list) {
-    if (!p || typeof p !== 'object' || typeof p.core_id !== 'string') return 'each play needs a core_id';
-    if (p.game != null && typeof p.game !== 'string') return 'game must be a string';
-    const core = known.get(p.core_id);
-    if (!core?.platform_id) { ignored.push(p.core_id); continue; }   // sideloaded or renamed cores
-    const at = typeof p.played_at === 'string' ? Math.floor(Date.parse(p.played_at) / 1000) : NaN;
-    const play = { ...core, core_id: p.core_id, game: gameName(p.game || ''), played_at: Number.isFinite(at) && at <= seconds + 60 ? at : null };
-    const kept = byPlatform.get(core.platform_id);
-    if (!kept || (play.played_at ?? -Infinity) >= (kept.played_at ?? -Infinity)) byPlatform.set(core.platform_id, play);
+  // Newest first, so the first record per platform is the one kept.
+  const byPlatform = new Map(), ignored = [];
+  for (const [i, r] of records.entries()) {
+    const core = known.get(r.core_id);
+    if (!core?.platform_id) { if (!ignored.includes(r.core_id)) ignored.push(r.core_id); continue; }   // sideloaded or renamed cores
+    if (byPlatform.has(core.platform_id)) continue;
+    byPlatform.set(core.platform_id, { ...core, core_id: r.core_id, game: gameName(r.game), newest: i === 0 ? 1 : 0 });   // an unknown first record dates nothing
   }
   if (!byPlatform.size) return 'none of these cores are in the inventory';
 
-  // One statement, so parallel reports can't both pass.
-  const claim = await env.DB.prepare(
+  // One batch, which D1 runs as a transaction: the claim, then writes that only happen if the claim is this request's.
+  // The claim is one statement, so parallel reports can't both pass. Its time carries a random fraction of a second,
+  // so a refused request can't mistake another request's claim from the same second for its own.
+  const token = seconds + Math.random();
+  const claim = env.DB.prepare(
     `INSERT INTO reporters (reporter, reported_at, created_at) VALUES (?, ?, ?)
      ON CONFLICT (reporter) DO UPDATE SET reported_at = excluded.reported_at WHERE reporters.reported_at <= ?`)
-    .bind(reporter, seconds, seconds, seconds - 3600).run();
-  if (!claim.meta.changes) return { error: 'One report an hour; try again later.', status: 429 };
-
-  // Skip unchanged rows to save writes.
-  await env.DB.batch([...byPlatform.values()].map((p) => env.DB.prepare(
-    `INSERT INTO plays (reporter, platform_id, core_id, core_version, game, played_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)
-     ON CONFLICT (reporter, platform_id) DO UPDATE SET core_id = excluded.core_id, core_version = excluded.core_version,
-       game = excluded.game, played_at = excluded.played_at, updated_at = excluded.updated_at
-     WHERE plays.core_id IS NOT excluded.core_id OR plays.core_version IS NOT excluded.core_version
-        OR plays.game IS NOT excluded.game OR plays.played_at IS NOT excluded.played_at`)
-    .bind(reporter, p.platform_id, p.core_id, p.version, p.game, p.played_at, seconds)));
+    .bind(reporter, token, seconds, seconds - 3600);
+  // Every row is dated with the report's time. The file has no times of its own, so an older record that is
+  // unchanged since an earlier report keeps the time it was first seen; the newest record always takes the new time.
+  // Unchanged rows are skipped to save writes.
+  const writes = [...byPlatform.values()].map((p) => env.DB.prepare(
+    `INSERT INTO plays (reporter, platform_id, core_id, core_version, game, played_at, updated_at)
+     SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7 WHERE EXISTS (SELECT 1 FROM reporters WHERE reporter = ?1 AND reported_at = ?9)
+     ON CONFLICT (reporter, platform_id) DO UPDATE SET core_id = excluded.core_id, core_version = excluded.core_version, game = excluded.game,
+       played_at = CASE WHEN ?8 OR plays.core_id IS NOT excluded.core_id OR plays.game IS NOT excluded.game
+                        OR plays.played_at IS NULL THEN excluded.played_at ELSE plays.played_at END,
+       updated_at = excluded.updated_at
+     WHERE plays.core_id IS NOT excluded.core_id OR plays.core_version IS NOT excluded.core_version OR plays.game IS NOT excluded.game
+        OR plays.played_at IS NULL OR (?8 AND plays.played_at IS NOT excluded.played_at)`)
+    .bind(reporter, p.platform_id, p.core_id, p.version, p.game, playedAt, seconds, p.newest, token));
+  const [claimed] = await env.DB.batch([claim, ...writes]);
+  if (!claimed.meta.changes) return { error: 'One report an hour; try again later.', status: 429 };
   return { ignored };
 }
+
+// Reporters whose newest play is within ACTIVE_DAYS.
+const ACTIVE = `SELECT reporter FROM plays GROUP BY reporter HAVING MAX(played_at) > ?`;
 
 // Active players whose latest core for the platform is this one, and their share.
 async function popularity(env, now) {
   const { results } = await env.DB.prepare(
     `SELECT p.platform_id, p.core_id, COUNT(*) AS players
-     FROM plays p JOIN reporters r ON r.reporter = p.reporter
-     WHERE r.reported_at > ?
+     FROM plays p WHERE p.reporter IN (${ACTIVE})
      GROUP BY p.platform_id, p.core_id`).bind(Math.floor(now / 1000) - ACTIVE_DAYS * 86400).all();
   const totals = {};
   for (const r of results) totals[r.platform_id] = (totals[r.platform_id] || 0) + r.players;
-  return Object.fromEntries(results.map((r) => [r.core_id, { players: r.players, share: Math.round((1000 * r.players) / totals[r.platform_id]) / 1000 }]));
+  // Per core, summed over platforms in case the inventory moved a core between platforms.
+  const byCore = {};
+  for (const r of results) {
+    const c = (byCore[r.core_id] ||= { players: 0, of: 0 });
+    c.players += r.players; c.of += totals[r.platform_id];
+  }
+  return Object.fromEntries(Object.entries(byCore).map(([id, c]) => [id, { players: c.players, share: Math.round((1000 * c.players) / c.of) / 1000 }]));
 }
 
 // Top games per platform; a game with fewer than MIN_GAME_PLAYERS players stays private.
 async function games(env, now) {
   const { results } = await env.DB.prepare(
     `SELECT p.platform_id, p.game, COUNT(*) AS players
-     FROM plays p JOIN reporters r ON r.reporter = p.reporter
-     WHERE r.reported_at > ? AND p.game != ''
+     FROM plays p
+     WHERE p.reporter IN (${ACTIVE}) AND p.game != ''
      GROUP BY p.platform_id, p.game`).bind(Math.floor(now / 1000) - ACTIVE_DAYS * 86400).all();
   // Merge case and extension variants under the commonest spelling.
   const merged = new Map();
@@ -223,6 +270,33 @@ async function games(env, now) {
   return out;
 }
 
+// Code-unit order, field by field, over every field returned: rows that tie are identical.
+const byFields = (...keys) => (a, b) => {
+  for (const k of keys) { const x = a[k] ?? '', y = b[k] ?? ''; if (x !== y) return x < y ? -1 : 1; }
+  return 0;
+};
+
+// Every stored play, unlinkable: no reporter, the day only, and a game only once MIN_GAME_PLAYERS players have it.
+// Sorted by content, never by row order, which would put one reporter's plays next to each other.
+async function plays(env) {
+  const { results } = await env.DB.prepare(
+    `SELECT reporter, platform_id, core_id, core_version, game, played_at FROM plays`).all();
+  const gameKey = (r) => `${r.platform_id}|${r.game.replace(/\.[A-Za-z0-9]{1,5}$/, '').toLowerCase()}`;
+  const players = new Map();
+  for (const r of results) if (r.game) (players.get(gameKey(r)) || players.set(gameKey(r), new Set()).get(gameKey(r))).add(r.reporter);
+  return results.map((r) => ({
+    platform_id: r.platform_id, core_id: r.core_id, core_version: r.core_version,
+    game: r.game && players.get(gameKey(r)).size >= MIN_GAME_PLAYERS ? r.game : '',
+    played_on: r.played_at == null ? null : new Date(r.played_at * 1000).toISOString().slice(0, 10),
+  })).sort(byFields('platform_id', 'core_id', 'played_on', 'game', 'core_version'));
+}
+
+// Paths from before /ratings and /usage; remove once nothing calls them.
+const OLD_PATHS = {
+  '/questions': '/ratings/questions', '/votes': '/ratings', '/vote': '/ratings', '/scores': '/ratings/scores', '/mine': '/ratings/mine',
+  '/popularity': '/usage/cores', '/games': '/usage/games', '/plays': '/usage',
+};
+
 // Origin + path only, so a query string can't bypass the cache.
 const cacheKey = (url) => new Request(new URL(url).origin + new URL(url).pathname);
 
@@ -230,20 +304,28 @@ const cacheKey = (url) => new Request(new URL(url).origin + new URL(url).pathnam
 const memory = new WeakMap();   // env.DB -> Map(url -> { until, data })
 const remembered = (env) => memory.get(env.DB) || memory.set(env.DB, new Map()).get(env.DB);
 
-async function cached(ctx, env, url, seconds, produce, cors, now) {
-  const cache = globalThis.caches?.default;
-  const key = cacheKey(url);
-  const hit = cache && await cache.match(key);
-  if (hit) return hit;
+// Memory cache entry for this instance; concurrent misses share one promise, and a failure is not kept.
+function remember(env, key, seconds, now, produce) {
   const mem = remembered(env);
-  let entry = mem.get(key.url);
+  let entry = mem.get(key);
   if (!entry || entry.until <= now) {
     entry = { until: now + seconds * 1000, data: produce() };
-    mem.set(key.url, entry);
-    entry.data.catch(() => { if (mem.get(key.url) === entry) mem.delete(key.url); });
+    mem.set(key, entry);
+    entry.data.catch(() => { if (mem.get(key) === entry) mem.delete(key); });
   }
-  const response = json({ data: await entry.data }, 200, { ...cors, 'Cache-Control': `public, max-age=${seconds}` });
-  if (cache) ctx.waitUntil(cache.put(key, response.clone()));
+  return entry.data;
+}
+
+// `key` is the full URL to cache under; callers decide which query parameters, if any, belong in it.
+// The response body is { data }, or what `body` makes of the result.
+async function cached(ctx, env, key, seconds, produce, cors, now, body = (data) => ({ data })) {
+  const cache = globalThis.caches?.default;
+  const request = new Request(key);
+  const hit = cache && await cache.match(request);
+  if (hit) return hit;
+  const result = await remember(env, key, seconds, now, produce);
+  const response = json(body(result), 200, { ...cors, 'Cache-Control': `public, max-age=${seconds}` });
+  if (cache) ctx.waitUntil(cache.put(request, response.clone()));
   return response;
 }
 
@@ -251,19 +333,33 @@ export default {
   // deps are injected by tests; Cloudflare passes three arguments.
   async fetch(request, env, ctx, deps = {}) {
     const fetchImpl = deps.fetchImpl || fetch, now = deps.now ? deps.now() : Date.now();
-    const url = new URL(request.url), path = url.pathname.replace(/\/+$/, '') || '/';
+    const url = new URL(request.url), given = url.pathname.replace(/\/+$/, '') || '/';
+    const path = OLD_PATHS[given] || given, canonical = new URL(path, url).toString();   // aliases share one cache entry
     const read = corsFor(request, env, false);
 
     if (request.method === 'OPTIONS') {
       return new Response(null, { status: 204, headers: corsFor(request, env, true) || read });
     }
     if (request.method === 'GET') {
-      if (path === '/questions') return cached(ctx, env, url.toString(), QUESTIONS_CACHE, () => questions(env), read, now);
-      if (path === '/votes') return cached(ctx, env, url.toString(), READ_CACHE, () => votes(env), read, now);
-      if (path === '/scores') return cached(ctx, env, url.toString(), READ_CACHE, async () => scoreAll(await questions(env), await votes(env)), read, now);
-      if (path === '/games') return cached(ctx, env, url.toString(), POPULARITY_CACHE, () => games(env, now), read, now);
-      if (path === '/popularity') return cached(ctx, env, url.toString(), POPULARITY_CACHE, () => popularity(env, now), read, now);
-      if (path === '/mine') {
+      if (path === '/ratings/questions') return cached(ctx, env, canonical, QUESTIONS_CACHE, () => questions(env), read, now);
+      if (path === '/ratings') return cached(ctx, env, canonical, READ_CACHE, () => votes(env), read, now);
+      if (path === '/ratings/scores') return cached(ctx, env, canonical, READ_CACHE, async () => scoreAll(await questions(env), await votes(env)), read, now);
+      if (path === '/usage/games') return cached(ctx, env, canonical, POPULARITY_CACHE, () => games(env, now), read, now);
+      if (path === '/usage/plays') {
+        const given = url.searchParams.get('page') ?? '1';
+        if (!/^[1-9]\d{0,5}$/.test(given)) return fail('page must be a whole number from 1', 400, read);
+        const page = Number(given);
+        // Every page is cut from one cached snapshot of the sorted list, so pages agree with each other.
+        return cached(ctx, env, `${canonical}?page=${page}`, POPULARITY_CACHE, async () => {
+          const { rows: all, as_of } = await remember(env, `${canonical}#all`, POPULARITY_CACHE, now,
+            async () => ({ rows: await plays(env), as_of: new Date(now).toISOString() }));
+          const pages = Math.max(1, Math.ceil(all.length / PLAYS_PAGE));
+          // as_of names the snapshot: if it differs between pages, the list changed while a client was paging.
+          return { data: all.slice((page - 1) * PLAYS_PAGE, page * PLAYS_PAGE), page, pages, total: all.length, next: page < pages ? page + 1 : null, as_of };
+        }, read, now, (result) => result);
+      }
+      if (path === '/usage/cores') return cached(ctx, env, canonical, POPULARITY_CACHE, () => popularity(env, now), read, now);
+      if (path === '/ratings/mine') {
         const cors = corsFor(request, env, true);
         if (!cors) return fail('origin not allowed', 403, read);
         const voter = await voterOf(request, env);
@@ -271,7 +367,7 @@ export default {
         return json({ data: await mine(env, voter) }, 200, { ...cors, 'Cache-Control': 'no-store' });
       }
     }
-    if (request.method === 'POST' && path === '/vote') {
+    if (request.method === 'POST' && path === '/ratings') {
       const cors = corsFor(request, env, true);
       if (!cors) return fail('origin not allowed', 403, read);
       const voter = await voterOf(request, env);
@@ -279,26 +375,24 @@ export default {
       const problem = await vote(request, env, voter, fetchImpl, now);
       if (problem) return typeof problem === 'string' ? fail(problem, 400, cors) : fail(problem.error, problem.status, cors);
       const cache = globalThis.caches?.default;
-      for (const p of ['/votes', '/scores']) {
+      for (const p of ['/ratings', '/ratings/scores']) {
         const key = cacheKey(new URL(p, url));
         remembered(env).delete(key.url);   // this instance only
         if (cache) await cache.delete(key);
       }
       return json({ ok: true }, 200, { ...cors, 'Cache-Control': 'no-store' });
     }
-    if (path === '/plays' && (request.method === 'POST' || request.method === 'DELETE')) {
+    if (path === '/usage' && (request.method === 'POST' || request.method === 'DELETE')) {
       const noStore = { 'Cache-Control': 'no-store' };
       if (request.headers.get('Origin')) return fail('play reports come from updaters, not browsers', 403, noStore);
       const reporter = await voterOf(request, env);
       if (!reporter) return fail('reporting is not configured', 503, noStore);
       if (request.method === 'DELETE') {
-        await env.DB.batch([
-          env.DB.prepare('DELETE FROM plays WHERE reporter = ?').bind(reporter),
-          env.DB.prepare('DELETE FROM reporters WHERE reporter = ?').bind(reporter),
-        ]);
+        // The reporters row stays: it holds only the last report time, which the hourly limit needs.
+        await env.DB.prepare('DELETE FROM plays WHERE reporter = ?').bind(reporter).run();
         return json({ ok: true }, 200, noStore);
       }
-      const result = await report(request, env, reporter, fetchImpl, now);
+      const result = await report(request, url, env, reporter, fetchImpl, now);
       if (typeof result === 'string') return fail(result, 400, noStore);
       if (result.error) return fail(result.error, result.status, noStore);
       return json({ ok: true, ignored: result.ignored }, 200, noStore);
