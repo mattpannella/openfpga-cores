@@ -22,7 +22,7 @@ The full spec is in [`openapi.yaml`](openapi.yaml) (OpenAPI 3.1). Open it in [Sw
 |---|---|---|
 | `POST /usage` | report usage: send `recent.bin` as the body, with optional `?played_at=<ISO 8601 time with zone>` (defaults to now). Updaters only, once an hour | |
 | `DELETE /usage` | delete the caller's plays | |
-| `GET /usage/cores` | active players per core, and each core's share of its platform (active = played in the last 90 days) | 10 min |
+| `GET /usage/cores` | active players per core, with its `platform_id` and its share of that platform (active = played in the last 90 days) | 10 min |
 | `GET /usage/games` | top 20 games per platform; a game appears only once 3 players have it | 10 min |
 | `GET /usage/plays?page=1` | every stored play, with no player id, 1000 per page | 10 min |
 

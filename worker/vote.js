@@ -236,13 +236,16 @@ async function popularity(env, now) {
      GROUP BY p.platform_id, p.core_id`).bind(Math.floor(now / 1000) - ACTIVE_DAYS * 86400).all();
   const totals = {};
   for (const r of results) totals[r.platform_id] = (totals[r.platform_id] || 0) + r.players;
-  // Per core, summed over platforms in case the inventory moved a core between platforms.
+  // Per core, summed over platforms in case the inventory moved a core between platforms;
+  // platform_id is the one with the most players; a tie goes to the first by name, so the answer is stable.
   const byCore = {};
   for (const r of results) {
-    const c = (byCore[r.core_id] ||= { players: 0, of: 0 });
+    const c = (byCore[r.core_id] ||= { players: 0, of: 0, platform_id: r.platform_id, top: 0 });
     c.players += r.players; c.of += totals[r.platform_id];
+    if (r.players > c.top || (r.players === c.top && r.platform_id < c.platform_id)) Object.assign(c, { platform_id: r.platform_id, top: r.players });
   }
-  return Object.fromEntries(Object.entries(byCore).map(([id, c]) => [id, { players: c.players, share: Math.round((1000 * c.players) / c.of) / 1000 }]));
+  return Object.fromEntries(Object.entries(byCore).map(([id, c]) =>
+    [id, { platform_id: c.platform_id, players: c.players, share: Math.round((1000 * c.players) / c.of) / 1000 }]));
 }
 
 // Top games per platform; a game with fewer than MIN_GAME_PLAYERS players stays private.

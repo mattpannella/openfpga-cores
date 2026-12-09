@@ -197,7 +197,7 @@ paths:
       description: |
         Cached 10 minutes. For each core, the number of active players (newest play within 90 days)
         whose latest core for that platform is this one. `share` is the core's fraction of the
-        platform's active players, from 0 to 1.
+        platform's active players, from 0 to 1. Group by `platform_id` to rank cores per platform.
       responses:
         '200':
           description: Per core.
@@ -211,13 +211,14 @@ paths:
                     type: object
                     additionalProperties:
                       type: object
-                      required: [players, share]
+                      required: [platform_id, players, share]
                       properties:
+                        platform_id: { type: string, description: 'The platform its players use it for. If a core was reported under more than one platform, the one with the most players.' }
                         players: { type: integer, minimum: 1 }
                         share: { type: number, minimum: 0, maximum: 1 }
               example:
                 data:
-                  agg23.SNES: { players: 2, share: 0.667 }
+                  agg23.SNES: { platform_id: snes, players: 2, share: 0.667 }
 
   /usage/games:
     get:
