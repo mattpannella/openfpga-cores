@@ -140,7 +140,6 @@ function card(core) {
     <div class="card-body">
       <h5 class="card-title d-flex justify-content-between align-items-start gap-2"><span>${escape(platformName(core))}</span>${scoreBadge(core.identifier)}</h5>
       <h6 class="card-subtitle mb-2 text-body-secondary">${escape(core.identifier)}</h6>
-      ${g?.description ? `<p class="card-text small">${escape(g.description)}</p>` : ''}
       <p class="card-text"><a class="d-flex align-items-center text-muted text-decoration-none" href="https://github.com/${escape(repo.owner)}" target="_blank" rel="noopener"><img class="author-icon rounded-2 me-2" src="${INVENTORY}/assets/images/authors/${encodeURIComponent(core.identifier)}.png" alt="" loading="lazy" onerror="this.remove()"><span>${escape(author(core))}</span></a></p>
       <div class="d-flex flex-wrap gap-1 mb-2"><span class="badge bg-secondary">${escape(category(core))}</span>${flagBadges(core)}</div>
       <div class="facts text-body-secondary d-flex flex-wrap gap-3">${facts.join('')}</div>
