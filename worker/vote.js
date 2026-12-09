@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { scoreAll } from '../docs/lib/score.js';
 
-export const CORES_URL = 'https://mattpannella.github.io/openfpga-cores/cores.json';
-const INVENTORY_URL = 'https://openfpga-library.github.io/analogue-pocket/api/v2/cores.json';   // fallback
+export const INVENTORY_URL = 'https://openfpga-library.github.io/analogue-pocket/api/v2/cores.json';
 export const ALLOWED_ORIGINS = ['https://mattpannella.github.io', 'https://openfpga-library.github.io'];
 export const HOURLY_LIMIT = 45;
 const READ_CACHE = 30, QUESTIONS_CACHE = 300, POPULARITY_CACHE = 600;
@@ -44,15 +43,13 @@ let cores = { at: 0, byId: null };
 async function knownCores(fetchImpl, now, wanted = '') {
   const unknown = cores.byId && wanted && !cores.byId.has(wanted);
   if (now - cores.at < (unknown ? CORES_RETRY : cores.byId ? CORES_TTL : CORES_RETRY)) return cores.byId;
-  for (const source of [CORES_URL, INVENTORY_URL]) {
-    try {
-      const response = await fetchImpl(source, { headers: { 'User-Agent': 'openfpga-cores-votes' } });
-      if (!response.ok) continue;
+  try {
+    const response = await fetchImpl(INVENTORY_URL, { headers: { 'User-Agent': 'openfpga-cores-votes' } });
+    if (response.ok) {
       const { data } = await response.json();
       cores.byId = new Map(data.map((c) => [c.identifier, { version: String(c.version || ''), platform_id: String(c.platform_id || '') }]));
-      break;
-    } catch (e) { /* try the next source, else keep the last list */ }
-  }
+    }
+  } catch (e) { /* keep the last list */ }
   cores.at = now;
   return cores.byId;
 }

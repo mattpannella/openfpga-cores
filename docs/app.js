@@ -37,14 +37,10 @@ function warn(text) {
 
 async function load() {
   try {
-    state.cores = (await getJson('cores.json')).data;
+    state.cores = (await getJson(`${INVENTORY}/api/v2/cores.json`)).data;
   } catch (e) {
-    try {
-      state.cores = (await getJson(`${INVENTORY}/api/v2/cores.json`)).data;
-    } catch (e2) {
-      warn(`Couldn't load the core list: ${e2.message}`);
-      return;
-    }
+    warn(`Couldn't load the core list: ${e.message}`);
+    return;
   }
   const popularity = VOTES ? getJson(`${VOTES}/usage/cores`).then((r) => r.data, () => ({})) : Promise.resolve({});
   if (state.voting) {
@@ -89,7 +85,7 @@ function filters() {
     q: $('search').value,
     categories: [...document.querySelectorAll('input[name=category]:checked')].map((i) => i.value),
     platform: $('platform').value, author: $('author').value,
-    voted: $('flag-voted').checked, archived: $('flag-archived').checked,
+    voted: $('flag-voted').checked,
   };
 }
 
@@ -102,8 +98,7 @@ function scoreBadge(coreId) {
 
 function flagBadges(core) {
   const a = activity(core), out = [];
-  if (a.archived) out.push('<span class="badge text-bg-dark">Archived</span>');
-  else if (a.stale) out.push('<span class="badge text-bg-secondary" title="No release in over two years">Stale</span>');
+  if (a.stale) out.push('<span class="badge text-bg-secondary" title="No release in over two years">Stale</span>');
   if (core.requires_license) out.push('<span class="badge text-bg-light" title="License required"><i class="bi bi-lock-fill"></i></span>');
   return out.join(' ');
 }
@@ -134,14 +129,9 @@ function sponsorMenu(core) {
 }
 
 function card(core) {
-  const repo = core.repository || {}, g = core.github, a = activity(core);
+  const repo = core.repository || {}, a = activity(core);
   const repoUrl = repo.owner && repo.name ? `https://github.com/${repo.owner}/${repo.name}` : '#';
   const facts = [];
-  if (g) {
-    facts.push(`<span title="Stars"><i class="bi bi-star"></i>${g.stars}</span>`);
-    if (g.pushed_at) facts.push(`<span title="Last push to the repository"><i class="bi bi-git"></i>${dateText(g.pushed_at)}</span>`);
-    if (g.license) facts.push(`<span title="License"><i class="bi bi-file-earmark-text"></i>${escape(g.license)}</span>`);
-  }
   const p = state.popularity[core.identifier];
   if (p) facts.push(`<span title="${Math.round(p.share * 100)}% of ${escape(platformName(core))} players last used this core (past 90 days)"><i class="bi bi-people"></i>${p.players}</span>`);
   if (a.days_since_release != null) facts.push(`<span title="Days since the latest release"><i class="bi bi-clock-history"></i>${a.days_since_release}d</span>`);
@@ -223,7 +213,7 @@ async function castVote(button) {
   rerenderCard(coreId);
 }
 
-for (const id of ['search', 'platform', 'author', 'sort', 'flag-voted', 'flag-archived']) $(id).addEventListener('input', render);
+for (const id of ['search', 'platform', 'author', 'sort', 'flag-voted']) $(id).addEventListener('input', render);
 $('categories').addEventListener('change', render);
 document.querySelectorAll('input[name=view]').forEach((i) => i.addEventListener('change', render));
 $('sort-dir').addEventListener('click', (e) => {

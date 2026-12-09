@@ -9,8 +9,7 @@ export const category = (core) => core.platform?.category || 'Others';
 export function activity(core, now = Date.now()) {
   const released = core.release_date ? Date.parse(core.release_date) : NaN;
   const days = Number.isFinite(released) ? Math.floor((now - released) / 86400000) : null;
-  const archived = Boolean(core.github?.archived);
-  return { days_since_release: days, archived, stale: archived || (days != null && days > STALE_DAYS) };
+  return { days_since_release: days, stale: days != null && days > STALE_DAYS };
 }
 
 export function facets(cores) {
@@ -24,7 +23,7 @@ export function facets(cores) {
 
 const haystack = (core) => [
   core.identifier, platformName(core), core.platform?.manufacturer, author(core),
-  core.repository?.name, core.github?.description, category(core),
+  core.repository?.name, category(core),
 ].filter(Boolean).join(' ').toLowerCase();
 
 export function filterCores(cores, scores = {}, f = {}) {
@@ -37,7 +36,6 @@ export function filterCores(cores, scores = {}, f = {}) {
     if (f.platform && platformName(core) !== f.platform) return false;
     if (f.author && author(core) !== f.author) return false;
     if (f.voted && !(s?.n > 0)) return false;
-    if (f.archived && !core.github?.archived) return false;
     return true;
   });
 }
